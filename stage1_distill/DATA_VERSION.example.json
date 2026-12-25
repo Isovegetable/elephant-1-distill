@@ -1,0 +1,21 @@
+{
+  "dataset": "INTERS",
+  "source": "https://huggingface.co/datasets/yutaozhu94/INTERS",
+  "upstream_repo": "https://github.com/DaoD/INTERS",
+  "file": "train.jsonl",
+  "scope": "public_train_only",
+  "raw_records": 199965,
+  "usable_records": 199955,
+  "dropped_records": 10,
+  "task_types": 20,
+  "task_dataset_combinations": 57,
+  "split_seed": 20261224,
+  "validation_ratio": 0.1,
+  "train_records": 179959,
+  "validation_records": 19996,
+  "raw_sha256": "6681c1f81dbd399a50ae5e11e8fcda457620012e61668e7558f6c8c1203759ef",
+  "train_sha256": "7c55a33e8d79ab3e118d5a96b1dcb889cd63dd46a3c178888747a9a5761a0255",
+  "validation_sha256": "90a77404131d9f4d21a21ef2d956fc5fed4a49082fd16df6ee0074ece7e05b1c",
+  "training_policy": "Do not merge dev/test files, TREC-CAsT labels, enterprise labels, or synthetic teacher labels into Stage 1.",
+  "status": "frozen_before_training"
+}
