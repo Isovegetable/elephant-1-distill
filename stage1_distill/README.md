@@ -97,3 +97,22 @@ CUDA_VISIBLE_DEVICES=0,1 accelerate launch --num_processes 2 \
 - 评估集不进入第一阶段训练，也不用于调参。
 - 不上传原始数据、人工标签、模型权重、缓存和训练输出。
 - 仓库中的默认配置与论文原始参数分开标注，避免把工程假设误写成论文事实。
+
+## 已准备的 INTERS 数据
+
+INTERS 官方数据和代码来源：
+
+- 数据集：<https://huggingface.co/datasets/yutaozhu94/INTERS>
+- 官方仓库：<https://github.com/DaoD/INTERS>
+
+本地准备结果（不上传仓库）：
+
+| 文件 | 记录数 | SHA256 |
+|---|---:|---|
+| `inters_train_raw.jsonl` | 199,965 原始记录 | `6681c1f81dbd399a50ae5e11e8fcda457620012e61668e7558f6c8c1203759ef` |
+| `processed/train.jsonl` | 179,959 | `7c55a33e8d79ab3e118d5a96b1dcb889cd63dd46a3c178888747a9a5761a0255` |
+| `processed/valid.jsonl` | 19,996 | `90a77404131d9f4d21a21ef2d956fc5fed4a49082fd16df6ee0074ece7e05b1c` |
+
+原始字段为 `prompt`、`completion`、`source`。预处理时使用 `prompt` 作为用户输入，`completion` 作为监督目标，`source` 作为任务标识。共有 10 条样本缺少输入或目标字段，已排除并写入 `processed/manifest.json`。划分随机种子为 `20261224`，验证比例为 10%。
+
+原始数据和处理后的 JSONL 仅保存在本地 `artifacts/`，仓库 `.gitignore` 会阻止数据文件、模型权重和训练输出进入版本库。
