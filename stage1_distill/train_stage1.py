@@ -24,7 +24,7 @@ class CompletionOnlyCollator:
   batch['labels']=padded; return batch
 
 def main():
- a=arguments(); os.environ.setdefault('TOKENIZERS_PARALLELISM','false'); train_count=validate(a.train_file,'train'); valid_count=validate(a.valid_file,'validation'); effective=a.per_device_train_batch_size*int(os.environ.get('WORLD_SIZE','2'))*a.gradient_accumulation_steps
+ a=arguments(); os.environ.setdefault('TOKENIZERS_PARALLELISM','false'); train_count=validate(a.train_file,'train'); valid_count=validate(a.valid_file,'validation'); effective=a.per_device_train_batch_size*int(os.environ.get('WORLD_SIZE','1'))*a.gradient_accumulation_steps
  if effective!=32: raise ValueError(f'effective batch size is {effective}, expected 32')
  if a.dry_run: print(json.dumps({'dry_run':True,'train_count':train_count,'valid_count':valid_count,'effective_batch_size':effective,'max_length':a.max_length,'loss_mask':'assistant_completion_only'},indent=2)); return
  try:
