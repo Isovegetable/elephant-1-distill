@@ -98,6 +98,10 @@ CUDA_VISIBLE_DEVICES=0,1 accelerate launch --num_processes 2 \
 - 不上传原始数据、人工标签、模型权重、缓存和训练输出。
 - 仓库中的默认配置与论文原始参数分开标注，避免把工程假设误写成论文事实。
 
+## 固定的数据版本
+
+第一阶段固定使用公开版 INTERS `train.jsonl`，不根据蒸馏论文中“约 250K”的近似描述补数据。版本锁定文件为本地 `artifacts/inters-stage1/DATA_VERSION.json`。训练前不得替换原始文件、改变随机划分或合并 INTERS 的 dev/test 文件。
+
 ## 已准备的 INTERS 数据
 
 INTERS 官方数据和代码来源：
