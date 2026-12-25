@@ -39,8 +39,8 @@
 
 | 参数 | Qwen3.5-0.8B | Qwen3.5-2B |
 |---|---:|---:|
-| GPU | 2 × A10 | 2 × A10 |
-| 每卡 batch size | 8 | 4 |
+| GPU | A10-0（单卡独立进程） | A10-1（单卡独立进程） |
+| 每卡 batch size | 16 | 8 |
 | 梯度累积步数 | 2 | 4 |
 | 有效 batch size | 32 | 32 |
 | 最大序列长度 | 4096 | 4096 |
@@ -73,23 +73,34 @@ python stage1_distill/preprocess_inters.py \
 
 ## 训练命令
 
-当前只提供命令，不自动执行训练。
+两张 A10 采用两个独立的单卡进程，每张卡只训练一个模型，不使用 DDP，也不占用其他 GPU。两次运行使用独立输出目录，便于断点续跑。
 
 ```bash
-CUDA_VISIBLE_DEVICES=0,1 accelerate launch --num_processes 2 \
-  stage1_distill/train_stage1.py \
+PY=/home/chr/.local/share/chr-qwen4-fp8-smoke-v1/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12
+export PYTHONPATH=/home/chr/.local/share/chr-qwen4-fp8-smoke-v1/site
+
+CUDA_VISIBLE_DEVICES=0 $PY stage1_distill/train_stage1.py \
   --model Qwen/Qwen3.5-0.8B \
-  --train-file artifacts/inters-stage1/train.jsonl \
-  --valid-file artifacts/inters-stage1/valid.jsonl \
+  --train-file artifacts/inters-stage1/processed/train.jsonl \
+  --valid-file artifacts/inters-stage1/processed/valid.jsonl \
   --output-dir outputs/qwen35-08b-stage1 \
-  --per-device-train-batch-size 8 \
+  --per-device-train-batch-size 16 \
   --gradient-accumulation-steps 2 \
   --learning-rate 2e-5 \
-  --epochs 2 \
-  --max-length 4096
+  --epochs 2 --max-length 4096
+
+CUDA_VISIBLE_DEVICES=1 $PY stage1_distill/train_stage1.py \
+  --model Qwen/Qwen3.5-2B \
+  --train-file artifacts/inters-stage1/processed/train.jsonl \
+  --valid-file artifacts/inters-stage1/processed/valid.jsonl \
+  --output-dir outputs/qwen35-2b-stage1 \
+  --per-device-train-batch-size 8 \
+  --gradient-accumulation-steps 4 \
+  --learning-rate 1.5e-5 \
+  --epochs 2 --max-length 4096
 ```
 
-2B 版本使用每卡 batch size 4、梯度累积 4、学习率 `1.5e-5`。
+启动前先在两条命令上追加 `--dry-run`。单卡有效 batch size 均为 32。训练脚本只对 assistant completion 计算损失，并支持 `--resume-from-checkpoint` 断点续跑。
 
 ## 版本和数据边界
 
