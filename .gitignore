@@ -1,0 +1,13 @@
+# data and local artifacts
+artifacts/
+data/
+outputs/
+checkpoints/
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.pth
+__pycache__/
+*.py[cod]
+.env
