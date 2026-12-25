@@ -1,0 +1,5 @@
+torch
+transformers>=4.45
+datasets>=2.20
+accelerate>=0.34
+peft>=0.12
