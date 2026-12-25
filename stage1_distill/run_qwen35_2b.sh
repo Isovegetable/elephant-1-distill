@@ -13,4 +13,4 @@ snapshot_download(repo_id="Qwen/Qwen3.5-2B", local_dir=sys.argv[1], resume_downl
 PY
   touch "$MODEL/READY"
 fi
-exec "$PY" "$BASE/stage1_distill/train_stage1.py" --model "$MODEL" --train-file "$BASE/artifacts/inters-stage1/processed/train.jsonl" --valid-file "$BASE/artifacts/inters-stage1/processed/valid.jsonl" --output-dir "$BASE/outputs/qwen35-2b-stage1" --per-device-train-batch-size 8 --gradient-accumulation-steps 4 --learning-rate 1.5e-5 --epochs 2 --max-length 4096
+exec "$PY" "$BASE/stage1_distill/train_stage1.py" --model "$MODEL" --train-file "$BASE/artifacts/inters-stage1/processed/train.jsonl" --valid-file "$BASE/artifacts/inters-stage1/processed/valid.jsonl" --output-dir "$BASE/outputs/qwen35-2b-stage1" --per-device-train-batch-size 1 --gradient-accumulation-steps 32 --learning-rate 1.5e-5 --epochs 2 --max-length 4096
