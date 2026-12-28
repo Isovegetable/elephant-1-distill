@@ -15,3 +15,5 @@ cd /home/chr/elephant-1-distill
 bash direct_stage2_v1/stage2_distill/run_direct_a10.sh
 tail -f logs/direct-stage2-v1.log
 ```
+
+2026-12-28 北京时间 17:00 左右，1 号 A10 完成首个优化步，loss 为 0.6773，随后达到 2/1772 步。三个来源合计 28,345 条训练、3,155 条验证。Mac 与 A10 分别生成的合并清单逐字节一致。教师评分数据库在两端留存，文件校验值和分区统计见 direct_v1_manifest.json。

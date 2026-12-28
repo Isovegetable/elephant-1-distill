@@ -1,0 +1,39 @@
+{
+  "seed": 20261228,
+  "counts": {
+    "train": {
+      "enterprise": 20235,
+      "cast": 3584,
+      "marco": 4526
+    },
+    "valid": {
+      "enterprise": 2265,
+      "cast": 416,
+      "marco": 474
+    }
+  },
+  "grade_counts": {
+    "train": {
+      "4": 3794,
+      "0": 18428,
+      "2": 2818,
+      "3": 1084,
+      "1": 2221
+    },
+    "valid": {
+      "4": 437,
+      "0": 2040,
+      "3": 112,
+      "2": 294,
+      "1": 272
+    }
+  },
+  "teacher_fingerprint": "701b4a5b43bb011074cfe2c7e3ca06f3b1c2c71076f7e39e33b4b4d71c39518a",
+  "teacher_db_sha256": "251f668ac2c447053d99ccdacf00b2e7bfc2e6479290ff1d95d0784d32bec4e8",
+  "cast_sha256": "708115ed89ade3f8d7aa86cfe1c65524d3efd66983f26f6b7b3db4aa9714c01b",
+  "test_sha256": "e45dfb8605eec13311934e3233fe17eaeb53dac142a677875a5b8c5d1a8d6125",
+  "files": {
+    "train.jsonl": "cf6d36e5abc3294cb261369d275873ac03acad4c92e1af31d2feb1c1c54268a8",
+    "valid.jsonl": "0c121a0eb3da65057a1568db70248c8fdd48548cec46cb597cd9fd5fa8af16d1"
+  }
+}
