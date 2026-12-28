@@ -4,7 +4,7 @@ import argparse, json, os
 from pathlib import Path
 
 def arguments():
- p=argparse.ArgumentParser(); p.add_argument('--model',required=True); p.add_argument('--train-file',required=True); p.add_argument('--valid-file',required=True); p.add_argument('--output-dir',required=True); p.add_argument('--max-length',type=int,default=4096); p.add_argument('--per-device-train-batch-size',type=int,default=8); p.add_argument('--per-device-eval-batch-size',type=int,default=4); p.add_argument('--gradient-accumulation-steps',type=int,default=2); p.add_argument('--learning-rate',type=float,default=2e-5); p.add_argument('--seed',type=int,default=20261224); p.add_argument('--epochs',type=float,default=2); p.add_argument('--lora-r',type=int,default=16); p.add_argument('--lora-alpha',type=int,default=32); p.add_argument('--resume-from-checkpoint'); p.add_argument('--tokenized-cache-dir'); p.add_argument('--validation-manifest'); p.add_argument('--dry-run',action='store_true'); return p.parse_args()
+ p=argparse.ArgumentParser(); p.add_argument('--model',required=True); p.add_argument('--train-file',required=True); p.add_argument('--valid-file',required=True); p.add_argument('--output-dir',required=True); p.add_argument('--max-length',type=int,default=4096); p.add_argument('--per-device-train-batch-size',type=int,default=8); p.add_argument('--per-device-eval-batch-size',type=int,default=4); p.add_argument('--gradient-accumulation-steps',type=int,default=2); p.add_argument('--learning-rate',type=float,default=2e-5); p.add_argument('--seed',type=int,default=20261224); p.add_argument('--epochs',type=float,default=2); p.add_argument('--lora-r',type=int,default=16); p.add_argument('--lora-alpha',type=int,default=32); p.add_argument('--resume-from-checkpoint'); p.add_argument('--tokenized-cache-dir'); p.add_argument('--validation-manifest'); p.add_argument('--save-before-eval',action='store_true'); p.add_argument('--dry-run',action='store_true'); return p.parse_args()
 
 def validate(path,name):
  n=0
@@ -58,5 +58,13 @@ def main():
   print(f"Frozen validation: {len(indices)} rows; training: {len(ds['train'])} rows",flush=True)
  model=AutoModelForCausalLM.from_pretrained(a.model,torch_dtype='auto'); model.config.use_cache=False; model=get_peft_model(model,LoraConfig(r=a.lora_r,lora_alpha=a.lora_alpha,lora_dropout=.05,bias='none',task_type='CAUSAL_LM',target_modules=['q_proj','k_proj','v_proj','o_proj','gate_proj','up_proj','down_proj']))
  ta=TrainingArguments(output_dir=a.output_dir,num_train_epochs=a.epochs,learning_rate=a.learning_rate,per_device_train_batch_size=a.per_device_train_batch_size,per_device_eval_batch_size=a.per_device_eval_batch_size,gradient_accumulation_steps=a.gradient_accumulation_steps,bf16=True,logging_steps=40,eval_strategy='steps',eval_steps=80,save_steps=20,save_total_limit=3,weight_decay=.01,warmup_steps=0,lr_scheduler_type='cosine',gradient_checkpointing=True,ddp_find_unused_parameters=False,seed=a.seed,report_to='none')
- trainer=Trainer(model=model,args=ta,train_dataset=ds['train'],eval_dataset=ds['validation'],data_collator=CompletionOnlyCollator(tok),processing_class=tok); trainer.train(resume_from_checkpoint=a.resume_from_checkpoint); trainer.save_model(a.output_dir); tok.save_pretrained(a.output_dir); Path(a.output_dir,'run_config.json').write_text(json.dumps(vars(a),indent=2),encoding='utf-8')
+ class PreEvalTrainer(Trainer):
+  def _evaluate(self, trial, *args, **kwargs):
+   if self.state.global_step > 0:
+    self._save_checkpoint(self.model, trial)
+    print(f"Saved pre-validation checkpoint at step {self.state.global_step}", flush=True)
+   return super()._evaluate(trial, *args, **kwargs)
+
+ trainer_class = PreEvalTrainer if a.save_before_eval else Trainer
+ trainer=trainer_class(model=model,args=ta,train_dataset=ds['train'],eval_dataset=ds['validation'],data_collator=CompletionOnlyCollator(tok),processing_class=tok); trainer.train(resume_from_checkpoint=a.resume_from_checkpoint); trainer.save_model(a.output_dir); tok.save_pretrained(a.output_dir); Path(a.output_dir,'run_config.json').write_text(json.dumps(vars(a),indent=2),encoding='utf-8')
 if __name__=='__main__': main()
