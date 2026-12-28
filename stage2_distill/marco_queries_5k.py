@@ -56,6 +56,7 @@ def main():
     p = argparse.ArgumentParser()
     for arg in ('archive','pilot','output','test','cast'):
         p.add_argument('--'+arg, type=Path, required=True)
+    p.add_argument('--workers',type=int,default=4,choices=range(1,17))
     a=p.parse_args()
     a.output.mkdir(parents=True, exist_ok=True)
     lock=(a.output/'run.lock').open('a')
@@ -94,7 +95,7 @@ def main():
                 return [(x['id'],x['query'].strip()) for x in ans]
             except Exception:
                 if attempt==2:raise
-    with ThreadPoolExecutor(max_workers=4) as ex:
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
         work=[ex.submit(generate,pending[i:i+20]) for i in range(0,len(pending),20)]
         for fut in as_completed(work):
             result=fut.result()
