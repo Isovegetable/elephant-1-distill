@@ -1,0 +1,29 @@
+{
+  "teacher": "2e80345f1e41b2c1eaff8ae2538c0ac657210c44",
+  "grade_counts": {
+    "train": {
+      "4": 2865,
+      "0": 14602,
+      "2": 870,
+      "3": 762,
+      "1": 1136
+    },
+    "valid": {
+      "4": 328,
+      "0": 1640,
+      "3": 86,
+      "2": 80,
+      "1": 131
+    }
+  },
+  "split": "10% of source groups held out; identical normalized queries grouped; retrieved candidate documents can recur",
+  "source_inputs": {
+    "documents.jsonl": "36427d70631b20f2a520f1e436874f491a603bae3408bd56470c74c7adccbdcf",
+    "query_candidates.jsonl": "d6ca077a04b22bf091dd342faef1fb51e9a5087dc90318ff3108a23def04c19f"
+  },
+  "test_inputs_sha256": "e45dfb8605eec13311934e3233fe17eaeb53dac142a677875a5b8c5d1a8d6125",
+  "files": {
+    "train.jsonl": "904aec46608c4192a186d85e5d2d5effe168c43e48812cb9dbc4a304dbf27ed9",
+    "valid.jsonl": "9a0c311f7519d535b95287b8c3d0f71f6b354330936893726dd302cee7ad53e0"
+  }
+}
