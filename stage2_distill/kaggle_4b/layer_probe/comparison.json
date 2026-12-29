@@ -1,0 +1,15 @@
+{
+  "checkpoint": 120,
+  "global_batch": 32,
+  "layer_counts": [
+    16,
+    20
+  ],
+  "split_mean_seconds_121_130": 38.6770308622,
+  "offload_mean_seconds_121_130": 290.4,
+  "split_mean_seconds_122_130": 39.19119000966666,
+  "offload_mean_seconds_122_130": 290.77777777777777,
+  "offload_step130_seconds": 319,
+  "sample_ids_verified": false,
+  "memory_metric": "torch.cuda.max_memory_allocated"
+}

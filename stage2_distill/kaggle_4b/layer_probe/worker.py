@@ -41,8 +41,9 @@ class GradeTrainer(Trainer):
     def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
         labels = inputs.pop("labels")[0]
         pos = (labels != -100).nonzero().flatten()
-        result = model(**inputs, logits_to_keep=pos-1, use_cache=False)
-        loss = torch.nn.functional.cross_entropy(result.logits[0].float(), labels[pos].to(result.logits.device))
+        assert pos.numel() == 3 and pos[0].item() == labels.numel() - 3
+        result = model(**inputs, logits_to_keep=4, use_cache=False)
+        loss = torch.nn.functional.cross_entropy(result.logits[0, :-1].float(), labels[-3:].to(result.logits.device))
         return (loss, result) if return_outputs else loss
 
 class Probe(TrainerCallback):
