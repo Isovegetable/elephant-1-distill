@@ -1,0 +1,46 @@
+{
+  "Elephant-1": {
+    "device": "A10",
+    "rows": 1000,
+    "exact_acc": 0.301,
+    "within_one_acc": 0.879,
+    "pair_correct": 2420,
+    "pair_total": 5030,
+    "pair_acc": 0.48111332007952284,
+    "ndcg_at_10": 0.8081151523390633
+  },
+  "Qwen3.5-0.8B Stage 2": {
+    "device": "CPU FP32",
+    "rows": 1000,
+    "exact_acc": 0.257,
+    "within_one_acc": 0.848,
+    "pair_correct": 2403,
+    "pair_total": 5030,
+    "pair_acc": 0.47773359840954277,
+    "ndcg_at_10": 0.7927327375788408,
+    "predicted_counts": {
+      "0": 513,
+      "1": 180,
+      "2": 114,
+      "3": 21,
+      "4": 172
+    }
+  },
+  "Qwen3.5-2B Stage 2": {
+    "device": "A10 FP32",
+    "rows": 1000,
+    "exact_acc": 0.306,
+    "within_one_acc": 0.893,
+    "pair_correct": 2517,
+    "pair_total": 5030,
+    "pair_acc": 0.5003976143141153,
+    "ndcg_at_10": 0.8067882076038138,
+    "predicted_counts": {
+      "0": 452,
+      "1": 259,
+      "2": 128,
+      "3": 35,
+      "4": 126
+    }
+  }
+}
