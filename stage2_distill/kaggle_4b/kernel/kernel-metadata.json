@@ -1,0 +1,1 @@
+{"id": "haoran020305/elephant-stage2-reranker-4b", "title": "Elephant Stage2 Reranker 4B", "code_file": "train.ipynb", "language": "python", "kernel_type": "notebook", "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["haoran020305/elephant-stage2-direct-v1-blind"], "competition_sources": [], "kernel_sources": []}
