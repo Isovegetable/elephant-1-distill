@@ -6,7 +6,7 @@ from pathlib import Path
 import tempfile
 
 from datasets import DatasetDict, load_dataset, load_from_disk
-from peft import LoraConfig, get_peft_model
+from peft import LoraConfig, PeftModel, get_peft_model
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, Trainer, TrainingArguments, set_seed
 
@@ -18,6 +18,7 @@ def main():
     for name in ("model", "data", "output"):
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--resume", type=Path)
+    parser.add_argument("--initial-adapter", type=Path)
     args = parser.parse_args()
     if args.resume and args.resume.resolve().parent != args.output.resolve():
         raise ValueError("Checkpoint must belong to this Stage 2 run")
@@ -65,7 +66,10 @@ def main():
     model.config.use_cache = False
     lora = LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05, bias="none", task_type="CAUSAL_LM",
                       target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"])
-    model = get_peft_model(model, lora)
+    if args.initial_adapter:
+        model = PeftModel.from_pretrained(model, args.initial_adapter, is_trainable=True)
+    else:
+        model = get_peft_model(model, lora)
     model.print_trainable_parameters()
     settings = TrainingArguments(output_dir=str(args.output), num_train_epochs=2, learning_rate=2e-5,
                                  per_device_train_batch_size=1, gradient_accumulation_steps=32,
