@@ -1,22 +1,37 @@
 {
-  "first_step": 297,
-  "last_step": 301,
-  "kaggle_seconds": [
-    283,
-    285,
-    288,
-    281,
-    288
-  ],
-  "a10_seconds": [
-    12.891572535037994,
-    12.21635519596748,
-    13.15634572901763,
-    12.616529146907851,
-    13.747569900006056
-  ],
-  "kaggle_mean": 285,
-  "a10_mean": 12.925674501387402,
-  "speedup": 22.049139483545634,
-  "peak_allocated_mib": 8645.18603515625
+  "Qwen3-Reranker-4B Stage 2": {
+    "rows": 1000,
+    "exact_acc": 0.431,
+    "within_one_acc": 0.807,
+    "pair_correct": 750,
+    "pair_total": 1386,
+    "pair_acc": 0.5411255411255411,
+    "ndcg_at_10": 0.9043772191247248,
+    "full_ndcg": 0.9043772191247248,
+    "pairwise_accuracy": 0.5482519590114526,
+    "ndcg_queries": 139,
+    "pair_queries": 158,
+    "inference_seconds": 336.1057371578645
+  },
+  "Qwen3.5-0.8B direct Stage 2": {
+    "rows": 1000,
+    "exact_acc": 0.371,
+    "within_one_acc": 0.822,
+    "pair_correct": 730,
+    "pair_total": 1386,
+    "pair_acc": 0.5266955266955267,
+    "ndcg_at_10": 0.9045835355383263,
+    "full_ndcg": 0.9045835355383263,
+    "pairwise_accuracy": 0.5182489451476793,
+    "ndcg_queries": 139,
+    "pair_queries": 158,
+    "grade_counts": {
+      "0": 200,
+      "1": 133,
+      "2": 338,
+      "3": 210,
+      "4": 119
+    },
+    "inference_seconds": 142.59
+  }
 }
