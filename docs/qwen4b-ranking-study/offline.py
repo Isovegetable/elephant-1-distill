@@ -1,4 +1,4 @@
-"""Fixed development-only readouts. Run with the frozen CAsT 2020 directory as argument."""
+"""Evaluate fixed readout rules on a frozen 1,000-pair dataset directory."""
 import csv
 import json
 import math
@@ -62,7 +62,7 @@ if is_dev:
 with (out/(data.name+'读分实验.csv')).open('w',newline='',encoding='utf-8-sig') as f:
     w=csv.writer(f);w.writerow(['method','full_ndcg','pair_acc','exact','within_one','delta_ndcg_CI95','delta_pair_CI95'])
     for name,v in scores.items():
-        if not is_dev and name not in ('mode','nearest_mean'):
+        if not is_dev and name not in ('mode','nearest_mean','median'):
             continue
         n,a=evaluate(v)
         row=[name,mean(n),mean(a),mean(b==g for b,g in zip(v,gold)) if name!='continuous_gain' else '',mean(abs(b-g)<=1 for b,g in zip(v,gold)) if name!='continuous_gain' else '',ci([x-y for x,y in zip(n,base[0])]),ci([x-y for x,y in zip(a,base[1])])]
