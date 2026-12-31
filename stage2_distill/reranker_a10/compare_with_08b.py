@@ -12,8 +12,8 @@ cast = root / "数据集调研/CAsT2021独立1000"
 selfset = root / "自建1000对蒸馏评测"
 rows = []
 for folder, name, paths in [
-    (cast, "CAsT 2021", ["08b", "after_stage1_stage2_08b", "reranker_4b", "4b"]),
-    (selfset, "自建集", ["stage2_08b_v1", "after_stage1_stage2_08b", "reranker_4b", "stage2_4b_v1"]),
+    (cast, "CAsT 2021", ["08b", "2b", "after_stage1_stage2_08b", "reranker_4b", "4b"]),
+    (selfset, "自建集", ["stage2_08b_v1", "stage2_2b_v1", "after_stage1_stage2_08b", "reranker_4b", "stage2_4b_v1"]),
 ]:
     with TemporaryDirectory() as tmp:
         work = Path(tmp)
@@ -26,7 +26,7 @@ for folder, name, paths in [
             (work / "ids.json").write_text(json.dumps([{"qid": row["query"]} for row in states]))
         (work / "paper_metrics.py").write_bytes((cast / "paper_metrics.py").read_bytes())
         files = [folder / p / "predictions.sqlite3" for p in paths] + [folder / "teacher.sqlite3"]
-        for model, db in zip(["0.8B Stage 2", "0.8B Stage 1 + Stage 2", "4B reranker Stage 2", "Qwen3.5-4B Stage 2", "Elephant-1"], files):
+        for model, db in zip(["0.8B Stage 2", "2B Stage 2", "0.8B Stage 1 + Stage 2", "4B reranker Stage 2", "Qwen3.5-4B Stage 2", "Elephant-1"], files):
             with sqlite3.connect(db.as_uri() + "?mode=ro", uri=True) as conn:
                 assert conn.execute("pragma integrity_check").fetchone() == ("ok",)
                 assert conn.execute("select count(*) from predictions where grade between 0 and 4").fetchone() == (1000,)
