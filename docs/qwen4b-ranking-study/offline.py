@@ -81,14 +81,28 @@ with (out/(data.name+'读分实验.csv')).open('w',newline='',encoding='utf-8-si
         w.writerow(row);print(row)
 
     per_query = []
+    rates = [0.5] * len(rows)  # Neutral rate for queries with no opponent.
     for docs in groups.values():
         if len(docs) < 2:
             continue
-        per_query.append(mean(
-            probability_relation(probabilities[i], probabilities[j]) == relation(gold[i], gold[j])
-            for i, j in combinations(docs, 2)
-        ))
+        correct = []
+        points = dict.fromkeys(docs, 0)
+        for i, j in combinations(docs, 2):
+            outcome = probability_relation(probabilities[i], probabilities[j])
+            points[i] += 1 + outcome  # Twice the points: win 2, draw 1, loss 0.
+            points[j] += 1 - outcome
+            correct.append(outcome == relation(gold[i], gold[j]))
+        denominator = 2 * (len(docs) - 1)
+        assert sum(points.values()) == len(docs) * (len(docs) - 1)
+        for i in docs:
+            rates[i] = points[i] / denominator
+        per_query.append(mean(correct))
+    grades = [math.floor(4 * r + 0.5) for r in rates]
+    ndcg, _ = evaluate(rates)
     paired_delta = [a - b for a, b in zip(per_query, base[1])]
-    row = ['probability_pair', '', mean(per_query), '', '', '', ci(paired_delta)]
+    row = ['probability_pair_fixed_winrate', mean(ndcg), mean(per_query),
+           mean(a == b for a, b in zip(grades, gold)),
+           mean(abs(a - b) <= 1 for a, b in zip(grades, gold)),
+           ci([a - b for a, b in zip(ndcg, base[0])]), ci(paired_delta)]
     w.writerow(row)
-    print(row, 'queries', len(per_query), 'pairs', sum(math.comb(len(v), 2) for v in groups.values()))
+    print(row, 'singletons', sum(len(docs) == 1 for docs in groups.values()))
