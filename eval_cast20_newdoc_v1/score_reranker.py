@@ -10,8 +10,8 @@ data=root/"artifacts/stage2/direct_v1"
 out=root/"eval_cast20_newdoc_v1/reranker_4b"
 out.mkdir(exist_ok=True)
 lock=(out/"score.lock").open("a")
-fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-assert os.environ["CUDA_VISIBLE_DEVICES"] in ("0","1")
+fcntl.flock(lock,fcntl.LOCK_EX)
+assert os.environ["CUDA_VISIBLE_DEVICES"] in ("1","2","3")
 state=json.loads((run/"production/checkpoint-1772/trainer_state.json").read_text())
 assert state["global_step"]==1772 and state["epoch"]==2
 final=run/"production/final"

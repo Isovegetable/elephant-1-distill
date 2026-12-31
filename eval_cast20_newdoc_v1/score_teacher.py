@@ -10,9 +10,9 @@ import time
 
 base = Path(__file__).resolve().parent
 teacher = base.parent / 'stage2_enterprise_a10'
-assert os.environ['CUDA_VISIBLE_DEVICES'] in ('0','1')
+assert os.environ['CUDA_VISIBLE_DEVICES'] in ('1','2','3')
 lock = (base / 'eval.lock').open('a')
-fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+fcntl.flock(lock, fcntl.LOCK_EX)
 sys.path.insert(0, str(teacher))
 from score_a10 import DecisionEngine, SystemOneRequest, RUBRIC, REV
 
