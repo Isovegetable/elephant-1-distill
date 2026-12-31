@@ -22,12 +22,14 @@ for i,r in enumerate(ids):
 with sqlite3.connect((data/('stage2_4b_bf16_a10' if is_self else '4b')/'predictions.sqlite3').as_uri()+'?mode=ro', uri=True) as db:
     rows = db.execute('select idx,grade,digit_logits from predictions order by idx').fetchall()
 assert len(rows)==len(ids)==len(gold)==1000
+probabilities = []
 scores = defaultdict(list)
 for i,(idx,grade,raw) in enumerate(rows):
     logits=json.loads(raw)
     assert idx==i and len(logits)==5 and all(map(math.isfinite,logits))
     weights=[math.exp(x-max(logits)) for x in logits]
     p=[w/sum(weights) for w in weights]
+    probabilities.append(p)
     expectation=sum(k*v for k,v in enumerate(p))
     gain=sum((2**k-1)*v for k,v in enumerate(p))
     assert grade==max(range(5),key=p.__getitem__)
@@ -36,6 +38,16 @@ for i,(idx,grade,raw) in enumerate(rows):
         scores[name].append(s)
 def relation(a,b):
     return (a>b)-(a<b)
+def probability_relation(a, b):
+    win = math.fsum(a[i] * b[j] for i in range(5) for j in range(i))
+    loss = math.fsum(b[i] * a[j] for i in range(5) for j in range(i))
+    tie = math.fsum(x * y for x, y in zip(a, b))
+    if win > max(tie, loss):
+        return 1
+    if loss > max(tie, win):
+        return -1
+    return 0
+
 def dcg(v):
     return sum(x/math.log2(k+2) for k,x in enumerate(v))
 def evaluate(values):
@@ -67,3 +79,16 @@ with (out/(data.name+'读分实验.csv')).open('w',newline='',encoding='utf-8-si
         n,a=evaluate(v)
         row=[name,mean(n),mean(a),mean(b==g for b,g in zip(v,gold)) if name!='continuous_gain' else '',mean(abs(b-g)<=1 for b,g in zip(v,gold)) if name!='continuous_gain' else '',ci([x-y for x,y in zip(n,base[0])]),ci([x-y for x,y in zip(a,base[1])])]
         w.writerow(row);print(row)
+
+    per_query = []
+    for docs in groups.values():
+        if len(docs) < 2:
+            continue
+        per_query.append(mean(
+            probability_relation(probabilities[i], probabilities[j]) == relation(gold[i], gold[j])
+            for i, j in combinations(docs, 2)
+        ))
+    paired_delta = [a - b for a, b in zip(per_query, base[1])]
+    row = ['probability_pair', '', mean(per_query), '', '', '', ci(paired_delta)]
+    w.writerow(row)
+    print(row, 'queries', len(per_query), 'pairs', sum(math.comb(len(v), 2) for v in groups.values()))
