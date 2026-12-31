@@ -1,0 +1,7 @@
+model,cast20_seconds,cast21_seconds,self_seconds,total_seconds
+Qwen3.5-0.8B Stage 2,69.599,142.59,107.623,319.812
+Qwen3.5-0.8B Stage 1+2,69.911,140.817,108.799,319.526
+Qwen3.5-2B Stage 2,71.856,194.401,201.931,468.188
+Qwen3.5-4B Stage 2,136.184,415.222,481.736,1033.142
+Qwen3-Reranker-4B Stage 2,103.479,336.119,157.407,597.005
+Elephant-1,219.844,551.828,302.716,1074.387
