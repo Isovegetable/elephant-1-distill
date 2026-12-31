@@ -1,0 +1,1001 @@
+﻿id,qid,docid,query,gold,08b,2b,4b,after_stage1_stage2_08b,reranker_4b,teacher
+2020-cccb05dd4c84eb16,100_2,MARCO_3937681,"Oh, what can dentists do to fix a chipped tooth?",0,0,0,0,0,0,0
+2020-74664a32b4593fd0,103_4,CAR_c70f821690506b3ffc3ad3a4501366b4de63507d,Who was the leader of the Grateful Dead?,0,0,0,0,0,0,1
+2020-35b34261803e9c92,82_10,CAR_a4e0c039115c3f9f1439ac8dfcc29390f6dfe049,How could Co-Extra improve DNA-based testing for GMO contamination?,0,0,0,0,0,0,0
+2020-cd556c80441c20bb,95_8,MARCO_8217311,How is corn oil used to make biodegradable plastics?,0,0,0,0,0,0,1
+2020-3dd5a0d423a259d8,94_5,MARCO_5618495,What else besides bindings do I need for my first time snowboarding?,0,0,0,0,0,0,0
+2020-82ae993bfc4a9c2c,92_3,MARCO_4843592,What are other exercises besides Pendulum circles for shoulder injuries?,1,0,0,0,0,0,2
+2020-57b6f9e5f2ad79f4,102_5,MARCO_5487615,How much money is owed to social security?,0,0,0,0,0,0,1
+2020-ce4d0562d4916345,89_9,CAR_5129fef448c076370526452aec4d4d8adbd37244,How do predators and prey influence biodiversity?,0,0,0,0,0,0,2
+2020-580fe4dd2e3f1ff2,104_7,CAR_3fb859254df23c2fffbf04c7aae48f2e43673182,What is TREC for information retrieval research?,1,0,4,2,4,4,2
+2020-54418b72229a5ce9,90_7,CAR_15b6250875ca9c9e253d17e78b2d6d3c03347246,What is the newest version of the Boeing 777 and what is better about it?,3,1,0,0,0,0,1
+2020-17a8c6ef955005ba,88_4,CAR_34364bd00883f12815d0832d8b55995ccced16bd,Why was the Ottoman Empire important?,0,0,0,0,0,0,1
+2020-545ccff77894d0a8,86_1,CAR_f42d6f1d1316b28e2e110898eebe30abc2d235b8,What is the climate like in Utah?,1,0,0,0,0,0,2
+2020-40fcc2ddadf8dba1,99_3,MARCO_6470765,What are treatments for high cholesterol?,0,0,0,0,0,0,1
+2020-a0cf1bf399507fa1,85_5,CAR_0f9b984956e339b33a016cf2e313163d45aca2cd,What makes a good food truck location?,0,0,0,0,0,0,0
+2020-8f7f8e83b8203aa3,83_3,CAR_526d3b4229c84fc971db3d6f27c6f5f2d790188f,Why are so many bees dying?,0,0,0,0,0,0,0
+2020-5f10dc33425cdea4,102_4,MARCO_4143553,When did the government start borrowing from social security?,2,1,0,0,0,0,1
+2020-7879a0003447020a,102_8,CAR_842361f425b4647608ed3533272fb31a8a5d5cc6,Can social security be fixed?,0,0,0,0,0,0,0
+2020-c3f987ed75bac979,94_4,CAR_4e130ade35900343db0ade58d415f932466a92e2,What's an alternative to the strap-in binding style for snowboarding?,0,0,0,0,0,0,0
+2020-2899d2895abc0438,98_2,MARCO_1560584,Oh that much water? How much water is used in meat production?,0,0,0,0,0,0,0
+2020-756c90e06c92c414,99_5,MARCO_1992775,What are the differences between saturated fat and trans fat?,0,0,0,0,0,0,2
+2020-a31f12e95a41cbcf,94_1,CAR_b0ce4a4fe77b6763c0e0a810a87cbd50fecef749,How did snowboarding begin?,0,0,0,0,0,0,2
+2020-33fa1fa93b301b89,82_5,MARCO_5970602,Tell me about traceability tools for GMO foods in the EU.,0,0,0,0,0,0,0
+2020-d0abbb7e4145d39f,104_13,CAR_f8ff1116afcc184264c891ec7dff51aa272c3acc,What are important online evaluation metrics for web search?,0,0,0,0,0,0,2
+2020-bed9885aa1a25d9a,99_5,MARCO_379798,What are the differences between saturated fat and trans fat?,3,2,2,2,2,2,2
+2020-9a0171db9de8200a,104_10,CAR_ee4315d4b66197e28ba052f9c93e7d0930e74f69,What are the important components of an information retrieval test collection?,0,0,0,0,0,0,0
+2020-ddb1cb0ccc95564b,96_8,MARCO_6819351,What is the salary of working in foreign law firms in Tokyo?,0,0,1,0,0,0,2
+2020-96d589b6d2f80120,84_6,MARCO_5311164,What are the different types of instruments used by Venture Capitalists?,0,1,1,0,1,0,1
+2020-365b248d68ce2cb4,85_6,CAR_94b788ad3d34f7b619dde1de6cdca6b25a7ec498,What is a typical day like running a food truck?,0,0,0,0,0,0,0
+2020-2b3a463710d0dacd,98_6,MARCO_6954858,What are the sources of proteins for vegetarians?,2,2,2,2,2,2,2
+2020-b29571db6e1a2cc2,85_7,MARCO_6637836,How can I run a successful food truck?,2,1,2,2,0,2,2
+2020-3aec61111a0b9439,101_5,CAR_554285b5d90fce80028e94c6a48cb377560b3eea,Donald and Melania Trump met at the Kit Kat Club?  Where is the Kit Kat Club?,1,1,2,2,2,1,2
+2020-6605d9fccc7765f7,87_7,MARCO_7016264,What are the different types of navel oranges?,0,2,2,0,2,2,2
+2020-f8668555b2f3600c,98_3,MARCO_8804806,How much less water is used to produce vegetables compared to meat?,0,0,0,0,0,0,0
+2020-962b93127d778b0d,92_3,MARCO_7860318,What are other exercises besides Pendulum circles for shoulder injuries?,0,0,0,1,0,1,1
+2020-2fec1990b2268633,97_6,CAR_cb27887f5729390bf12f24ca7015ba823c1ced99,Tell me more about the immaculate reception of Pittsburgh Steelers.,0,0,0,0,0,0,0
+2020-85bd3927fc7a2fb1,99_7,MARCO_5351738,"Oh, I like fish. What foods besides fish are good sources of unsaturated fats?",0,1,0,0,0,1,1
+2020-2a83e2dbd51d0602,101_1,CAR_af60004977c9d857f68dd69363d91aba571f7735,What is Melania Trump's religion?,0,1,4,0,0,0,4
+2020-87f8b379f65b6314,102_1,MARCO_7619152,When did social security start in the United States (US)?,0,0,0,0,0,0,1
+2020-6bad4f257e846521,95_5,MARCO_3171448,What are the pros and cons of recycling vs composting garbage?,2,2,1,1,0,2,2
+2020-221bc73023b3cd20,90_8,CAR_5bf3cb8f5430cccd6a11300ce6a8d6973d7803c6,What are the differences between the Boeing 777X-8 and 777X-9?,0,0,0,0,0,0,0
+2020-96cc30ca0ce26a01,85_8,MARCO_1059044,What are some good examples of successful food trucks to learn from?,0,0,0,0,0,0,0
+2020-093b45b3ecc7a58e,105_4,CAR_abc8c7aaf371fb436f01787a7bc66cf3708c0bb3,And how what happened to Michael Brown?,2,4,0,4,4,4,4
+2020-8e151bebef2b27d6,81_6,MARCO_7713530,What does a smart garage door opener do?,0,0,0,0,0,0,1
+2020-90643ab90db1930e,101_8,MARCO_197799,Does the public pay Ivanka Trump?,0,0,0,0,0,0,1
+2020-ea6807da2a964a23,104_4,CAR_7cc8e0722c4f2b79c56cfbf21cf0fd0b4d1bab84,What did Cyril Cleverdon's studies contribute to the evaluation of Information Retrieval systems?,0,0,0,0,0,0,0
+2020-7779c96bae512ef7,100_7,CAR_8b62bd888393e66f26a1d0516d98910c739c1cdb,What is the coverage of the crown in medicare?,0,0,0,0,0,0,0
+2020-297e2ef9f05a0204,97_5,CAR_da713fcc1eb31a0b3a938b0361a21da3f0c78a88,How about Polamalu's interception return touchdown?,0,0,0,0,0,0,0
+2020-f7aeea36436a718a,104_6,CAR_ee0a49abec747aba644c7b5573290dc91f817e36,How did the Cranfield Experiments influence modern information retrieval evaluation initiatives?,0,0,0,0,0,0,0
+2020-b6b344c297775cdc,83_1,CAR_fcb7df5ae96e10a3e83b193bb4af7a11dc68cc95,What are some interesting facts about bees?,2,0,0,0,0,0,2
+2020-b3beb82ff7e15665,81_3,MARCO_5107801,How much does it cost for someone to repair a garage door opener?,0,2,0,0,0,0,2
+2020-3ef5365d030769d1,89_9,CAR_507f0cea4db3a241d15490bb1cc24f02a17c46e8,How do predators and prey influence biodiversity?,4,2,2,0,2,2,2
+2020-47944262ec4da846,85_2,MARCO_4821685,How does a Lamborghini compare to a Ferrari?,0,0,0,0,0,0,1
+2020-d647716329ec7924,99_2,MARCO_4852598,What should you do to treat hypercapnia?,0,4,4,2,4,4,2
+2020-55e7fa225f4125db,86_7,CAR_c6a2332e7675d27ddd129cb33c39682ab4b604f3,What are some popular non-winter things to do in the Salt Lake City area?,0,0,0,0,0,0,0
+2020-da8c7de839b3e380,88_2,MARCO_8113435,What was the role of slavery in the labor system of the Ottoman Empire?,0,0,0,0,0,0,0
+2020-bbb77ebd599566ea,91_2,MARCO_4353308,What is different between General Data Protection Regulation (GDPR) and European Union (EU) Data Protection Directive 95/46/EC?,0,0,0,0,0,0,0
+2020-8c2cd5c696a176c3,98_2,CAR_66f4a8d21cc1d1d12d4270272d83b648bd4385cd,Oh that much water? How much water is used in meat production?,4,4,4,3,4,2,4
+2020-bc44f51f7f475036,103_10,CAR_7d14691ae93007fbacf3c5688925024e3fd69e91,Why did the Grateful Dead break up?,0,0,0,0,0,0,0
+2020-8d36c077007a3ebb,96_6,MARCO_7100952,Tell me what other fun things there are to do in Tokyo besides eating.,0,0,0,0,0,0,0
+2020-970eb459aaaf9a6d,97_1,CAR_aad336279ed1bd6a2b0f8952e2084677a89181b1,Who are the rivals of the Pittsburgh Steelers?,2,0,2,2,0,2,2
+2020-5cc082aad0684336,87_9,MARCO_6315743,How do cara cara oranges compare with blood oranges?,0,0,0,0,0,0,2
+2020-bd1b68b7fc7e5b89,105_4,CAR_46075176bc019e7f7ce9966a1093844d49ab0c7c,And how what happened to Michael Brown?,0,0,0,0,0,0,0
+2020-d66c423cd2dcb70b,85_7,CAR_165e5f709dfdec0fa537a4195714202fd95230ad,How can I run a successful food truck?,0,0,0,0,0,0,0
+2020-8f54715554904f65,96_4,MARCO_8800351,Tell me about three star Michelin sushi restaurants in Tokyo.,4,2,2,2,2,2,2
+2020-4ec0db8adeec4f3d,95_3,CAR_b5f3eb95e5e0c5b1fcb6d498dedbd57fa43a7b63,Why does waste compaction slow the biodegradation of organic waste?,0,0,0,0,0,0,0
+2020-e0d7d5bc282b5f6a,89_10,CAR_d6fb133daaf41b88fff48317aa6196df1a48cbe9,What are examples of apex predators?,0,0,0,0,0,0,1
+2020-f2745f03f3a2c0d3,89_11,MARCO_6542846,Why would humans be considered apex predators?,0,0,0,0,0,0,0
+2020-c5baed30f15d7463,87_4,MARCO_7016261,Where do orange trees originally come from?,3,4,0,0,4,2,2
+2020-7e72f92f6166121b,89_2,MARCO_1857616,What do predator plants eat?,0,0,0,0,0,0,0
+2020-77c35be268c81490,100_1,MARCO_6369504,What causes my teeth to chip off?,0,0,0,0,0,0,0
+2020-94ada99a48d33093,101_6,CAR_edc062603097b590238d136c4a0b5c66277064c7,When did Melania Trump become a model?,0,0,0,0,0,0,0
+2020-bb899153b27fe0fe,105_1,CAR_c9f007e2e069b7976042f1914d4ba90d46df2e53,When did the Black Lives Matter campaign begin?,0,0,0,0,0,0,1
+2020-3702764d917d07eb,81_4,MARCO_2297796,How much does it cost to replace a garage door opener?,0,0,0,0,0,0,0
+2020-ad02be1054df2c0a,105_2,MARCO_2791517,Tell me more about the shooting of Trayvon Martin.,0,0,0,0,0,0,0
+2020-42b723e7f9fb3b96,103_1,CAR_0fe6749355ec06a35ec79f050a6e1ecdd62fbed2,Why were the Grateful Dead such an influential live band?,0,0,0,0,0,0,0
+2020-4c0d926be6eebbb3,101_7,MARCO_3782199,Does the public pay the First Lady of the United States?,0,0,0,0,0,0,0
+2020-725fd6778ea56884,102_9,MARCO_8039267,How much of a tax increase will keep social security solvent?,0,0,0,0,0,0,1
+2020-a992f4efe19ccbc7,104_3,CAR_b44f3254c092d22384d197f1ea9573a3b6369fd4,Who are some important British Information Retrieval researchers?,0,0,0,0,0,0,0
+2020-f7997b3fe174831a,104_12,CAR_592e1a4449ebd9f33afd0e0d3f9b3b0ac566e438,What are important evaluation measures for web search engines?,0,0,2,0,0,2,1
+2020-3d065ddacd0aaf72,100_6,MARCO_8164927,What is the coverage of the crown in insurance?,0,0,0,0,0,0,1
+2020-fc25438de7e39d56,90_5,CAR_deef5dea420e402d2b3f1199bc31336676597453,Why did the Airbus A380 stop being produced?,0,0,0,0,0,0,0
+2020-43d87ea31166d9e5,93_6,CAR_49e62459bea7b02970f0c90d35c57a8452773923,What support does the franchise provide?,0,0,0,0,0,0,0
+2020-f36e2ac74d04c81d,99_8,MARCO_191790,What types of unsaturated fats does olive oil contain?,0,2,2,4,2,4,2
+2020-5e701845a919e027,90_6,CAR_9d4f638ea18c68af4c50be263f3d9b911982ca32,What was Boeing's response to compete with the Airbus A380?,0,0,0,0,0,0,1
+2020-f7dd8098f47ba3f6,86_3,CAR_9d6d113d1400a186f8d7774ccf59c8243f06e4fd,What is the main economic activity of Salt Lake City?,0,1,0,1,0,2,2
+2020-7757a62eacf7b5b1,101_9,MARCO_1528348,Does the public pay Jared Kushner?,0,0,0,0,0,0,0
+2020-5af044fd7b1c27f8,87_4,CAR_7e0fc6bfbdbdcf50bf15e7985b385b30c1a9f373,Where do orange trees originally come from?,2,0,4,0,2,4,4
+2020-6edd0ca71b937a2d,93_4,CAR_282ecd436bfc07f10ff7dabaa34e04508aafa696,How much does a Burger King franchise owner typically make?,0,0,0,0,0,0,0
+2020-d97f982e116a3af8,96_1,MARCO_8306126,How do you make Japanese Yakiniku ?,0,0,0,0,0,0,0
+2020-19703ad1581326c4,99_7,MARCO_8049315,"Oh, I like fish. What foods besides fish are good sources of unsaturated fats?",0,2,2,2,2,2,2
+2020-7bd21125b0068283,104_8,CAR_81c55082cef596a5db245b76e80a720cd5704e63,What are some recent TREC tasks?,0,0,0,0,0,0,0
+2020-fddda6e51c1b13a9,91_4,CAR_4577fc8a9735d057a9128aa00a1edf25c570d88e,"Oh, Internet Protocol (IP) addresses are considered Personally Identifying Information (PII)? What is the full range of personal data defined in the General Data Protection Regulation (GDPR)?",0,2,1,1,2,1,1
+2020-123cf167a409446b,92_4,MARCO_8404774,How do I know if my shoulder pain is serious?,0,0,0,0,0,0,0
+2020-f4a2aa9900e4d6ae,95_4,CAR_ff8406281f5e0212ee5fd93a2c41bc5fb208e7a0,How is sewage recycled?,3,0,0,2,2,0,2
+2020-6e8b3ec76eab2938,98_5,MARCO_8362207,Are there any health concerns of being vegetarian?,0,0,0,0,0,0,0
+2020-2dee86bab780af59,88_6,CAR_f853febcef164e5434721962c8be051b38f035c3,What was the role of storytellers in the culture of the Ottoman Empire?,0,0,0,0,0,0,0
+2020-39e85fa87493e693,81_8,MARCO_7335374,How could smart garage door openers be hacked?,0,0,0,0,0,0,0
+2020-c995c358e48cbcac,88_9,CAR_f2656b19ca777188a9569fdaf0abe4fd848aa531,Why did the British continue the confessional millet system from the Ottoman Empire?,0,0,0,0,0,0,0
+2020-09f436016a43d449,87_4,CAR_c929f039ae5071891773bddc9e3a2ac56d0624e1,Where do orange trees originally come from?,3,4,4,2,4,4,2
+2020-cdfaea025a812da3,83_1,MARCO_1678114,What are some interesting facts about bees?,0,0,0,0,0,0,0
+2020-353a95cdf63c2349,103_5,CAR_5af386976be3a9c264f8681e3fd6eb4f3b0a75bf,How did Jerry Garcia lose his finger?,0,1,0,4,1,4,4
+2020-a5d1dbfcf7b3f0a5,103_3,CAR_c76ed914d7207a6d29c1d9b785eedc76bf06a882,Did the Grateful Dead have a number one hit?,0,0,0,0,0,0,0
+2020-8dd751bf0a98886d,88_3,CAR_ba6856f3f29ef9e91082a015f1348f094d448554,How did the Ottoman Empire govern?,0,0,0,0,0,0,0
+2020-c503f8a6e137350e,87_4,MARCO_3428805,Where do orange trees originally come from?,0,0,0,0,0,0,0
+2020-0c352c1662cbfcc8,105_6,MARCO_2098738,What was the US reaction to the Black Lives Matter movement?,0,0,0,0,0,0,2
+2020-4336b067150d187f,90_7,MARCO_2259489,What is the newest version of the Boeing 777 and what is better about it?,0,0,0,0,0,0,0
+2020-65a0c6ceb51aa38c,105_9,CAR_c14a7b01cb04592416db2f6275520f7d7cb553d0,What else motivates the Black Lives Matter movement?,0,0,0,0,0,0,1
+2020-c457b13b33df9468,86_4,MARCO_7678902,What was the impact of the 2002 olympic winter games on the economy of Salt Lake City?,0,0,0,0,0,0,0
+2020-a12d8fd7180b524c,97_7,CAR_c063ea9054bdb75cde3410b08424df6fcade64b3,What happened to Three Rivers stadium?,0,0,0,0,0,0,0
+2020-46cf789b4f158db0,89_5,CAR_bdf15df9dc7ed454069897f191d5e72e13a8a2e5,How do Venus flytraps attract and catch their prey?,0,0,4,0,0,4,2
+2020-5c7ee14bf81e5ffb,92_2,MARCO_5007775,Tell me more about some shoulder exercises that could help recovery from an injury.,1,1,0,0,1,2,2
+2020-7e7158b63cdf1d10,82_8,MARCO_1880703,What's the difference between the European Union and United States approaches to testing for GMO food contamination?,0,0,0,0,0,0,0
+2020-3855c6b248494d3c,96_7,MARCO_5233675,What is the cost of living in Tokyo compared to New York City (NYC)?,0,0,0,0,0,0,0
+2020-b56badd410f6e9cf,99_3,MARCO_2328088,What are treatments for high cholesterol?,3,2,4,3,2,4,2
+2020-f888e0f41a5fc711,86_2,MARCO_2223275,How does the climate of Salt Lake City differ from Utah overall?,0,0,0,0,0,0,0
+2020-46a096b9631bd251,85_8,CAR_a783af1bf2bd6aa2f05a724f423086396f3987f1,What are some good examples of successful food trucks to learn from?,4,0,2,4,2,2,4
+2020-0a3ec8b1a0dcf4b4,89_3,MARCO_4023436,What do Venus flytraps eat?,0,0,0,0,0,0,1
+2020-d9b9dc870cc63d94,94_8,CAR_8abfab31c03f5f2a12ea726c5ff5a9e13b942322,What are other things to do at Mount Bachelor Ski & Sports,0,0,0,0,0,0,0
+2020-221956c2402f40e7,97_1,CAR_f4e3d595f461ab91d7a9662c3e24d04596e5e350,Who are the rivals of the Pittsburgh Steelers?,0,0,0,0,0,0,0
+2020-94ccd4d86a9dedd8,88_5,CAR_88b41f970571149ac1061e3b8b0dad3257d8e4e8,What was the culture like in the Ottoman Empire?,0,0,0,0,0,0,0
+2020-c4e90f2f669a1f2d,104_7,CAR_a26f91468b21ec4e9ce5dcf791b36659277250cb,What is TREC for information retrieval research?,0,0,0,0,0,0,0
+2020-52ba55233d5d4274,91_4,MARCO_4656194,"Oh, Internet Protocol (IP) addresses are considered Personally Identifying Information (PII)? What is the full range of personal data defined in the General Data Protection Regulation (GDPR)?",0,1,1,1,2,1,1
+2020-79532c74986428f3,94_2,CAR_6d8a5005eb830bf3d05dc6e394667b8d6a517a4b,Interesting. That's later than I expected. Who were the winners of snowboarding events in the 1998 Winter Olympics?,0,0,0,0,0,0,1
+2020-fbd351d05569fc12,103_2,CAR_0c28ac790b48bd0e2ddaa331495894099808a12a,Why did the Grateful Dead allow live recordings?,0,0,0,0,0,0,0
+2020-153015cf2984ec09,100_8,MARCO_5457381,Show me medicare dentists in Seattle,0,0,0,0,0,0,0
+2020-cc6a2d6de8adfdaf,91_7,CAR_d979d5f2c7bccb19c05e3d746c3fe8703801db9d,What do users of social networks get in return for by giving up their privacy?,0,0,0,0,0,0,0
+2020-cf40244b3788ff02,89_8,CAR_8d79670976151e93099372dee82e7c1da2866d6e,Why would the roles of predator and prey reverse?,0,0,0,0,0,0,1
+2020-e37be37c1f5f8f7d,104_6,CAR_32ca8b3a73a2a94a5c46ae0ab0011725bfedd756,How did the Cranfield Experiments influence modern information retrieval evaluation initiatives?,0,0,0,0,0,0,0
+2020-f9e03c385d22944f,98_1,MARCO_3814316,What is the environmental cost of food production?,3,2,2,3,2,2,2
+2020-554e0696758b1c3d,89_10,MARCO_4358412,What are examples of apex predators?,1,3,0,1,0,0,1
+2020-1a5bde2b9a1e8cff,103_9,CAR_a2f663057ea7232725bb36467c76cc3149d37a7d,What else did John Barlow and Bob Weir write?,0,0,0,0,0,0,0
+2020-7ea11b34d423f093,95_6,CAR_951ca3ff4fe23530db74eeb56b888c66790e8f26,Tell me more about biodegradable plastics.,0,0,0,0,0,0,1
+2020-b15552e6dc882bca,96_5,CAR_df433228a9fa69086187adcbcdf132e358107a9e,How do I make dinner reservations in Tokyo restaurants?,0,0,0,0,0,0,0
+2020-2d9b074e1b45325c,81_7,MARCO_6446367,What's important for me to know about the safety of smart garage door openers?,0,0,0,0,2,0,2
+2020-7fa11bc4392e87d6,100_5,MARCO_6188673,Which one of dental implants or crowns is more expensive?,0,0,0,0,0,0,0
+2020-fe4e6f7f931f83f7,82_7,CAR_e2b1c1bfcd30b935d175e28d119ed30425879fcf,How is food tested for GMO contamination?,0,0,0,0,0,0,0
+2020-466d838d44301a19,85_1,MARCO_2034825,How much does a Lamborghini cost?,4,0,0,2,0,0,2
+2020-c511699052d9ba1d,93_1,CAR_4f6bea75d56b03a78cdc631dfa68e5df3a355bfd,Tell me about purchasing a Burger King franchise.,0,0,0,0,0,0,1
+2020-01f9eff6571c0722,104_9,CAR_8c81be0b1c00b63fcfcf8c6c124154415b08ec5f,e-Discovery?  What's that?,0,0,0,0,0,0,0
+2020-a78f14f5a6de30cc,94_7,CAR_cc2831872a26a5071dd366270a7e4a4fc907968e,What are the best snowboarding slopes for beginners around Seattle?,0,0,0,0,0,0,2
+2020-b8c2d4701b2dae84,95_4,CAR_dc672be3c5dce8141571ce868ec16ad7bdabff69,How is sewage recycled?,3,2,4,0,2,0,2
+2020-def07003e387eac6,95_7,CAR_59a27404a2da93e990e176be1afce45c41173a6d,How are biodegradable plastics made?,1,1,1,0,1,1,1
+2020-0db9b61452d995ad,90_2,CAR_f9a32cd846f815f6024431fd827877f29b284900,What are the operational costs of the Airbus A380?,0,0,0,0,0,0,0
+2020-19d265e4eb413da0,99_2,MARCO_8262646,What should you do to treat hypercapnia?,0,0,0,0,0,0,1
+2020-28a1ebf7fe8f2541,82_2,CAR_7cc5d5207a0c605088046ad55e5be9da0db0044c,What are the pros and cons of GMO food labeling?,0,1,2,2,1,0,2
+2020-7018503a9427b50b,87_2,MARCO_6315739,How can you tell different types of orange trees apart?,0,0,0,0,0,0,1
+2020-9b39d528a00ebb84,103_6,CAR_63067c77236ad4c65abcfcaaa59dd81c07cbb29a,What was Jerry Garcia's relationship to Jefferson Airplane?,0,0,0,0,0,0,0
+2020-848ba0c44789b2b5,93_3,MARCO_8436283,Is there any financial support for the initial franchise fee of a Burger King restaurant franchise?,0,2,2,2,2,2,4
+2020-4e162908b7bf7f44,83_6,MARCO_883864,What can I do to help provide a habitat for bees?,0,0,0,0,0,0,0
+2020-feb9e09f5e77a6f3,97_3,MARCO_3671724,What are notable moments in the Ravens and Steelers rivalry?,0,0,0,0,0,0,0
+2020-2649e32dcd9c680c,85_9,MARCO_541979,"Besides inventive flavors, what made Kogi successful?",0,0,0,0,0,0,0
+2020-3635b21a6c3de3eb,97_3,CAR_0874d5febaa9a1e0853372b9077466d59d6ce4b4,What are notable moments in the Ravens and Steelers rivalry?,3,2,0,0,4,2,2
+2020-6fda59ab81514b51,95_2,CAR_78c8f26ef78ce29e82f858fb82028b208be8983c,Interesting. What is the impact of burning waste and garbage on the environment?,3,0,2,0,0,0,1
+2020-1a56e680dc8565a0,82_9,MARCO_7090129,How does the DNA-based method work for testing GMO contamination.,0,0,0,0,0,0,0
+2020-b85faad85cf695b5,100_6,MARCO_2684068,What is the coverage of the crown in insurance?,2,1,0,2,1,2,2
+2020-a22a03819d8f0cb6,91_8,MARCO_2813272,What are the symptoms of social network addiction?,0,0,0,0,0,0,0
+2020-5416d6d6327e831e,85_4,MARCO_2610861,What licenses and permits are needed for a food truck?,1,0,2,2,0,0,2
+2020-d2869bdea8ae7fbf,88_10,CAR_2aba62e69b0f6a13294ed558d754424f6302ea6c,What is the historical importance of the confessional millet system in the development of national identities?,0,0,0,0,0,0,0
+2020-8e089d0d6ca07bf3,104_9,MARCO_198507,e-Discovery?  What's that?,3,4,4,4,4,4,4
+2020-f2ce2675f451bbd5,84_4,CAR_2ee721fb745bce112eb733fede2592b139231de7,How much is a typical A series investment round?,0,1,0,0,0,0,2
+2020-f2464246fdcf30b7,84_2,CAR_4aa4f80e95bebabb3c9c1a3780b789cd27e2e322,Tell me more about angel investment rounds.,0,0,0,0,0,0,0
+2020-612d1acd65ac8927,95_2,CAR_e1487377b919ef662f44f647012cb368f7f76172,Interesting. What is the impact of burning waste and garbage on the environment?,0,0,0,0,0,0,1
+2020-e8932c0a97bbe78b,100_4,CAR_7ef537b9df471d71e4a985f933d593b75724e45b,How does an implant compare to a crown?,0,0,0,0,0,0,0
+2020-de99c05fdd1bc5ee,94_6,MARCO_8040671,How can I teach myself to get started snowboarding?,0,0,0,0,0,0,0
+2020-adb93cbbf3822c20,97_8,CAR_b96018989884df9db24de2b5aa0e4353141429b0,Tell me more about Steelers' defense scheme.,3,2,2,0,2,2,2
+2020-998faae05fc1fe31,98_1,CAR_1d6b02d59f12c19d6325a3147e6db870031e8971,What is the environmental cost of food production?,0,0,0,0,0,0,1
+2020-aafc75d77ef6e5ac,105_8,MARCO_7870065,Why were Rafael Ramos and Wenjian Liu killed?,0,0,0,0,0,0,0
+2020-88bf1eb75a70fc12,92_2,MARCO_6138509,Tell me more about some shoulder exercises that could help recovery from an injury.,0,1,0,2,2,2,2
+2020-c4158637d591e013,89_6,MARCO_1408238,What other carnivorous plants are native to North and South Carolina?,0,0,0,0,0,0,0
+2020-8ae715104cd2be0c,92_6,MARCO_869049,That seems extreme. What are other ways to treat shoulder pain?,0,0,0,0,0,0,1
+2020-32f60b158ec328ce,97_5,CAR_d79c75eba42aec816ad1bdbaecbdb57ffc56d5d0,How about Polamalu's interception return touchdown?,2,4,4,4,4,4,4
+2020-60c96235f31c2566,105_5,CAR_472390c244eb8447c8d2ee8c7175d67d1fc181aa,"Who named the movement ""Black Lives Matter""?",0,0,1,0,0,0,0
+2020-8f22cd797bfd268b,90_2,MARCO_1961309,What are the operational costs of the Airbus A380?,2,0,0,0,0,2,1
+2020-1d89d83b8bda78d5,92_4,MARCO_6877972,How do I know if my shoulder pain is serious?,3,0,1,0,0,0,1
+2020-49017aa4501e4c8e,105_3,CAR_c22e58f6bc5694d68d64806a4ab8a1ba50c8bbd6,Why was George Zimmerman acquitted?,0,0,0,0,0,0,0
+2020-429b6471317a9760,98_6,CAR_13eded293ef69b268a053e47004a50b7dcdb3e53,What are the sources of proteins for vegetarians?,0,2,2,1,2,0,2
+2020-0586a745e7c241b6,86_2,CAR_5dfbf241b79766798fda24ba1684922e6a74b132,How does the climate of Salt Lake City differ from Utah overall?,0,0,0,0,0,0,0
+2020-1e5af8b4ee8e3934,82_10,CAR_fd0a77fa22e9aabe3c62f6de9857f9b1003ebc52,How could Co-Extra improve DNA-based testing for GMO contamination?,0,0,0,0,0,0,0
+2020-c906305ba7745a4e,84_5,MARCO_6359935,What are the risks of investing in startups?,0,0,0,0,0,0,1
+2020-01107b27db702c4e,100_3,MARCO_6369507,What are the differences between dental crowns and veneers?,0,0,0,0,0,0,0
+2020-9371b3222dad4c75,91_3,CAR_270b8b9b65298d46b0bcd86808a8f09e239d9673,What are the privacy implications of social networks and cloud computing?,0,0,0,0,0,0,0
+2020-652ce400eac5b906,104_4,CAR_2ba6e4254c1b2f9573e435b48e77fbcb530ccf50,What did Cyril Cleverdon's studies contribute to the evaluation of Information Retrieval systems?,0,0,0,0,0,0,1
+2020-8fd4154785c10b21,88_2,CAR_9e01055b01021793ff759923979cd0e2ba402b88,What was the role of slavery in the labor system of the Ottoman Empire?,1,1,0,2,1,2,2
+2020-912076735ea6215f,102_5,MARCO_5897655,How much money is owed to social security?,1,0,4,4,2,4,4
+2020-7947b14a4c5eae17,85_3,MARCO_6786082,Interesting. How much does a pimped-out food truck cost?,0,0,0,0,0,0,0
+2020-c3ef9a97c13c5441,95_5,MARCO_987719,What are the pros and cons of recycling vs composting garbage?,0,0,0,0,0,0,1
+2020-4a4488d8aa7d0bc1,102_2,CAR_88e084d51d159f99bb6299adce25e2cd03d25490,Was social security mandatory?,0,0,0,0,0,0,1
+2020-45a0cf72afc9c87a,96_3,MARCO_2788869,What are the best Yakiniku restaurants in Tokyo?,0,0,0,0,0,0,0
+2020-be791027da61f4d2,99_2,MARCO_6160669,What should you do to treat hypercapnia?,0,0,0,0,0,0,0
+2020-4e4736dde1caf873,85_1,MARCO_5855577,How much does a Lamborghini cost?,1,0,0,0,0,0,2
+2020-d190dc5d2a92f72b,101_5,CAR_e9cdaff11e93edc4d2765260a9b244044e71f070,Donald and Melania Trump met at the Kit Kat Club?  Where is the Kit Kat Club?,0,0,0,0,0,0,0
+2020-ac45d990b4135a8b,86_1,CAR_83ce8d1fad8526db3e51bdef1166cb9bb8e1c8db,What is the climate like in Utah?,0,0,0,0,0,0,0
+2020-33454208c84b4286,102_7,MARCO_1808431,Wow! What will happen if social security runs out of money?,0,0,0,0,0,0,1
+2020-4b10e5ec0340d786,98_7,MARCO_3814311,Can you show me vegetarian recipes with almonds?,0,0,0,0,0,0,0
+2020-499a27f8b58ace62,91_1,MARCO_2591374,What is the purpose of the General Data Protection Regulation (GDPR)?,0,0,0,0,0,0,1
+2020-0cdee3ccae79b1a3,85_1,MARCO_4856099,How much does a Lamborghini cost?,0,0,0,1,0,0,1
+2020-02b837cf533aa472,83_2,CAR_932595ed3e70fad784cb9f507551596d449c34b1,Why doesn't honey spoil?,2,0,0,0,0,0,1
+2020-e33d245b7cb64352,82_6,MARCO_2124678,What is the role of Co-Extra in GMO food traceability in the EU?,0,0,0,0,0,0,1
+2020-05557ec79e5d002f,91_5,CAR_421c8a0dd398cbaf9fa390607a20f0eb602787a8,How do big companies in the United States (US) adapt to the General Data Protection Regulation (GDPR)?,0,0,0,0,0,0,0
+2020-539c99561caebbc8,101_10,MARCO_3667568,What does Jared Kushner do at the White House?,0,0,0,0,0,0,0
+2020-a102fdb319fa14ad,97_2,CAR_d0e3651f03e7995081b822cec596ca4620428c90,What are notable games between Baltimore Ravens versus Pittsburgh Steelers,0,0,0,0,0,0,1
+2020-7c1270ab5b27af7c,98_7,MARCO_7584511,Can you show me vegetarian recipes with almonds?,3,0,0,0,0,0,1
+2020-72a2c380af43dd82,103_8,CAR_96db793363fd9451cd79a2641fc158b6240cf9e8,Who wrote Cassidy?,0,0,0,0,0,0,0
+2020-db8be1f0c72c4925,90_1,CAR_3469555a2939c67b92bf8459bf658a38c5266c03,Which is the biggest commercial plane?,0,0,4,0,2,2,4
+2020-a51b5883face4440,98_4,MARCO_4354167,What are the benefits of being vegetarian to the environment?,0,0,1,1,1,1,1
+2020-1d6817ee426a9b22,93_5,MARCO_3587432,Is it better to be a Burger King franchisee or an independent restaurant owner?,0,0,0,0,0,0,1
+2020-1c699120a52fd487,103_4,MARCO_3239015,Who was the leader of the Grateful Dead?,2,1,0,4,1,4,4
+2020-3cf247e1b5351452,95_5,CAR_9ff00a2dff9415494991b9b5f56b76241dae8d17,What are the pros and cons of recycling vs composting garbage?,3,0,0,0,0,0,0
+2020-238ea6c9d84f6e60,95_6,CAR_00c3a48bf312d46684d9d10ceb9eec44e6903963,Tell me more about biodegradable plastics.,3,2,2,3,2,2,2
+2020-c77db09f729f8d00,97_5,CAR_2e0c370c6290f23d1cb405ff5b81b47c3f62c92e,How about Polamalu's interception return touchdown?,0,0,0,0,0,0,1
+2020-afc535cbb511fcc8,89_2,MARCO_3158762,What do predator plants eat?,4,0,0,4,0,4,4
+2020-d573bd10851fa248,104_9,CAR_32c75f5fe23ae499e61156469fdf32f73fb98117,e-Discovery?  What's that?,2,4,4,3,3,2,2
+2020-0b6b7de3d550a002,83_5,MARCO_2202444,What has happened to bee habitat?,2,4,0,2,2,0,2
+2020-ef3257a1ce43e6dd,89_8,CAR_e3c7409a757f22d049e3c0c3710ba1e5b99957a0,Why would the roles of predator and prey reverse?,2,0,0,0,0,0,2
+2020-ab2ada94f9c9e41f,103_10,MARCO_3239012,Why did the Grateful Dead break up?,1,0,0,0,0,1,1
+2020-ac1a8ad3a532416d,105_8,CAR_c0c31dd96eefa2fe2d58a93de2342cc43b9b47ea,Why were Rafael Ramos and Wenjian Liu killed?,0,0,0,0,0,0,0
+2020-5c8b4770e3158d2d,84_3,CAR_dce323d7eb144a492103033aec04e0a3d819795d,How does an angel investment round compare with crowdfunding?,0,0,0,0,0,0,1
+2020-8218b294a56be1ac,98_3,CAR_368d47d2a834783b7c05bb45aa97f415234285b8,How much less water is used to produce vegetables compared to meat?,1,1,1,1,1,0,1
+2020-8b275385e52cfba4,100_5,MARCO_2911602,Which one of dental implants or crowns is more expensive?,2,2,4,0,2,2,4
+2020-2da8a20227924239,100_2,MARCO_5561851,"Oh, what can dentists do to fix a chipped tooth?",1,2,3,3,2,3,2
+2020-bc9274bb2ba97978,83_8,MARCO_5565574,What would happen if the bees died out?,0,0,0,0,0,0,0
+2020-f842eea74801721b,90_4,CAR_383972ad01989574269ed675c93dfa68012859c5,How do the freighter versions of the Airbus A380 and Boeing 747 compare to each other?,0,0,0,1,0,0,1
+2020-e223cdfc111acb4c,82_10,CAR_0b4cd2b291047f7d5fe82b1cda0f12ff646db7a6,How could Co-Extra improve DNA-based testing for GMO contamination?,0,0,0,0,0,0,0
+2020-804f717e0a2a437f,103_9,CAR_0ed650d3b1e118e045e9ed6d493237fe5b54b70b,What else did John Barlow and Bob Weir write?,1,0,0,0,0,0,1
+2020-c3c28ddd9b9fd17e,97_8,CAR_346224f00c74f5ee0630bde5d6928d16c4b24a64,Tell me more about Steelers' defense scheme.,0,0,0,0,0,0,1
+2020-69e58dfc5e532680,96_4,CAR_b063a531d23f00e1e76a8f96b2e84d29625e59ba,Tell me about three star Michelin sushi restaurants in Tokyo.,0,0,0,0,0,0,0
+2020-75dfa598ed254bfe,81_5,MARCO_6115069,How do I choose a new garage door opener?,0,0,0,0,0,0,1
+2020-c96c934a942b1d7e,88_7,CAR_861ff432711018393e568b4d727642efa3ac1df2,What were popular stories told by meddahs in the Ottoman Empire?,1,0,0,0,0,0,2
+2020-71479152c7a7c1cf,95_4,CAR_af7f7c65c7f9cc61089860661a12d6242feaf593,How is sewage recycled?,3,0,0,0,2,2,2
+2020-2a5167a6573c7cce,86_5,CAR_85a400316f0e7e7a611d5ee779bbdd890df08e82,What were important ski locations used in the 2002 olympic winter games?,0,1,1,1,1,1,1
+2020-160ef0ede3042f99,93_2,CAR_40d14dbb599985d6820bbbb92e008202a0388fe7,"No, not information about Burger King's acquisition. I want to know how to open a Burger King franchise.",0,0,0,0,0,0,1
+2020-c3a03868f33d56f2,87_5,MARCO_8785622,Tell me about the Hamlin orange variety.,0,0,0,0,0,0,1
+2020-d5d00ede0b9f5860,88_7,CAR_bb72070f22dda07d4c6ce224ee377b34c31e1efc,What were popular stories told by meddahs in the Ottoman Empire?,2,0,0,0,0,0,1
+2020-d020ba0951c62f7c,81_1,MARCO_3588972,How do you know when your garage door opener is going bad?,0,0,0,0,0,0,1
+2020-52792585903b8f45,88_8,MARCO_4686320,What was the importance of the confessional millet system to the Ottoman Empire?,0,0,0,0,0,0,0
+2020-cfbc0afbbcd1df07,82_4,CAR_b9614ca049211e58b2f77d391a227d45a8286e94,What are the GMO food labeling rules in the EU?,0,0,0,0,0,0,0
+2020-e4ba939e48edb91f,99_7,MARCO_5780376,"Oh, I like fish. What foods besides fish are good sources of unsaturated fats?",3,2,4,4,0,2,4
+2020-704e1e34b02ad8d8,93_3,MARCO_6569227,Is there any financial support for the initial franchise fee of a Burger King restaurant franchise?,0,0,0,0,0,0,0
+2020-139bc9c60c3f9837,85_1,MARCO_4803473,How much does a Lamborghini cost?,4,1,4,2,2,0,2
+2020-d9ad7ac56fa1e97a,92_2,CAR_1ccb3c6ddf172eb27b8e7eea11c44d3a22d4c895,Tell me more about some shoulder exercises that could help recovery from an injury.,3,2,2,2,2,2,2
+2020-297765632b8cf9e8,99_5,MARCO_4613234,What are the differences between saturated fat and trans fat?,3,2,2,0,2,1,2
+2020-a29d9426d276aa9b,98_6,MARCO_3355846,What are the sources of proteins for vegetarians?,3,0,4,4,0,0,2
+2020-e0851d07b0d00576,89_4,CAR_90f49ad649ac18b5612ba186888e59272a641e89,Where is the Venus flytrap native to?,0,0,0,0,0,0,0
+2020-871742141613d4dc,100_2,MARCO_3067043,"Oh, what can dentists do to fix a chipped tooth?",2,3,4,3,4,4,3
+2020-a65e0fee810939c8,102_6,MARCO_8268002,When will social security run out of money?,0,0,0,0,0,0,0
+2020-97166883f8b22b67,85_6,MARCO_2524411,What is a typical day like running a food truck?,4,0,2,2,0,4,2
+2020-93df7cf543f2b96f,100_6,MARCO_6453951,What is the coverage of the crown in insurance?,3,4,4,0,4,0,2
+2020-54570328292a4f51,87_8,CAR_b02209357410c50f8025bff46b97b8a3fd68a07b,Which type of navel orange is the most delicious?,0,1,0,0,0,0,1
+2020-cd6908027a67abda,92_1,MARCO_718416,Do shoulder braces help recover from an injury?,0,0,0,0,0,0,1
+2020-639ee38bbc40f3c8,83_4,CAR_4cc4ce74223effb64f4f635401a62b076780fcf3,What can be done to stop bees from dying?,0,0,0,0,0,0,1
+2020-4925c8abb9680814,102_6,MARCO_4672482,When will social security run out of money?,0,0,0,0,0,0,1
+2020-71e41ff6caa25c0f,85_2,CAR_1b598f37925c87b3bdd2216ada3db67b31bfca7e,How does a Lamborghini compare to a Ferrari?,4,0,0,0,0,0,2
+2020-d3239bbe52acc7a8,82_5,CAR_21a81b158dcb8dca692a2b0d91161f7b4b03b7e0,Tell me about traceability tools for GMO foods in the EU.,1,1,1,1,1,0,1
+2020-a3a8f2ffb597d317,96_7,MARCO_6286343,What is the cost of living in Tokyo compared to New York City (NYC)?,1,0,0,0,0,0,2
+2020-5c412ae9741faf27,90_3,CAR_8477e99db9f9e3cc32f77176ca5845172c344184,How does the Airbus A380 fuel consumption compare to its competitors?,0,0,0,0,0,0,0
+2020-8274897f152fe30e,105_1,CAR_6a6e081e7c4a04bcc492cb9ba9afa14b28f02a70,When did the Black Lives Matter campaign begin?,2,1,0,4,0,2,4
+2020-74709c93efff843f,96_3,CAR_ccffd333441ca7c1517b6b492a60a9fed5447f7c,What are the best Yakiniku restaurants in Tokyo?,0,0,0,0,0,0,0
+2020-3a35b4136c3c71c1,85_1,MARCO_6632889,How much does a Lamborghini cost?,4,4,4,4,2,4,4
+2020-aee6b5f1617dfbb0,81_3,MARCO_3780356,How much does it cost for someone to repair a garage door opener?,2,4,4,4,4,4,4
+2020-b3c3c103a4c9f781,91_6,CAR_8bcaa65981ee4ec9f91bc3c31553c729f11e0da4,OK. Tell me about the privacy issues in social networks.,1,3,3,3,3,2,2
+2020-c1edf8927d5707db,99_6,MARCO_5028399,What are the benefits of unsaturated fats?,0,1,0,0,0,0,1
+2020-e6581446bc03361f,102_4,MARCO_3484740,When did the government start borrowing from social security?,0,0,0,0,0,0,2
+2020-fec52a2c8c384e73,82_2,MARCO_1209364,What are the pros and cons of GMO food labeling?,2,0,1,2,0,2,2
+2020-171dd81b91e99ed3,89_3,MARCO_1025322,What do Venus flytraps eat?,4,4,4,3,4,4,4
+2020-20d8a3aa73310834,92_3,MARCO_1373219,What are other exercises besides Pendulum circles for shoulder injuries?,3,0,2,2,0,2,2
+2020-a388cb077dffe4c2,92_6,MARCO_3570267,That seems extreme. What are other ways to treat shoulder pain?,3,0,0,4,2,4,3
+2020-cbbc87337013a4a4,101_4,MARCO_7503741,How old is Barron Trump?,2,0,4,0,0,4,4
+2020-26e26e430ebe4646,93_3,MARCO_7124403,Is there any financial support for the initial franchise fee of a Burger King restaurant franchise?,0,1,2,0,0,0,0
+2020-33d3f04490948231,97_4,CAR_f760f4982ac12f97fdb98b7252aa3eb2afbb36a8,Tell me more about Polamalu's Interception versus Ravens in the 2008 AFC Championship game.,0,2,2,2,2,0,2
+2020-c16fddc1c4830739,86_6,CAR_a32cbc701660af6aeeb947f99915bcacb276056b,What are the important non-ski events that happen in Salt Lake City?,3,1,1,2,2,2,2
+2020-f60d622928ad5e79,84_3,CAR_30896bbb767dac75021c093dfb1f1ed79fb825fe,How does an angel investment round compare with crowdfunding?,1,0,0,1,0,0,1
+2020-4428efb95e58dc70,82_4,MARCO_8411972,What are the GMO food labeling rules in the EU?,1,1,1,1,1,2,1
+2020-45437fb5e09d2e6d,97_1,CAR_730b168f5cfdf2c38eabf2b18ea380ae6811995d,Who are the rivals of the Pittsburgh Steelers?,3,0,0,0,0,4,2
+2020-20cc637eb2feb4bf,97_6,CAR_9806aac9cb16d08d2dced4239019aa3553510770,Tell me more about the immaculate reception of Pittsburgh Steelers.,4,2,2,0,2,4,4
+2020-d5e14c33f333d262,94_7,MARCO_136519,What are the best snowboarding slopes for beginners around Seattle?,1,0,0,2,0,0,2
+2020-a901c72debe6d698,104_10,MARCO_6456108,What are the important components of an information retrieval test collection?,0,0,0,0,0,0,0
+2020-3231c289503b5ad8,100_1,MARCO_6339870,What causes my teeth to chip off?,1,2,3,3,2,2,3
+2020-91cd605d1dd6c8e7,83_5,CAR_cab3bb6348dda7e62d4aadc3b413365d87b08805,What has happened to bee habitat?,2,4,4,0,2,2,2
+2020-3934c2c5e64b364c,104_10,MARCO_5095959,What are the important components of an information retrieval test collection?,0,0,0,0,0,0,0
+2020-d911f86fcc1204af,105_6,CAR_e9b4c1188edf656e077f446cc30ca305074c6f2e,What was the US reaction to the Black Lives Matter movement?,1,0,0,2,0,0,2
+2020-c7137198c3be90f3,102_1,MARCO_1065378,When did social security start in the United States (US)?,4,4,4,4,4,4,4
+2020-d3c7204823bc4fc3,91_2,MARCO_4334933,What is different between General Data Protection Regulation (GDPR) and European Union (EU) Data Protection Directive 95/46/EC?,1,0,0,1,0,1,1
+2020-df977b696a5ef252,89_4,CAR_8af262c01e3c24acec0359c181411f5b6d744f66,Where is the Venus flytrap native to?,4,4,4,4,4,4,4
+2020-9786e1f8faa71cfe,81_1,MARCO_2950628,How do you know when your garage door opener is going bad?,1,0,0,0,0,0,1
+2020-6471f131b0b1e7ec,88_4,CAR_1c19cb1e2a8b33febc660f86b3a14b4d85fec878,Why was the Ottoman Empire important?,1,0,0,0,0,0,2
+2020-2d3c3a6feb5491ea,92_1,MARCO_1785110,Do shoulder braces help recover from an injury?,1,0,0,0,0,0,2
+2020-75d790c6dc6cc927,99_4,MARCO_6167066,What should I eat to improve high cholesterol?,3,2,3,3,2,3,2
+2020-80aa4ce1cb87221a,103_2,CAR_9a1b3820aff0a7a7a2093584950f360f8cd75756,Why did the Grateful Dead allow live recordings?,1,0,1,0,0,0,1
+2020-04ea2ac766ec4589,99_3,MARCO_4440272,What are treatments for high cholesterol?,3,2,2,2,2,0,2
+2020-67df9b6b636277b1,102_3,MARCO_2247387,Who received the first social security check?,0,0,1,0,0,0,1
+2020-f1d3ec53ac1683f1,94_8,CAR_ab3263cc68495587f89390a81740b0e2c7ae85dd,What are other things to do at Mount Bachelor Ski & Sports,2,0,0,0,0,0,1
+2020-487c4e512e8cfbe4,97_8,CAR_1e5121fc43c8692689ae89053aed8095c52145ee,Tell me more about Steelers' defense scheme.,2,0,0,0,0,0,1
+2020-c0aa19ed8981f144,102_9,CAR_137323bb0b10473d5493f20f45b228b8aa02c564,How much of a tax increase will keep social security solvent?,1,2,1,1,1,1,2
+2020-c105100f17c0ad4c,89_1,CAR_d468310735178e2618696e99bc12b8d4b788400b,What is the relationship between predator and prey?,4,3,3,3,2,3,2
+2020-ae45d6133d737a7c,86_1,CAR_905f155fb5d8ab228b80508de4f3890dffca8e35,What is the climate like in Utah?,3,0,2,2,2,0,2
+2020-4fbec14934dc647c,95_1,CAR_39d66f236de0d1df5bf08eff1bf5080bad7d8514,How are waste and garbage processed?,1,0,0,0,0,0,2
+2020-4322aadfce360b94,89_7,CAR_07b0a6338e4a55856178d9c0d0a93d68ecb45109,How do populations of predators and prey relate?,1,2,0,2,2,2,2
+2020-b0b7ff70ddcc7414,95_5,CAR_1580313adf271dceaae2e2267f19e22008aa32a9,What are the pros and cons of recycling vs composting garbage?,3,1,1,1,0,0,1
+2020-33433fc30e6ae784,98_5,CAR_c65570f6faabeb40d16fbb4acd2521324770ebf0,Are there any health concerns of being vegetarian?,2,2,3,2,2,2,2
+2020-03264851ed740bac,81_6,MARCO_8270731,What does a smart garage door opener do?,3,0,4,3,0,0,4
+2020-0b0f9b3c7563e708,96_4,MARCO_3459128,Tell me about three star Michelin sushi restaurants in Tokyo.,1,2,2,2,2,2,2
+2020-fc3116db51e6acfb,86_7,CAR_eefcb283c555c83a7d5535ccf6ec7efbfa9001a9,What are some popular non-winter things to do in the Salt Lake City area?,3,0,0,2,0,2,2
+2020-47283f90829998ea,87_7,CAR_f18989c778a76543a04bb544143bd4d8669c8554,What are the different types of navel oranges?,2,2,2,2,2,2,2
+2020-4e141b741a860f77,92_6,MARCO_3570261,That seems extreme. What are other ways to treat shoulder pain?,3,0,4,4,4,4,3
+2020-b0a58ad9a67551df,82_1,CAR_7f32e519cb115a85f4a7bc88bb410a81d90bf253,I would like to learn about GMO Food labeling.,2,1,2,0,0,0,2
+2020-6ac52804b00b8dbe,103_6,CAR_800d9943daf5d6de33a2fc44759683115eee3915,What was Jerry Garcia's relationship to Jefferson Airplane?,2,0,0,0,0,0,1
+2020-3a49a225f21bcceb,87_5,MARCO_7016258,Tell me about the Hamlin orange variety.,1,1,1,0,1,0,1
+2020-e3f53f62b22044d5,99_4,CAR_99fa438999e23254d96adb52b9c9d1f18ac0d719,What should I eat to improve high cholesterol?,0,0,0,0,0,0,0
+2020-fd78d72acba7a4e1,84_5,MARCO_7306413,What are the risks of investing in startups?,2,2,2,2,2,2,2
+2020-d4cdeb1436192943,101_7,CAR_d97b7f529ae29fbdec97503dc3dd6cc77fce66f8,Does the public pay the First Lady of the United States?,2,0,0,0,0,1,1
+2020-b69ca213ddb666ae,83_3,CAR_4f6a5fe0cc6ddfef0a740b53cc2226df79b1afba,Why are so many bees dying?,2,0,0,0,0,0,1
+2020-0be235d39dfaaa64,99_4,MARCO_5107203,What should I eat to improve high cholesterol?,3,4,4,4,4,4,3
+2020-fc6ed36120bf3d6f,82_6,CAR_970cfef7e6a6a3078b864d008f111a535b387c88,What is the role of Co-Extra in GMO food traceability in the EU?,0,0,0,0,0,0,0
+2020-0edea60137f5364c,96_6,MARCO_4336241,Tell me what other fun things there are to do in Tokyo besides eating.,2,0,0,0,0,0,0
+2020-62e988276ed353c7,88_5,CAR_d59a271dbf13bfc28b9887522bc707e3217ebdd9,What was the culture like in the Ottoman Empire?,2,0,0,0,0,0,2
+2020-56ba8587a76d7975,102_3,MARCO_1476700,Who received the first social security check?,0,1,1,0,1,0,1
+2020-9fef370f1d79a1e0,99_4,MARCO_8461277,What should I eat to improve high cholesterol?,3,3,3,3,3,3,3
+2020-fd7b3a3ca47a12f8,88_10,CAR_6d330bdc25870da79c85012a68823a6fbc7af2f9,What is the historical importance of the confessional millet system in the development of national identities?,3,2,3,3,3,2,2
+2020-f5e60f3d733c7614,100_4,MARCO_1537943,How does an implant compare to a crown?,2,2,0,0,2,2,2
+2020-3f37e69bab1a2d31,99_5,MARCO_1030085,What are the differences between saturated fat and trans fat?,3,2,2,0,1,2,2
+2020-81f08e4ca0c6ce33,88_3,CAR_13722610770a00b90b859bb39d882a66cf5feef8,How did the Ottoman Empire govern?,4,3,2,3,3,3,2
+2020-16f189b6c9c92ab9,100_5,MARCO_1866919,Which one of dental implants or crowns is more expensive?,2,1,1,0,0,2,2
+2020-e2959aa005c1dc62,81_4,MARCO_1945736,How much does it cost to replace a garage door opener?,4,4,4,4,2,4,4
+2020-3f329eefb999448c,83_4,MARCO_8266706,What can be done to stop bees from dying?,2,4,4,3,2,2,2
+2020-41795789cc82e1df,99_8,MARCO_7862338,What types of unsaturated fats does olive oil contain?,2,2,1,0,1,1,1
+2020-3fb4c39e8dbe281b,89_10,CAR_82290ded7f410ea33b72b8216f6d8395327db6be,What are examples of apex predators?,4,0,4,0,4,4,2
+2020-e45126f4a8220170,96_1,CAR_5a9d6122e2dd3cf8b21e3dc701fe9212bdaf5689,How do you make Japanese Yakiniku ?,1,1,0,0,0,0,0
+2020-bfed2c07b087d481,102_7,CAR_4d8e23fe50edf2b773c193b7307da35b7fa6ad09,Wow! What will happen if social security runs out of money?,4,2,2,0,2,2,2
+2020-450bdf88e46ae5fa,94_2,MARCO_2328170,Interesting. That's later than I expected. Who were the winners of snowboarding events in the 1998 Winter Olympics?,2,2,2,1,2,2,2
+2020-e02aee92078a4829,82_1,MARCO_4212033,I would like to learn about GMO Food labeling.,2,1,0,0,1,0,2
+2020-e95953e20616312c,98_2,CAR_8a1e4178d0cce6741cfbe9904e4f53bd6a88a42c,Oh that much water? How much water is used in meat production?,3,3,2,3,3,2,3
+2020-a3e1a71e40606096,89_1,MARCO_2352799,What is the relationship between predator and prey?,2,0,0,0,0,0,1
+2020-98061ecd8a55e45b,83_2,MARCO_7679417,Why doesn't honey spoil?,3,4,4,3,3,3,3
+2020-132db2ee97269442,94_8,CAR_bb79143a2ee0e4c388aed481d5989db9338bcb8e,What are other things to do at Mount Bachelor Ski & Sports,1,0,0,0,0,0,1
+2020-7cee2f8638087ade,99_3,MARCO_6091819,What are treatments for high cholesterol?,3,2,2,2,2,2,2
+2020-ae3dff680dd3eea0,105_4,CAR_a8c68fe8d171a41003174ae8228221662dccd882,And how what happened to Michael Brown?,2,0,0,2,0,0,2
+2020-79d38f91aad0030c,92_4,MARCO_8137250,How do I know if my shoulder pain is serious?,1,0,0,0,0,0,1
+2020-f8646e5ab77811a9,88_3,CAR_15245ac3c2637fff3cbd56c1ab548dc651b4c6a0,How did the Ottoman Empire govern?,2,0,0,0,0,0,2
+2020-be8b172d1c9d1c49,97_4,MARCO_8229177,Tell me more about Polamalu's Interception versus Ravens in the 2008 AFC Championship game.,0,0,0,0,0,0,0
+2020-a1c4acf3ceb8988c,92_6,MARCO_3622910,That seems extreme. What are other ways to treat shoulder pain?,3,0,2,3,0,2,2
+2020-1ca6ff2e88f6c919,94_5,MARCO_7021322,What else besides bindings do I need for my first time snowboarding?,3,0,0,2,0,2,1
+2020-c54ca51cf099bc0b,88_3,CAR_f5c6a44da73170943b37bb6e5be690891fca40e1,How did the Ottoman Empire govern?,3,2,2,3,2,0,2
+2020-ef1074aa155cbac8,92_4,MARCO_6624673,How do I know if my shoulder pain is serious?,3,2,2,2,2,0,2
+2020-11619047cfa2bc8a,101_2,MARCO_6139006,What did Melania Trump do before she was married?,2,0,0,0,0,0,1
+2020-8bf5ea76731709b0,94_6,CAR_f0cd61af9f8cbb6ba68bd87982ea8f05cba785cf,How can I teach myself to get started snowboarding?,2,0,0,0,0,1,1
+2020-12874fc62897c35e,95_1,CAR_f5e8e9c65b2a28865b135e475ebaa47bf70c29d4,How are waste and garbage processed?,3,2,2,0,2,2,2
+2020-e2e11a7748c56ae5,85_6,CAR_ff0fa988a046f267d20ce8f2c0f43b9ce85443d9,What is a typical day like running a food truck?,2,0,1,0,0,0,1
+2020-0888990350791063,89_10,MARCO_9383,What are examples of apex predators?,4,0,4,2,0,2,2
+2020-a7402a3378e32e0a,99_7,MARCO_4251887,"Oh, I like fish. What foods besides fish are good sources of unsaturated fats?",3,2,4,4,2,4,3
+2020-5df01a8e5dca3f2d,103_8,CAR_9de8964e257b549f775806cdc4e23b862f025b2f,Who wrote Cassidy?,1,0,0,0,0,0,1
+2020-170541f4010fa7a4,98_1,CAR_1aa3cdd44b7a80f0e37cfc3fcd42c2dab9b58e15,What is the environmental cost of food production?,2,0,0,0,0,0,2
+2020-7584c038ca4d725f,83_7,MARCO_4605701,What is the cause of colony collapse disorder?,2,0,2,2,2,2,2
+2020-03471ac4ed1e825a,98_7,MARCO_4465612,Can you show me vegetarian recipes with almonds?,2,0,0,0,0,0,1
+2020-173db2d6f1a4a372,88_7,CAR_555d6761b3b8de4946b46a5210339981ee96daef,What were popular stories told by meddahs in the Ottoman Empire?,2,2,4,2,3,2,3
+2020-1c9cd79937d6c9ac,83_1,MARCO_611988,What are some interesting facts about bees?,2,0,0,0,0,2,2
+2020-7e98267648a3b0a2,90_7,CAR_9e05b351f2c9f114b275936c067499d26642284c,What is the newest version of the Boeing 777 and what is better about it?,1,2,2,2,2,1,2
+2020-eb6134b0ad65971b,103_10,CAR_9d3625cae5e76ff92670929e17dcb257033c48ec,Why did the Grateful Dead break up?,3,0,0,0,0,0,2
+2020-82dc32f46959fe0a,92_7,MARCO_3135564,How do I stop my shoulder from hurting at my desk?,2,2,2,2,2,0,2
+2020-71505b5e755e030e,92_7,MARCO_6224411,How do I stop my shoulder from hurting at my desk?,4,0,2,1,0,0,2
+2020-b571987e30a44e3c,102_5,CAR_994a1672ba9d98458e8598543469c88da71c5211,How much money is owed to social security?,4,0,2,3,0,4,4
+2020-c91d9df35f350733,101_10,MARCO_7411708,What does Jared Kushner do at the White House?,1,1,1,1,1,1,2
+2020-ee86b096be8db786,85_3,MARCO_1739207,Interesting. How much does a pimped-out food truck cost?,1,0,0,0,0,0,1
+2020-a1d2a7f6aaa0902f,98_4,CAR_458e951525e0da73ae38dc8f77c6e83643ac3684,What are the benefits of being vegetarian to the environment?,1,0,0,0,0,0,1
+2020-7c362fc513d56b0c,95_6,CAR_d9610f897c12b73c7a4d4243a27a73545b23201c,Tell me more about biodegradable plastics.,2,3,3,3,3,3,2
+2020-02b131a0fcce29b3,89_10,CAR_663bd4fedb6046220de8037c8a247f413fef71c9,What are examples of apex predators?,4,0,4,2,2,2,2
+2020-52a3f41706d872a7,97_3,CAR_356c265f573a55417adb432022b0f208171cd4d9,What are notable moments in the Ravens and Steelers rivalry?,4,0,0,0,2,2,2
+2020-031b8193c4a184a2,104_13,MARCO_875997,What are important online evaluation metrics for web search?,2,0,0,0,2,0,0
+2020-4135404109ffe999,103_5,CAR_44d265da93125dd62418a10e20c2dbbaeafd390e,How did Jerry Garcia lose his finger?,1,0,0,0,1,0,1
+2020-caff4e633ffdaa9f,94_1,CAR_532dece5f3042428504d325855159d5d8e63dc63,How did snowboarding begin?,1,0,2,2,0,0,2
+2020-4e8850f09c61c100,98_6,CAR_160d033ca22604106fc2531b0eb1547f0ae2ee3a,What are the sources of proteins for vegetarians?,4,4,4,4,4,4,4
+2020-0413dd722855ec3e,95_4,CAR_6a36e4d926f0a4adbfa1161479e2ed9c8f32e9a4,How is sewage recycled?,2,0,0,0,2,0,2
+2020-f5efffd45e4fcb14,85_2,MARCO_3246903,How does a Lamborghini compare to a Ferrari?,1,2,2,2,2,2,2
+2020-be676fd60e44dd83,99_3,MARCO_5358431,What are treatments for high cholesterol?,1,0,0,0,0,0,2
+2020-fe708ececc2f3674,86_3,CAR_743a30660067e86bf62a4e18e78002d4638e420e,What is the main economic activity of Salt Lake City?,2,0,0,0,0,0,2
+2020-ff9fdea780855985,89_4,MARCO_3537980,Where is the Venus flytrap native to?,4,4,4,4,4,4,4
+2020-171a8e74c4755481,89_1,MARCO_8506718,What is the relationship between predator and prey?,4,4,0,0,3,0,2
+2020-50d86a2e8686ec22,104_13,CAR_fea3f5afe60b84928de49ef9a2b71d1329667e01,What are important online evaluation metrics for web search?,2,0,0,2,2,2,2
+2020-376f850a701f5c22,88_6,CAR_a9150185800579050080c1c56166a6754db3e8b6,What was the role of storytellers in the culture of the Ottoman Empire?,1,2,1,2,2,2,2
+2020-a0392ea591ead345,83_3,CAR_94181c44870a0d1c71ec328736ce99874e45cc58,Why are so many bees dying?,3,0,0,2,0,0,2
+2020-e728e630be0f9d08,83_4,CAR_82197c51b790b68b445e242f2ff2f8c37d4c33ad,What can be done to stop bees from dying?,3,0,2,2,0,2,2
+2020-050f3fb176284ba2,81_2,MARCO_4516817,Now my garage door opener stopped working. Why?,2,2,0,2,2,2,2
+2020-f4b515f12c34a0cf,88_10,CAR_9e5e991cf366efd8d9b5001460ba9fcccb7f9159,What is the historical importance of the confessional millet system in the development of national identities?,2,2,2,2,2,2,2
+2020-533e5b7ff49982dd,81_4,MARCO_8052397,How much does it cost to replace a garage door opener?,4,4,3,4,2,4,4
+2020-eaa12670d0a9e2c3,101_9,MARCO_3891243,Does the public pay Jared Kushner?,1,0,0,0,0,0,1
+2020-205c1117bfd940e0,89_3,CAR_005ae3e7f4cc1322074eca098b4a11482ff5a857,What do Venus flytraps eat?,1,0,0,2,0,0,2
+2020-328c282ebec3f78c,104_1,CAR_810595573007922a51d5e9dac0d7f27ef4a27dfc,Who are some of the well-known Information Retrieval researchers?,2,0,0,0,0,0,1
+2020-7cf0d41ac009d638,82_6,CAR_cff55d2fcd48a7424a931863905588df1580092c,What is the role of Co-Extra in GMO food traceability in the EU?,4,1,0,0,1,0,2
+2020-7be446de643526f3,101_2,MARCO_3971926,What did Melania Trump do before she was married?,2,0,0,0,0,0,2
+2020-0ac095b98fa07ed1,101_5,CAR_356248bd046b36f028d0f40390f3f5843faf6aad,Donald and Melania Trump met at the Kit Kat Club?  Where is the Kit Kat Club?,2,0,0,0,0,0,2
+2020-e7d3766fffb1845a,97_2,CAR_557280d5e7b6207b5d7e86a3550ac67153f74bc4,What are notable games between Baltimore Ravens versus Pittsburgh Steelers,2,0,0,0,0,0,2
+2020-750da10186100019,88_8,CAR_f859851dbe9a557ff50f82433dbc6ded3e7bdef7,What was the importance of the confessional millet system to the Ottoman Empire?,3,1,1,1,1,2,2
+2020-8be59e3887515555,83_3,CAR_69dd79d01d546df5caed0865fefec46a3a4b4f6b,Why are so many bees dying?,1,0,0,0,0,0,0
+2020-dfe47368ec7e1ace,97_4,CAR_db56a1be296117d55bd5568660d7226b56658fa7,Tell me more about Polamalu's Interception versus Ravens in the 2008 AFC Championship game.,0,0,0,0,0,0,0
+2020-fe8d699a132112b9,102_2,MARCO_6408128,Was social security mandatory?,1,0,0,0,0,0,4
+2020-37a6837abdd01848,85_5,MARCO_3556731,What makes a good food truck location?,1,0,0,0,0,0,0
+2020-c5a68d8f852a5ed5,99_7,MARCO_1919482,"Oh, I like fish. What foods besides fish are good sources of unsaturated fats?",3,0,0,0,0,0,0
+2020-f3b47a450833979d,89_2,MARCO_1712829,What do predator plants eat?,4,0,0,0,0,0,2
+2020-735acc9317ca297a,100_3,MARCO_6588895,What are the differences between dental crowns and veneers?,1,0,0,1,0,0,2
+2020-1b23e49c38f39dc7,90_3,CAR_34e5cf8110f5b9b2f88286dc55f7c39f4a56c0d3,How does the Airbus A380 fuel consumption compare to its competitors?,3,4,2,2,2,2,2
+2020-7c65492ecc89ecbd,101_2,MARCO_2542442,What did Melania Trump do before she was married?,3,1,2,4,2,4,4
+2020-a3a3787f2c7d9fff,101_4,MARCO_3584472,How old is Barron Trump?,2,1,1,0,1,2,4
+2020-4cccfc35cc820239,102_7,MARCO_1555048,Wow! What will happen if social security runs out of money?,1,2,0,0,2,0,2
+2020-8abe9355037a8039,105_2,MARCO_251117,Tell me more about the shooting of Trayvon Martin.,2,3,2,3,2,4,3
+2020-21a0249d975412db,86_6,CAR_075df462fb8294091d7263cf79d829e854cd0914,What are the important non-ski events that happen in Salt Lake City?,2,2,2,2,2,2,2
+2020-23202ba14bc40ec3,85_6,CAR_7138daf1aac099a48cd189edbf3ca125496f7809,What is a typical day like running a food truck?,2,0,0,0,0,0,2
+2020-f301ddb31fcd4dfd,91_1,MARCO_4334930,What is the purpose of the General Data Protection Regulation (GDPR)?,3,4,4,3,2,4,2
+2020-76e0caec4d4ee2ca,91_8,CAR_cfc17a5422c98785d8da6e22bff60a8a66596b0c,What are the symptoms of social network addiction?,2,2,4,2,2,2,2
+2020-3780e99c995dce19,86_4,CAR_caf48f982f2c835788167f0e6615754883225b30,What was the impact of the 2002 olympic winter games on the economy of Salt Lake City?,2,2,2,2,2,2,2
+2020-007a0b9497900dba,92_5,MARCO_2914970,When should you consider shoulder surgery?,3,0,2,3,2,2,2
+2020-99dcc9b48a00973c,95_8,MARCO_5400511,How is corn oil used to make biodegradable plastics?,1,1,1,1,1,1,1
+2020-d877e5b6da9967a3,105_2,MARCO_2485533,Tell me more about the shooting of Trayvon Martin.,2,2,2,3,2,2,2
+2020-8450a87da2515238,94_1,CAR_fbc3b914b1e1b47e86832ed5a7c91718b19120ce,How did snowboarding begin?,4,2,2,4,2,3,4
+2020-4c8927bea35d2d06,102_2,MARCO_1843594,Was social security mandatory?,3,0,0,0,0,0,2
+2020-e0fdba342d222b6f,93_4,MARCO_6360027,How much does a Burger King franchise owner typically make?,1,1,0,0,4,2,2
+2020-85034b2b2d773edb,82_7,CAR_8bf5bb3cdb22b1e9d5ced03d23df1a8ab9f77bdd,How is food tested for GMO contamination?,1,2,2,2,1,2,1
+2020-833dc8d9a152f49f,99_1,MARCO_654122,What is high blood carbon dioxide?,2,0,4,4,4,4,3
+2020-6d13070f6c890593,86_7,CAR_c824cdb7c12beaf4c64ad863bc83aa693c92fe6e,What are some popular non-winter things to do in the Salt Lake City area?,2,0,0,0,0,0,2
+2020-e3c5d3e24be387f8,103_9,CAR_d20a5bf2712da8143454e2617246c6a9b9392cfd,What else did John Barlow and Bob Weir write?,4,4,2,0,4,2,2
+2020-c588406d757c5a49,92_3,CAR_167ebcb32db9c78056ead3089ef5697233db723b,What are other exercises besides Pendulum circles for shoulder injuries?,3,0,0,2,0,2,2
+2020-771e622ce10bb853,96_7,MARCO_8509114,What is the cost of living in Tokyo compared to New York City (NYC)?,4,2,2,2,2,2,4
+2020-655cd4b5d4de0c60,101_3,MARCO_3613104,Does Melania Trump have children?,2,4,4,4,4,4,4
+2020-de449e7698887d2c,100_7,MARCO_3873713,What is the coverage of the crown in medicare?,2,0,0,0,0,0,2
+2020-337315650de8e8c2,83_2,CAR_739b5c15c5854e83be79fc67846d17f986cb3a04,Why doesn't honey spoil?,2,0,0,0,0,0,2
+2020-fcddb0724441ba57,95_8,CAR_d23c893f33166726da1826d4fae7e6cceb973c6f,How is corn oil used to make biodegradable plastics?,2,1,1,1,1,1,2
+2020-72ff1c59500ddee0,100_7,MARCO_7584287,What is the coverage of the crown in medicare?,2,0,0,0,0,0,2
+2020-de4c32f36435f117,98_6,MARCO_7088901,What are the sources of proteins for vegetarians?,4,0,0,3,0,0,4
+2020-ff8ce79bb02ba8d4,98_1,CAR_af469eb9dc99af4caeaa0cc0a264e1a9f75132ea,What is the environmental cost of food production?,4,0,0,0,0,0,1
+2020-2a1f732a8a8ce40e,82_10,CAR_fa6845f7274f80985362fd9bbe9895e92a55189a,How could Co-Extra improve DNA-based testing for GMO contamination?,4,2,2,3,2,2,4
+2020-ba1ad470f2d6d5b5,90_5,CAR_4e81f16a574a10e8a0b83d3b7080518e47048775,Why did the Airbus A380 stop being produced?,2,0,0,0,0,0,1
+2020-aa7d0c0ac00fd85f,105_4,MARCO_8137345,And how what happened to Michael Brown?,2,0,0,3,2,4,3
+2020-a7c9ed3e797a2a44,84_2,MARCO_2918783,Tell me more about angel investment rounds.,1,0,1,2,0,0,2
+2020-f402ca711fa5b295,98_7,MARCO_4085024,Can you show me vegetarian recipes with almonds?,4,2,2,0,2,0,2
+2020-a16f22f4952b5347,85_8,MARCO_8598012,What are some good examples of successful food trucks to learn from?,3,0,0,0,0,2,1
+2020-47d5541c3969db72,90_8,CAR_47b1f10781624d0ad9352ee500681d6f33888c73,What are the differences between the Boeing 777X-8 and 777X-9?,1,0,0,0,0,0,2
+2020-d47dfcf0f7b67a77,88_5,CAR_242cf8015e31f8049804e0bf57898716d8e9145f,What was the culture like in the Ottoman Empire?,2,2,2,2,2,0,2
+2020-14fd855cdec42695,103_6,CAR_aae34b4c6afdf6bebb423d54bcf61902e3b7c6bb,What was Jerry Garcia's relationship to Jefferson Airplane?,2,4,1,0,4,0,2
+2020-ec7430a924131e55,101_8,MARCO_8121879,Does the public pay Ivanka Trump?,1,0,0,0,0,0,2
+2020-9d2e50f31d53cc4a,104_1,CAR_08bb38d93b5e125a39063072ec43db83a42b7d26,Who are some of the well-known Information Retrieval researchers?,2,2,4,2,4,2,2
+2020-c9a82a722bc7be5e,97_2,CAR_0677f6a1ae8cabfa58987b1bc29119d9d6d11b61,What are notable games between Baltimore Ravens versus Pittsburgh Steelers,2,0,0,0,0,0,2
+2020-7eab9477e25f7fc8,88_4,MARCO_6462065,Why was the Ottoman Empire important?,3,0,0,0,0,2,2
+2020-a6185fb4188a80cf,92_4,MARCO_750560,How do I know if my shoulder pain is serious?,3,2,2,2,2,2,2
+2020-ac122ecc7ea07642,87_1,MARCO_7016259,What are the different types of orange trees?,2,0,2,2,2,2,2
+2020-2fb4304c16d1bcfe,81_3,MARCO_1381086,How much does it cost for someone to repair a garage door opener?,3,4,4,4,4,4,4
+2020-a576f916f059ad43,92_2,CAR_99b852e44c545bda641c4c12a6497ea5844505f6,Tell me more about some shoulder exercises that could help recovery from an injury.,3,2,2,2,2,2,2
+2020-87f61aadf53fb242,100_6,MARCO_6274836,What is the coverage of the crown in insurance?,4,4,4,2,4,2,4
+2020-8cf11f8aba55c953,103_3,CAR_75e7bb5d120993c03a00371775ef6c4ed913fa61,Did the Grateful Dead have a number one hit?,1,0,0,0,0,0,1
+2020-f50a7f2e101904d9,83_7,CAR_2b00c2ca451f0e5661620148b13e6a7466630e43,What is the cause of colony collapse disorder?,2,4,2,2,2,2,2
+2020-62d71403f3b55a94,103_4,CAR_308b87976db5e302e6f1e8d38769cc1ef487617b,Who was the leader of the Grateful Dead?,3,0,0,0,0,0,2
+2020-442ade70d9a6e09b,90_6,CAR_59f2a1b0064dc58c66dfb02e203b6146aad050d7,What was Boeing's response to compete with the Airbus A380?,3,0,0,0,0,0,1
+2020-3544c913b147b66c,89_1,MARCO_1732659,What is the relationship between predator and prey?,4,4,4,4,4,4,4
+2020-935388f60314541a,85_7,MARCO_1739204,How can I run a successful food truck?,2,1,1,0,1,2,2
+2020-8fa4688c220b3a2b,94_7,MARCO_997537,What are the best snowboarding slopes for beginners around Seattle?,2,1,1,1,1,1,1
+2020-f2a521c892500ed6,92_7,MARCO_3687890,How do I stop my shoulder from hurting at my desk?,4,2,2,2,0,2,2
+2020-2d5f64252f1330e7,103_9,CAR_05bd494156ef65ea223a4c3296dabbdce1853a29,What else did John Barlow and Bob Weir write?,1,0,0,0,0,1,2
+2020-470aa31839ba3b4b,84_6,CAR_c952ea685d4f2567d65df23bfc4b92f3850bd970,What are the different types of instruments used by Venture Capitalists?,1,0,0,0,0,0,0
+2020-974d49ac9816d26d,102_4,MARCO_5295295,When did the government start borrowing from social security?,2,1,1,1,1,0,2
+2020-9fc8c08d58bae068,89_7,CAR_2c95e6d5c9a71264c370398fbfd9b6293c855bb0,How do populations of predators and prey relate?,4,3,3,3,3,4,3
+2020-84b6ce08a9e39450,102_6,MARCO_1445020,When will social security run out of money?,4,4,2,2,4,0,2
+2020-157f7d8a1f0ce5ec,89_2,CAR_134839bbce1d2ec4d195b566d3d0dc56a3f94b68,What do predator plants eat?,4,0,0,4,0,4,4
+2020-b3a058bebd90d4a5,97_7,CAR_2d1fd89b60ca196da6b8179409e05c02060f4e79,What happened to Three Rivers stadium?,1,0,4,0,4,0,2
+2020-8930bfd2cd43241f,81_5,MARCO_1619657,How do I choose a new garage door opener?,1,2,1,2,2,2,2
+2020-a95f8b328ad4c7b4,82_6,CAR_ad707e094a5475b5b0a35ab384901cb37e750c7d,What is the role of Co-Extra in GMO food traceability in the EU?,4,3,3,2,3,2,2
+2020-fb21c2b98fb732ab,94_5,MARCO_2307706,What else besides bindings do I need for my first time snowboarding?,2,0,0,0,0,0,0
+2020-fa526621463b7586,92_2,MARCO_8396339,Tell me more about some shoulder exercises that could help recovery from an injury.,3,1,2,2,2,2,2
+2020-6e38182a903ea6fa,90_1,MARCO_4698523,Which is the biggest commercial plane?,4,4,4,4,4,4,4
+2020-86531269cc1dba77,94_5,MARCO_8399039,What else besides bindings do I need for my first time snowboarding?,2,0,0,2,0,2,2
+2020-56dc2f629d571a47,97_6,CAR_4b32d4a48054f78e6e4cd7851f041332f3433acd,Tell me more about the immaculate reception of Pittsburgh Steelers.,3,2,2,3,2,2,2
+2020-7bbfff1ee76a2ff6,97_3,CAR_92c000a4031a3464ef576fd04929237b27c80d79,What are notable moments in the Ravens and Steelers rivalry?,2,2,0,0,2,0,2
+2020-c17134e69f1690f7,105_3,CAR_4e358ef6ab22fb0e27d744fd0669d2335d9c4f46,Why was George Zimmerman acquitted?,1,1,2,2,1,2,2
+2020-92501c4f5cc61081,97_6,CAR_6dd9de811a0b4fc92ebb00118062a2c4ec87f170,Tell me more about the immaculate reception of Pittsburgh Steelers.,2,0,0,2,0,0,2
+2020-d145073e1c63affa,102_7,MARCO_8535675,Wow! What will happen if social security runs out of money?,4,2,1,0,2,2,2
+2020-6baee05b20f65782,98_5,MARCO_7672011,Are there any health concerns of being vegetarian?,3,2,3,3,2,2,2
+2020-2f39f3d86e58790a,83_4,CAR_607a9230aae388780b9adf14cf5a75b4699927a4,What can be done to stop bees from dying?,2,2,2,2,2,0,2
+2020-2f4e55f01e8f7b18,91_5,CAR_f16e6067f3feb50c5c6e49aa9531fbb5047a5916,How do big companies in the United States (US) adapt to the General Data Protection Regulation (GDPR)?,1,0,1,0,0,0,2
+2020-ea9a31da7153da85,101_1,MARCO_5077153,What is Melania Trump's religion?,1,0,0,0,0,0,1
+2020-59f4a92aba9ad26a,97_3,CAR_e31b27a3e0fea87cd402c471d18d05a5bb3c09de,What are notable moments in the Ravens and Steelers rivalry?,4,4,2,3,2,3,2
+2020-889c02f3437d6b46,83_8,MARCO_2140999,What would happen if the bees died out?,2,0,2,3,0,0,2
+2020-055440accc63d002,87_8,MARCO_2448406,Which type of navel orange is the most delicious?,3,2,4,4,2,4,4
+2020-7e6d9f5382c73dac,101_3,MARCO_7174465,Does Melania Trump have children?,2,4,4,4,4,4,4
+2020-86ca54f31a1c641a,103_9,CAR_dddf59ab9b722bddfd309c34d905526674a193e7,What else did John Barlow and Bob Weir write?,4,4,4,2,4,4,4
+2020-f45cd4549d972014,101_1,MARCO_3678207,What is Melania Trump's religion?,1,0,0,0,0,0,1
+2020-df7cc5b1377ebc44,87_1,CAR_0a23357e675226bbeb0eecb98c4e97486ea4d2c3,What are the different types of orange trees?,1,0,0,0,0,0,1
+2020-8c024e9863742150,100_4,MARCO_2095216,How does an implant compare to a crown?,3,3,3,2,2,4,2
+2020-cf5be0fcabc6025a,88_10,CAR_d54a8a8d3137dcc9ab4e5a6ee8599aba368273c9,What is the historical importance of the confessional millet system in the development of national identities?,2,0,0,1,0,1,2
+2020-c1cfebd19b878f61,99_6,MARCO_2320671,What are the benefits of unsaturated fats?,3,4,4,4,4,4,3
+2020-f5270353d50b4ddb,90_4,MARCO_2547727,How do the freighter versions of the Airbus A380 and Boeing 747 compare to each other?,1,1,1,1,1,1,1
+2020-20285d05688953f7,81_2,MARCO_7095684,Now my garage door opener stopped working. Why?,1,0,0,0,1,0,1
+2020-f6a78fb4ee352de4,101_10,MARCO_4316249,What does Jared Kushner do at the White House?,1,1,4,2,1,2,4
+2020-e593509bea9c6dd8,104_3,CAR_0c51063fb9e781181e9514270de3a04b3f06a3f9,Who are some important British Information Retrieval researchers?,2,0,0,0,0,2,2
+2020-6bdcb3705dd65597,93_5,MARCO_3577955,Is it better to be a Burger King franchisee or an independent restaurant owner?,1,1,0,0,0,1,2
+2020-391de6cd4dee7a8d,85_3,MARCO_2228679,Interesting. How much does a pimped-out food truck cost?,4,4,4,4,4,4,4
+2020-a4b5cf8303e3fbea,96_8,CAR_da02de7e8ddd102d760c255494adc829b5e1d193,What is the salary of working in foreign law firms in Tokyo?,1,0,0,0,0,0,0
+2020-45e1962a9c961796,97_2,CAR_1590f3e8ebc3e589ef2006b1efb5c056a2af74dc,What are notable games between Baltimore Ravens versus Pittsburgh Steelers,4,1,0,2,2,2,2
+2020-03dedb0d2247497e,101_10,MARCO_4157445,What does Jared Kushner do at the White House?,3,4,4,3,4,4,4
+2020-4e8a71a35485650a,95_1,CAR_8d024d7b118e5bd72f4788d22bac0f9d9ed93d02,How are waste and garbage processed?,2,0,2,0,0,0,1
+2020-477dd3c508b61646,82_9,CAR_353921d2c03d87c16645cc856d51c6e8e3848007,How does the DNA-based method work for testing GMO contamination.,4,2,2,3,2,2,2
+2020-587619b6958c2886,88_3,MARCO_2050021,How did the Ottoman Empire govern?,3,3,3,2,2,3,2
+2020-90fab6707dec9dc7,102_6,MARCO_7828169,When will social security run out of money?,4,4,4,4,4,4,4
+2020-d071d9ced72f466d,91_1,MARCO_8216373,What is the purpose of the General Data Protection Regulation (GDPR)?,1,0,0,0,0,0,1
+2020-a3571b28ed20f8d7,100_8,MARCO_5542957,Show me medicare dentists in Seattle,2,0,0,0,0,0,1
+2020-e2766617d872b4e4,90_1,CAR_946cd05990e0de135c48ee887699efd39055f936,Which is the biggest commercial plane?,4,0,0,0,4,4,4
+2020-3ea4643f823fd340,89_3,MARCO_3374051,What do Venus flytraps eat?,4,4,4,2,4,4,2
+2020-e9744a63f63f4029,82_1,CAR_70db8b7d6e14d8027db1acee1b5dace0adfe015f,I would like to learn about GMO Food labeling.,2,4,3,3,4,3,2
+2020-1d3348bc84d68738,86_4,CAR_ddd485a96d6c2d3fa6310fb9b8c32871a77d12e3,What was the impact of the 2002 olympic winter games on the economy of Salt Lake City?,2,0,0,0,0,0,1
+2020-f2af518cdc5dc330,95_3,MARCO_2857373,Why does waste compaction slow the biodegradation of organic waste?,1,0,0,0,0,0,0
+2020-f8acef8e005ecf63,85_5,CAR_30293aef8ce2545619f5e27cb9098e7f0d14ceec,What makes a good food truck location?,3,0,0,0,0,0,1
+2020-9cb444bdba2baf29,89_5,MARCO_5601020,How do Venus flytraps attract and catch their prey?,2,2,2,2,2,2,2
+2020-0651996a67d3062f,90_3,CAR_464e9614f3b9012f0064386ab69af79028cd5ffb,How does the Airbus A380 fuel consumption compare to its competitors?,2,0,0,0,0,0,2
+2020-28af2c71aa350998,86_6,CAR_df7630baa4bed9f24d63a551ce66e8fd639c5dc3,What are the important non-ski events that happen in Salt Lake City?,2,2,2,2,2,2,2
+2020-1bf71f92becf6145,89_9,MARCO_2804625,How do predators and prey influence biodiversity?,2,0,0,0,0,0,1
+2020-20c836caa541f672,99_6,MARCO_2464850,What are the benefits of unsaturated fats?,3,0,0,0,0,0,2
+2020-c8f698fcb404d5d8,91_7,MARCO_7220501,What do users of social networks get in return for by giving up their privacy?,1,0,0,0,0,0,1
+2020-e31f7c045c5fa1a9,85_2,CAR_ce99bc8758e02fe9a2eb1cf6bd93628900c30c38,How does a Lamborghini compare to a Ferrari?,4,0,0,0,0,2,2
+2020-01160cfb2c47f8dc,88_2,CAR_0a79d5002182ed9a2fac66480843cb28ab0f897a,What was the role of slavery in the labor system of the Ottoman Empire?,2,2,2,2,2,2,2
+2020-0789fcd52df3274a,87_8,MARCO_7049656,Which type of navel orange is the most delicious?,2,2,4,0,2,0,2
+2020-7f7f15007e2b6d23,100_1,MARCO_327089,What causes my teeth to chip off?,4,3,4,4,2,4,3
+2020-b196bf67faff9454,85_7,MARCO_6153983,How can I run a successful food truck?,3,2,2,2,1,2,2
+2020-eac668748e35613f,95_6,MARCO_952696,Tell me more about biodegradable plastics.,4,3,3,3,3,3,3
+2020-d44bf58d9d894b30,91_3,CAR_54a8aee4c4cc7cdd9d54c1219418f0048cffd26e,What are the privacy implications of social networks and cloud computing?,1,0,1,1,1,0,2
+2020-62ab34d610848704,91_3,CAR_b43c8dcdd1ff60c6eabbfa1d6c89688e38f8d42f,What are the privacy implications of social networks and cloud computing?,2,2,2,0,2,0,2
+2020-e92683673282bf81,84_1,CAR_fef4c224bb39283d6c8f49190c9855514e0b7fa5,How does seed investment work for startups?,4,2,3,3,2,3,2
+2020-92f387168518aee6,84_4,CAR_3290679134c490595033058ee0e8ef2ef88b19ce,How much is a typical A series investment round?,4,0,0,0,0,0,2
+2020-fbbb363580025795,83_1,MARCO_270580,What are some interesting facts about bees?,3,4,4,4,4,4,4
+2020-2e514fb6f6cd3fe6,91_6,CAR_22867438298ebd6964d4009031d0458e4c0bf852,OK. Tell me about the privacy issues in social networks.,3,3,2,3,3,2,3
+2020-682b129c050fc880,90_5,CAR_6497306a48ec3696f43b8f57d5441356b99aab12,Why did the Airbus A380 stop being produced?,1,0,2,0,0,2,2
+2020-59fdf06510b2a9d7,102_7,MARCO_4177020,Wow! What will happen if social security runs out of money?,2,2,2,0,2,2,2
+2020-5ae593cff5754d45,84_4,CAR_563f99f6315df817d33f8d8a183113bbee5ed8e0,How much is a typical A series investment round?,1,0,0,0,0,0,1
+2020-e757f91a6757aeab,99_1,MARCO_5884868,What is high blood carbon dioxide?,3,4,4,4,4,4,2
+2020-d301b98d1177dc6b,103_1,CAR_84b72171b2545081bf4a9bb29c4df4b26d154890,Why were the Grateful Dead such an influential live band?,1,0,0,0,0,0,1
+2020-0b4e24e630a1c69e,100_7,MARCO_1750692,What is the coverage of the crown in medicare?,3,0,0,0,0,0,2
+2020-30c29b9d09898cb2,89_9,CAR_abfa25a66ec138a7691d74ae35b9fd6282bdd7d6,How do predators and prey influence biodiversity?,4,2,3,3,2,0,2
+2020-086257f9c4fadbcd,99_1,MARCO_178741,What is high blood carbon dioxide?,4,4,4,4,4,4,2
+2020-cde3ce939ba27d29,96_5,MARCO_7240230,How do I make dinner reservations in Tokyo restaurants?,2,1,1,1,1,1,1
+2020-f3b3ff0c9f9e5902,87_7,CAR_43dbd3421642004dc54b0a40f5cb1ddcb6cfdc00,What are the different types of navel oranges?,1,0,0,0,0,0,2
+2020-9eb8532839f1193d,98_4,CAR_3eed6b711f1190d6fccb2c4d39f6ddf09204a6d8,What are the benefits of being vegetarian to the environment?,2,2,3,0,2,2,2
+2020-5a875258bc9f0815,89_7,MARCO_5557037,How do populations of predators and prey relate?,4,2,0,0,2,0,2
+2020-1ece3a3eedfca7db,104_12,CAR_34043b1aca4f276b3dc12a149f0e2516e4777680,What are important evaluation measures for web search engines?,1,0,0,0,0,0,0
+2020-9c7a808c6b8fd380,86_6,CAR_61aceaf6d0bb903abfa76da6fa70c74df1ad0e0f,What are the important non-ski events that happen in Salt Lake City?,4,2,4,2,4,2,2
+2020-a3b418648e6514b0,89_11,CAR_fcd38b2d873777fb363c3989a70f8019c8caf01d,Why would humans be considered apex predators?,1,0,0,0,0,0,1
+2020-9c0c56047a47f108,82_9,CAR_74d1183f157062175b71e534e2b4a17aa3ccd191,How does the DNA-based method work for testing GMO contamination.,3,2,3,2,2,2,2
+2020-8d41d521bcee1de0,87_4,MARCO_1337061,Where do orange trees originally come from?,3,4,4,4,4,4,4
+2020-6cedb8da9d06fd09,83_8,MARCO_369957,What would happen if the bees died out?,1,0,0,0,0,0,2
+2020-84a75bb88955a14e,88_4,MARCO_1869725,Why was the Ottoman Empire important?,3,2,2,2,2,2,2
+2020-1b64fa3e5ef3ebae,89_5,MARCO_2653133,How do Venus flytraps attract and catch their prey?,1,2,1,0,2,1,1
+2020-f0b0f373120ac1a9,91_1,CAR_e6bfc688dfbd57c1f1a126b60bad42538e1f60e6,What is the purpose of the General Data Protection Regulation (GDPR)?,2,1,0,0,2,2,2
+2020-9fa976d84cb8d3b1,91_8,CAR_41c1df107b7027b04b3a96e0cadcecd0f34021df,What are the symptoms of social network addiction?,3,1,2,2,2,2,2
+2020-818d3ee8f5c61cda,86_5,CAR_a3f39ea6a082bf7b84076f3b752bfd3b747e643b,What were important ski locations used in the 2002 olympic winter games?,2,0,2,2,0,2,2
+2020-b62cc56ec8d86757,104_3,CAR_1c65ae2c1130a92bbd1f35dfbd0ad406b48c81e4,Who are some important British Information Retrieval researchers?,2,2,0,0,0,2,1
+2020-aac03d0e0dc39285,81_8,MARCO_5089865,How could smart garage door openers be hacked?,1,0,0,0,0,0,1
+2020-4f48c76f91f1f787,94_7,MARCO_6181820,What are the best snowboarding slopes for beginners around Seattle?,2,1,1,2,1,1,2
+2020-ecdac6f0d7cc8daa,101_8,MARCO_3457829,Does the public pay Ivanka Trump?,1,0,0,0,0,0,1
+2020-f6d0611d0a958fc9,95_2,CAR_16d7200b4646b68b2eae01a02e1bb12781a6f10f,Interesting. What is the impact of burning waste and garbage on the environment?,1,0,0,0,0,0,1
+2020-9d2ec9fbbe0bb34b,91_4,MARCO_1109618,"Oh, Internet Protocol (IP) addresses are considered Personally Identifying Information (PII)? What is the full range of personal data defined in the General Data Protection Regulation (GDPR)?",1,2,2,2,2,2,2
+2020-9b61613a493113df,101_6,CAR_1550ecbd61962248497afd2d9f6977c59cc0640a,When did Melania Trump become a model?,1,1,1,1,1,2,2
+2020-a181fea057d19acf,103_2,CAR_395c23113eed79152d2392ee6e2d62ab17ee97c0,Why did the Grateful Dead allow live recordings?,2,1,2,2,1,4,3
+2020-bb906e987a2354e8,83_1,CAR_e2bc324a701eae5a6e2384075c93989d6b298bbf,What are some interesting facts about bees?,3,0,0,2,2,2,2
+2020-904d016986d8edec,105_7,CAR_43e0c0e6f6f4d77836651a869bbbfb753efcd21c,Tell me more about the Blue Lives Matter movement.,3,1,2,2,2,2,2
+2020-f3cd2110f158804b,100_5,MARCO_1866917,Which one of dental implants or crowns is more expensive?,3,2,4,0,2,2,4
+2020-f9ec8164d2b61150,82_4,CAR_9727b05a936eee2b477f4fb5d5276da27dabd9d4,What are the GMO food labeling rules in the EU?,3,2,2,2,2,3,2
+2020-12762b5741c63ca3,102_9,CAR_e5b525f8679f8c1bed961f5b34e2271e3725cd85,How much of a tax increase will keep social security solvent?,3,4,2,2,4,2,2
+2020-adbf8ac580db3b2c,84_2,CAR_bb411b4a406b48c3121704d728dc2f93ed2f69ae,Tell me more about angel investment rounds.,3,0,0,0,0,0,2
+2020-8264eb0b54e15360,103_1,CAR_8a34662db7457e16865ed165788feaf049924f7c,Why were the Grateful Dead such an influential live band?,3,0,0,0,0,2,2
+2020-b8285a6e3ae44dd8,85_8,CAR_b883f1a3da907f244282172cfdbd01f3e3905d0e,What are some good examples of successful food trucks to learn from?,4,2,2,3,2,2,2
+2020-0b3bdd8a38fa6901,82_2,MARCO_3851669,What are the pros and cons of GMO food labeling?,1,1,0,0,0,0,1
+2020-4fe23c3b11663718,89_9,CAR_687e2f172136457f76c7446807568880b361fb90,How do predators and prey influence biodiversity?,4,2,2,2,2,2,2
+2020-801b85c66577280f,81_1,MARCO_6154877,How do you know when your garage door opener is going bad?,2,0,0,0,0,0,2
+2020-5486254c752c231e,84_1,CAR_c170f5601a3587670b18580193f245da1db29f6e,How does seed investment work for startups?,2,2,2,2,2,2,2
+2020-e33b9a6624ebe9d5,89_7,MARCO_2432771,How do populations of predators and prey relate?,4,4,4,2,4,3,2
+2020-65bedd5a5b2ee1d9,86_1,MARCO_3989937,What is the climate like in Utah?,4,4,3,3,3,4,3
+2020-fd7aecd1eb74a95e,103_8,CAR_7dccc5c94027adc8a3712098cca22b580a284369,Who wrote Cassidy?,4,0,4,4,4,4,4
+2020-8b9b3aa8bf6fada4,94_6,MARCO_4840968,How can I teach myself to get started snowboarding?,1,0,0,0,0,0,0
+2020-24130fcfc18bb847,103_4,CAR_ddb1c00053916c789c1df5da19c77d83d9829a9e,Who was the leader of the Grateful Dead?,4,1,4,0,1,4,4
+2020-4847a027d0ebdd92,88_8,CAR_1279df12818f0a4ebd09d7c2cfbe209f1ed50e7f,What was the importance of the confessional millet system to the Ottoman Empire?,1,0,0,2,0,2,2
+2020-fddab25c443b1402,81_2,MARCO_4516818,Now my garage door opener stopped working. Why?,2,0,0,0,0,2,2
+2020-77514d0f013e6226,86_7,CAR_c10e2ccd9e152afc277d3034b940619f2c9949c0,What are some popular non-winter things to do in the Salt Lake City area?,4,0,0,3,0,4,4
+2020-429fa71cc2b221e7,82_4,CAR_11a62de61f9acb61e79afcc17bc051aebeea4f8e,What are the GMO food labeling rules in the EU?,3,2,3,4,2,2,2
+2020-16665b72b15b66ba,103_10,CAR_536851b977c8637d4ce0c1a97006422c877c4904,Why did the Grateful Dead break up?,3,0,0,0,0,0,2
+2020-17c63fc026691867,88_4,CAR_899ae6cb9af4c6143eb2af191fa7b4fab78c4735,Why was the Ottoman Empire important?,2,0,3,2,0,2,2
+2020-4d55f94ea33a5080,98_2,CAR_56e06b314d3ada41213574b39d9840aa071aa1b9,Oh that much water? How much water is used in meat production?,4,4,4,4,4,4,4
+2020-dde48a96e00788fd,82_8,CAR_13c9e6746b3b17f354633aafb3404d8ce56943ed,What's the difference between the European Union and United States approaches to testing for GMO food contamination?,1,2,2,2,2,2,2
+2020-41396c3599cdf061,101_2,MARCO_825245,What did Melania Trump do before she was married?,3,4,4,4,4,4,4
+2020-9f6dac9ee9f94776,81_5,MARCO_5665862,How do I choose a new garage door opener?,2,0,2,2,2,2,2
+2020-1e863a51d666ea59,85_2,CAR_6daf1eb9dca8be3e1d3a7122e6daf10273fe489a,How does a Lamborghini compare to a Ferrari?,2,0,0,0,0,0,1
+2020-5960f7c7306568a5,85_4,MARCO_1484072,What licenses and permits are needed for a food truck?,2,0,2,2,2,2,2
+2020-4975416c44428934,82_3,CAR_78de30bad63c8d0bc7044ebe6ee2cbd024e530c1,What are the cons of GMO food labeling?,2,0,0,2,0,0,1
+2020-171b79bb05441d25,92_1,MARCO_4724411,Do shoulder braces help recover from an injury?,1,3,3,4,2,0,3
+2020-f0f7d1bab7cb54d2,102_9,CAR_22f895f4e5ec232212f61ad953e022e274c52a6a,How much of a tax increase will keep social security solvent?,4,4,4,4,4,4,4
+2020-5dfe90b5ef7a4af6,82_7,MARCO_6309128,How is food tested for GMO contamination?,4,2,2,2,2,2,2
+2020-67b1b35a7215a9b0,96_1,CAR_831581fabbbeacfdb287b67f229c516f7b56cc28,How do you make Japanese Yakiniku ?,2,0,0,0,0,0,1
+2020-55ae58eaccf9aa41,102_6,CAR_1a699ae8c41741340cc264f29b89068d2bffc720,When will social security run out of money?,4,4,2,0,4,0,2
+2020-0d7d8e08de735d11,104_8,CAR_c56480057a9a2b42a30ab6c7208ffd6cfc2b7074,What are some recent TREC tasks?,2,0,0,0,0,0,1
+2020-38eb4804dcf5f61b,84_1,CAR_93d0fff862a14bf4e4004a3f5594802c3cb31beb,How does seed investment work for startups?,1,0,0,1,0,0,1
+2020-5ee62256faa56c5c,81_4,MARCO_1293772,How much does it cost to replace a garage door opener?,3,2,4,4,2,4,4
+2020-69adb6aa55d3e7f8,101_7,CAR_071949f3a76c352ff58fa931d8c85f01748c183c,Does the public pay the First Lady of the United States?,1,0,0,0,0,0,1
+2020-d34e5f415eff7e33,91_6,CAR_0095043b2a45b7cfb74b5b62090ba002a4b8628b,OK. Tell me about the privacy issues in social networks.,4,3,2,3,2,2,2
+2020-acd4519dd709b00c,100_4,MARCO_1866920,How does an implant compare to a crown?,3,2,2,0,1,2,2
+2020-6b511c1947fd2593,100_6,MARCO_4634107,What is the coverage of the crown in insurance?,4,2,0,0,2,0,2
+2020-227e14ff05d8eec1,89_3,CAR_22b8b3fa18d9b1f1ba5bc8837323f8173a878d6d,What do Venus flytraps eat?,4,4,4,4,4,4,4
+2020-6ac9e6da22de2308,105_6,CAR_e8967a67af12f46887b1251cc31e2a3d4a58e67e,What was the US reaction to the Black Lives Matter movement?,2,0,0,0,0,0,2
+2020-839769a0a2d5c7a9,104_13,CAR_41b81ffc3f09f82b7e43fe1baea23ed121019777,What are important online evaluation metrics for web search?,3,0,0,0,0,0,0
+2020-810ca329f24b42ef,89_5,CAR_351105e2e8ae229daec2d3cefd4ecbce9a431285,How do Venus flytraps attract and catch their prey?,4,4,2,4,4,4,4
+2020-e88837e68306f365,100_3,MARCO_4783628,What are the differences between dental crowns and veneers?,3,0,1,2,2,2,2
+2020-d19cdc1e73253d71,104_8,CAR_00691d50c83724b0342d0bd03ba8299b09da8b4e,What are some recent TREC tasks?,1,0,0,0,0,0,1
+2020-6364c6a5b8c0ff39,103_3,CAR_bbe3a220f7bf407f96f20f7090a9f74632a7c528,Did the Grateful Dead have a number one hit?,1,0,0,0,0,0,2
+2020-b80b94032d6b9b9c,99_8,MARCO_7262142,What types of unsaturated fats does olive oil contain?,3,4,4,4,4,4,4
+2020-01a3b5d5457ebe70,85_8,MARCO_7158431,What are some good examples of successful food trucks to learn from?,1,0,0,0,0,0,1
+2020-768c976cb98c509f,92_7,MARCO_2897329,How do I stop my shoulder from hurting at my desk?,4,1,2,3,0,2,2
+2020-b4c4d82063490130,93_4,MARCO_6303900,How much does a Burger King franchise owner typically make?,1,2,0,0,2,2,2
+2020-0a1a06514f51a6c4,98_3,MARCO_1812584,How much less water is used to produce vegetables compared to meat?,3,2,2,2,4,2,2
+2020-1f6e79d2c99a98df,98_8,MARCO_5716594,How do you make almond flour?,3,1,2,2,0,2,2
+2020-4e1b1f9cb4d10505,102_4,CAR_5d3dd3bef1093801659f4a99f53812493e8f4681,When did the government start borrowing from social security?,3,0,2,2,0,2,4
+2020-d3c398729ad3b8d9,86_5,CAR_7408ebe73eb15e290d2359dffef30cfada5b9950,What were important ski locations used in the 2002 olympic winter games?,3,0,2,2,0,0,2
+2020-ec3cd60d31d4e495,85_3,MARCO_6322273,Interesting. How much does a pimped-out food truck cost?,4,2,2,2,2,2,4
+2020-5bed90e484d73d4a,81_5,MARCO_1778528,How do I choose a new garage door opener?,2,1,1,2,1,2,2
+2020-fb93942334f79193,105_9,MARCO_801482,What else motivates the Black Lives Matter movement?,1,0,0,0,1,0,2
+2020-e577dfd25f7e425a,89_4,MARCO_2686278,Where is the Venus flytrap native to?,4,4,4,4,4,4,4
+2020-c0490e3aeecdbe2e,94_1,MARCO_409,How did snowboarding begin?,4,2,2,4,2,4,4
+2020-e015ff98416d0418,101_7,CAR_ccb9b0fba03e718b96f7ec7830829ee5f6eee689,Does the public pay the First Lady of the United States?,3,0,0,0,0,4,4
+2020-cc70cc7d3f18eebc,99_6,MARCO_2617022,What are the benefits of unsaturated fats?,3,2,2,2,2,2,2
+2020-7e0bc093fcd01f2d,81_6,MARCO_8270734,What does a smart garage door opener do?,3,0,0,2,0,0,2
+2020-23a326f661e5663e,100_1,MARCO_4051652,What causes my teeth to chip off?,4,3,3,4,2,4,3
+2020-547e58e638cf085a,98_3,CAR_06fa6c98fc70a947e8b3a943bbe0954d9c1232d8,How much less water is used to produce vegetables compared to meat?,1,2,1,0,2,0,1
+2020-a561255868cbd90f,102_1,CAR_94e5eef1a40e0f2d81c645773d9b4c951f99985d,When did social security start in the United States (US)?,4,1,2,2,1,0,2
+2020-6746feff51765be4,101_5,MARCO_4491796,Donald and Melania Trump met at the Kit Kat Club?  Where is the Kit Kat Club?,2,2,2,2,4,4,2
+2020-77863fec73581821,105_5,MARCO_368663,"Who named the movement ""Black Lives Matter""?",1,1,1,1,1,0,1
+2020-772a13309575c149,101_5,MARCO_377728,Donald and Melania Trump met at the Kit Kat Club?  Where is the Kit Kat Club?,2,4,2,2,4,2,4
+2020-49b60754698637c6,87_9,MARCO_1926575,How do cara cara oranges compare with blood oranges?,1,0,0,0,0,0,1
+2020-723f6d88ef74008e,88_8,CAR_cb017de604b67de97119e5c101fc048a3cb9672b,What was the importance of the confessional millet system to the Ottoman Empire?,2,1,0,2,0,0,2
+2020-38cf3933e0e1bd50,89_8,CAR_0a5916002f952464f308ee67380ed990acdd68aa,Why would the roles of predator and prey reverse?,4,2,2,2,2,2,3
+2020-30008d29854f2346,89_8,CAR_8dbc619444884ed212299d68271680ffa4a22291,Why would the roles of predator and prey reverse?,4,0,0,4,0,0,4
+2020-1648cb24bb3668b9,91_8,CAR_f8f26b14d59c9e72891b6bcab50c378240b0d48f,What are the symptoms of social network addiction?,1,0,0,0,0,2,2
+2020-761455a57e6babbe,101_9,MARCO_4157439,Does the public pay Jared Kushner?,1,0,0,0,0,0,1
+2020-d379b6cc1156dbba,97_7,CAR_01d8eb9f8ae316a13526a5f0dc36961aa2072aef,What happened to Three Rivers stadium?,4,0,4,4,4,4,3
+2020-6feb698198b7774d,95_3,MARCO_2042115,Why does waste compaction slow the biodegradation of organic waste?,2,0,0,0,0,0,0
+2020-54ffcd9dd295a5ad,84_5,CAR_0c1ef03f8f0a377e5a27e3c8ac23fca495053927,What are the risks of investing in startups?,3,0,2,2,1,2,2
+2020-3d8792295e71ebc3,88_1,CAR_44c8a23b00acf1a44867da7dd2bf18d458a03b6a,Can I have some information on the labor systems of the Ottoman Empire?,3,0,0,0,0,0,1
+2020-062bb6d69434533c,104_7,CAR_14ad79757fc328eef8c44b779c7751565428000a,What is TREC for information retrieval research?,3,2,3,2,2,2,2
+2020-4105fcfa62eb3318,94_3,MARCO_8765621,What are strap-in snowboard bindings?,1,1,1,0,1,0,2
+2020-84ffbaef8cc0fff9,85_4,MARCO_1490467,What licenses and permits are needed for a food truck?,4,1,2,2,1,2,2
+2020-ed8f64cab6a0d91e,86_3,MARCO_8366393,What is the main economic activity of Salt Lake City?,1,4,0,0,0,0,2
+2020-381eaf2d21368497,84_3,MARCO_1030161,How does an angel investment round compare with crowdfunding?,2,0,2,1,0,0,2
+2020-560db7b25847645f,91_7,CAR_6bca7c398960273b4182833a4b820348ce35d009,What do users of social networks get in return for by giving up their privacy?,2,0,1,1,1,1,1
+2020-09f286adf73e9781,98_8,MARCO_702817,How do you make almond flour?,2,0,0,4,0,4,2
+2020-1ab71eba0b6aa0fc,86_1,MARCO_4846168,What is the climate like in Utah?,2,3,4,3,2,3,3
+2020-410c0512d4b690ef,98_5,MARCO_8159397,Are there any health concerns of being vegetarian?,4,3,3,3,3,2,3
+2020-ed74d6ab8da92040,92_6,MARCO_1847860,That seems extreme. What are other ways to treat shoulder pain?,1,2,2,2,2,2,2
+2020-aaf7d51411f70168,91_3,CAR_0d58a28380895154c8df45e01cfdfd70a57c65ae,What are the privacy implications of social networks and cloud computing?,2,2,2,2,2,0,2
+2020-0ac5b1ca546165f9,89_6,CAR_5ffd0aafc13b030ff9710bba4f4bd2af76b20364,What other carnivorous plants are native to North and South Carolina?,4,0,2,2,0,2,2
+2020-a2505bd248d226e5,102_1,MARCO_2398298,When did social security start in the United States (US)?,4,4,4,4,4,4,4
+2020-7ef2f020b5b65981,83_8,MARCO_4812750,What would happen if the bees died out?,3,3,4,3,2,3,4
+2020-e50a173787cf1365,100_3,MARCO_2893655,What are the differences between dental crowns and veneers?,3,2,1,2,2,2,2
+2020-772bbd0fd94d1ac0,86_4,CAR_3d5e09b836a0234bc83df5cf0dfaa68ab65159ef,What was the impact of the 2002 olympic winter games on the economy of Salt Lake City?,4,2,2,2,2,2,2
+2020-2834b05d8e15f0ac,96_8,CAR_c2c66a81eb583e22c99e8e4fc8e64a8a03a2c695,What is the salary of working in foreign law firms in Tokyo?,1,0,0,0,1,0,0
+2020-fe4b9529d92daa4d,101_3,MARCO_6960020,Does Melania Trump have children?,3,4,4,4,4,4,4
+2020-50549824de334256,94_1,CAR_aaa8e8d2819f0e02827442ced0f8d89aa202f53a,How did snowboarding begin?,4,4,4,4,2,4,4
+2020-0df4ec9186d5cd8e,88_9,CAR_7e8449ccf62ef409613cc92aea86b99b6bb50730,Why did the British continue the confessional millet system from the Ottoman Empire?,2,1,2,1,1,2,2
+2020-16b6f1db5e5be28c,83_5,CAR_d256bd4b2070f4b09ff1de021d6679070df6b2e3,What has happened to bee habitat?,3,3,0,4,2,2,3
+2020-ff34c802e252cf27,93_4,MARCO_6360029,How much does a Burger King franchise owner typically make?,1,2,0,0,4,2,2
+2020-c2e04ec6873c9d75,100_7,MARCO_3873715,What is the coverage of the crown in medicare?,3,0,0,0,0,0,2
+2020-4060b06ea46902dc,99_1,MARCO_2138974,What is high blood carbon dioxide?,4,0,0,2,0,0,2
+2020-a67184570ee9c4bf,91_2,MARCO_8112914,What is different between General Data Protection Regulation (GDPR) and European Union (EU) Data Protection Directive 95/46/EC?,1,1,0,1,2,1,2
+2020-87b6e729e5b69c58,90_1,MARCO_4811476,Which is the biggest commercial plane?,4,0,4,4,4,4,4
+2020-0dfc5c4252c226e2,102_8,CAR_538c8801c6e2af7ef56c17348105733c10387df5,Can social security be fixed?,1,0,0,0,0,0,1
+2020-408f0319a5c7dfe1,92_5,MARCO_2456427,When should you consider shoulder surgery?,4,2,1,2,2,0,2
+2020-a79d77e4ee9340bd,85_3,MARCO_5298499,Interesting. How much does a pimped-out food truck cost?,4,0,0,2,0,2,4
+2020-6e193d7fca5516aa,102_5,MARCO_3569073,How much money is owed to social security?,4,0,0,0,1,0,2
+2020-d1e04d5da488bef4,93_2,MARCO_29716,"No, not information about Burger King's acquisition. I want to know how to open a Burger King franchise.",1,0,0,1,0,0,1
+2020-552f06f4c342bcbe,99_8,MARCO_1554160,What types of unsaturated fats does olive oil contain?,3,2,0,0,2,1,1
+2020-851b2ceef6453171,97_2,CAR_d0c1c9cf87309dd26d3285350d2daa469e8b37c1,What are notable games between Baltimore Ravens versus Pittsburgh Steelers,4,0,2,2,0,2,2
+2020-c63047522aa39087,100_8,MARCO_4891202,Show me medicare dentists in Seattle,1,0,0,0,0,0,0
+2020-f797419ebd5f3c31,81_8,MARCO_4572237,How could smart garage door openers be hacked?,2,0,0,0,0,0,0
+2020-7f0f7f4879652a69,97_6,CAR_3a7fe71ea657e54de495090bf7ecea10b2baa0d1,Tell me more about the immaculate reception of Pittsburgh Steelers.,4,0,0,0,0,0,2
+2020-55358d5f6f25cc99,89_5,MARCO_6416397,How do Venus flytraps attract and catch their prey?,4,2,2,2,2,2,2
+2020-86659e0524320317,90_7,CAR_0dbae406fe1af0993211fbb3919a495dbe77cd0a,What is the newest version of the Boeing 777 and what is better about it?,3,2,2,2,2,2,2
+2020-0e981f0becf619ce,92_1,MARCO_7929340,Do shoulder braces help recover from an injury?,3,3,3,3,2,0,2
+2020-6639d71a16d7ac28,105_5,MARCO_4448912,"Who named the movement ""Black Lives Matter""?",1,1,2,0,0,0,2
+2020-992ddbedf3e105c0,91_2,MARCO_1312919,What is different between General Data Protection Regulation (GDPR) and European Union (EU) Data Protection Directive 95/46/EC?,2,0,0,1,0,2,2
+2020-5d2a1fd51b8282d4,93_5,CAR_6dcdcb4c938cf396075d717db9fcf9896ecb1666,Is it better to be a Burger King franchisee or an independent restaurant owner?,1,2,2,1,2,2,2
+2020-e3e49925f0e3e95f,87_2,MARCO_4774886,How can you tell different types of orange trees apart?,3,0,2,2,0,2,2
+2020-8100955c218761ba,102_3,MARCO_1281883,Who received the first social security check?,4,4,4,4,4,4,4
+2020-51b5127f43b82896,98_1,CAR_b2522bd40f785f78416939f518944a58acff5735,What is the environmental cost of food production?,4,2,2,3,2,2,2
+2020-e127b2f4e3f69049,102_3,MARCO_4856681,Who received the first social security check?,4,1,4,2,4,4,4
+2020-6617f57cc783c9e4,81_1,MARCO_6154872,How do you know when your garage door opener is going bad?,2,2,2,0,2,1,2
+2020-73018afcff0bf09c,90_8,CAR_8ba3c582aaac2f504e509699dc6b1d9dacfdb421,What are the differences between the Boeing 777X-8 and 777X-9?,3,0,0,0,0,0,0
+2020-5e80dc0fbb039c16,94_6,CAR_315969f42834fd291f85d942172cd1399ee473c9,How can I teach myself to get started snowboarding?,3,0,0,0,0,0,2
+2020-5172577de0b9cb98,94_4,MARCO_5174389,What's an alternative to the strap-in binding style for snowboarding?,1,0,0,0,0,0,1
+2020-d60280f3ed6ba841,90_7,CAR_1f6e8e8381e7653b30a53ae7502e573c4c2204f8,What is the newest version of the Boeing 777 and what is better about it?,2,2,2,2,2,2,2
+2020-8057baa1102aee90,100_2,MARCO_2964882,"Oh, what can dentists do to fix a chipped tooth?",3,2,4,4,4,4,3
+2020-552fc8ee590ab3e9,89_8,CAR_5a71f4deb7a54be17f21ba57ed0a4651dacb195d,Why would the roles of predator and prey reverse?,1,0,0,1,0,0,1
+2020-3fb11552735dd086,96_5,CAR_791e8ec5f5cbaeba49bd3933da04bbe24422dfa2,How do I make dinner reservations in Tokyo restaurants?,1,0,0,0,0,0,1
+2020-b97cf26883c46ac8,90_3,CAR_1a08ddb720e50cdf6389a74fe412ec3c9f0576df,How does the Airbus A380 fuel consumption compare to its competitors?,1,0,0,0,0,2,1
+2020-10feb0de0f644739,105_3,CAR_a901bfc9388c8f69f0c402c356bb01d1a9f34138,Why was George Zimmerman acquitted?,1,0,1,0,0,1,2
+2020-fc23c51775a5c67b,103_6,CAR_9bf4c9e30b33d016648146b6b4e191fe4275bf3d,What was Jerry Garcia's relationship to Jefferson Airplane?,3,2,1,0,2,2,2
+2020-ea53ca700f5220de,100_3,MARCO_6831105,What are the differences between dental crowns and veneers?,2,0,0,0,0,2,2
+2020-7e468ea013c22b5e,95_3,CAR_ceaa49bdec39db2a76a6a8528e70a6830433f8d8,Why does waste compaction slow the biodegradation of organic waste?,4,4,4,4,4,4,4
+2020-e45d1c5db61de23d,83_8,MARCO_2417740,What would happen if the bees died out?,3,0,2,2,4,0,2
+2020-accc9eb54198d744,81_8,CAR_62d4e2f9b9ad43fb297fca25e88fda265c042d87,How could smart garage door openers be hacked?,2,0,0,0,0,0,1
+2020-0bb92598245581dc,105_3,MARCO_8226396,Why was George Zimmerman acquitted?,1,1,1,2,2,0,2
+2020-54210737424b6372,93_4,MARCO_1144167,How much does a Burger King franchise owner typically make?,1,0,0,0,0,0,1
+2020-277de65d61313e6f,87_2,MARCO_5694950,How can you tell different types of orange trees apart?,2,0,1,0,0,2,2
+2020-5a3d580dd98ed978,87_9,MARCO_7016263,How do cara cara oranges compare with blood oranges?,1,1,0,0,0,0,1
+2020-78d07cc204e9bd0b,90_4,MARCO_2547725,How do the freighter versions of the Airbus A380 and Boeing 747 compare to each other?,1,1,2,2,0,2,2
+2020-70f21746ac33ce2d,96_3,CAR_222e3efaf542ff05e919009c7e475c971baba4c3,What are the best Yakiniku restaurants in Tokyo?,1,0,0,0,0,0,0
+2020-f2b231aebd64f42a,86_7,MARCO_315217,What are some popular non-winter things to do in the Salt Lake City area?,4,0,0,2,0,2,2
+2020-fcc412424a686cc9,102_9,MARCO_696489,How much of a tax increase will keep social security solvent?,4,2,1,2,2,2,4
+2020-4906e289122c8839,100_5,MARCO_535959,Which one of dental implants or crowns is more expensive?,4,4,4,0,2,4,4
+2020-77e442bb51c6cd40,95_8,MARCO_3289418,How is corn oil used to make biodegradable plastics?,3,1,2,1,1,1,2
+2020-6bfd4f0dc3f234e0,96_8,CAR_b34e6909d43d89ba4a52b2142aebc35f5ef2b37e,What is the salary of working in foreign law firms in Tokyo?,1,0,0,0,0,1,1
+2020-13391d47682e87a1,90_4,MARCO_2547728,How do the freighter versions of the Airbus A380 and Boeing 747 compare to each other?,1,1,2,2,2,2,2
+2020-8af60e017fb2b493,94_7,MARCO_2194717,What are the best snowboarding slopes for beginners around Seattle?,2,1,1,1,1,1,1
+2020-3c21f9e9051b2a39,93_1,MARCO_655622,Tell me about purchasing a Burger King franchise.,3,2,2,2,1,2,2
+2020-a107fc887a25b190,94_6,MARCO_7059624,How can I teach myself to get started snowboarding?,2,0,0,0,0,0,1
+2020-33723f1903b22a0c,88_6,CAR_edd0422f87834e2fe5eadcff2669278e0defc873,What was the role of storytellers in the culture of the Ottoman Empire?,2,0,0,0,2,2,0
+2020-2526d1e9c2913596,102_5,MARCO_2717409,How much money is owed to social security?,4,0,0,0,1,0,1
+2020-09c5f1419f93b430,96_1,CAR_92bd9fa4b84bf8b0032b74f2376caaa43c22f485,How do you make Japanese Yakiniku ?,4,1,2,0,1,1,2
+2020-4250982095701df5,104_12,MARCO_473918,What are important evaluation measures for web search engines?,2,2,2,2,2,2,2
+2020-4ca8014d328e5903,96_4,MARCO_3320569,Tell me about three star Michelin sushi restaurants in Tokyo.,4,2,4,2,2,2,2
+2020-52f8c778e5b576b5,98_8,MARCO_237169,How do you make almond flour?,3,2,2,2,1,2,2
+2020-45e000ff9f36fa1f,90_5,CAR_31188d477f7ffb259b1a6fa2d6289645d5c9f01f,Why did the Airbus A380 stop being produced?,3,0,0,0,1,2,1
+2020-00c89bb8afc17218,87_7,MARCO_4879348,What are the different types of navel oranges?,2,0,2,2,0,4,2
+2020-e5e9221cec0b04f7,95_2,MARCO_6015326,Interesting. What is the impact of burning waste and garbage on the environment?,4,2,2,3,2,4,2
+2020-1873f62e634a2fb0,101_6,MARCO_2186785,When did Melania Trump become a model?,4,4,4,4,4,2,4
+2020-94655d1c3655bb0c,85_9,CAR_0f90635d848b2a527b523d12cdf22d47cf341122,"Besides inventive flavors, what made Kogi successful?",1,0,0,0,0,0,1
+2020-ab34954c9ce8f073,84_6,CAR_45b212e24f373bf7239daa99ed62cd158aa74014,What are the different types of instruments used by Venture Capitalists?,3,0,0,0,0,0,1
+2020-4b700e1924e54aa6,104_3,CAR_8d9a125294600232c090191bbc3940ee443c376f,Who are some important British Information Retrieval researchers?,2,2,4,2,2,2,2
+2020-2e31ba5f333cffde,101_7,MARCO_3215398,Does the public pay the First Lady of the United States?,4,0,4,2,0,4,4
+2020-51e35048f2dfe43b,95_8,MARCO_2038040,How is corn oil used to make biodegradable plastics?,3,1,1,1,1,1,1
+2020-77c9aa1865abb54a,81_6,MARCO_3918505,What does a smart garage door opener do?,1,1,2,0,2,0,2
+2020-7cbab0a48ef5baa7,85_9,CAR_8be0acffb40ba65e4aa7df84f4a3661988ae717f,"Besides inventive flavors, what made Kogi successful?",4,0,0,2,0,2,4
+2020-9323196190962a79,87_5,CAR_dd2950d074e5326e5b76305d1f59e35b26157255,Tell me about the Hamlin orange variety.,4,4,4,4,4,4,3
+2020-4e532b3a4d35494a,95_6,CAR_e7dbf2edd0c825a2047aa86fa44aca3d6503e721,Tell me more about biodegradable plastics.,4,2,2,2,2,2,2
+2020-41933f5d3da6654e,104_1,CAR_fdaff8f22d6b0811a7d07c76405f1705f413163e,Who are some of the well-known Information Retrieval researchers?,3,0,2,2,0,2,2
+2020-9f1d98752f7a0b0a,101_8,MARCO_2758889,Does the public pay Ivanka Trump?,4,0,4,0,4,0,4
+2020-ebd8bb01104280a0,101_9,MARCO_5329405,Does the public pay Jared Kushner?,1,0,0,0,0,0,1
+2020-c4dad7fbf83d8acc,102_4,MARCO_3466213,When did the government start borrowing from social security?,4,1,2,4,1,4,4
+2020-ffdaa7574dae6a2f,96_1,CAR_c8abf72ab99205fe0e8ee745023a924775d3d2b6,How do you make Japanese Yakiniku ?,4,1,1,1,1,1,1
+2020-ab72a7c06caff693,88_1,CAR_970175c468f972ff4246e7b760c019586d21ae79,Can I have some information on the labor systems of the Ottoman Empire?,2,0,0,0,0,2,2
+2020-d7115caeb8eeed05,82_8,CAR_ab9b1ca2742645c88adade101ba2f631b947c43b,What's the difference between the European Union and United States approaches to testing for GMO food contamination?,2,2,2,2,2,2,2
+2020-67a63530c55660b3,91_1,CAR_1543e810e31ad80b08f252ae8d6182c3c529da0f,What is the purpose of the General Data Protection Regulation (GDPR)?,4,4,4,4,3,4,4
+2020-e72feb8657189fb7,87_1,MARCO_4984109,What are the different types of orange trees?,3,2,0,2,0,2,2
+2020-88ec0980b99cc004,89_11,CAR_32e610c39d3578f1065d52146007251bd53c4103,Why would humans be considered apex predators?,2,0,0,1,0,0,1
+2020-ceddeeb195d21a2e,82_9,CAR_5ec97f5bb36766ccac7617b4461075adea603c35,How does the DNA-based method work for testing GMO contamination.,4,1,2,2,1,2,2
+2020-e25e4697729b3028,88_10,CAR_22a02abd346e13531fea8fce7043e127b87f1649,What is the historical importance of the confessional millet system in the development of national identities?,3,2,3,3,3,2,2
+2020-8ab2bf8abe9e8c04,95_5,CAR_87556ca98a6fc337777bfb56f7e52d9ab691f3d0,What are the pros and cons of recycling vs composting garbage?,4,0,1,0,0,0,1
+2020-e98ec06377b759bc,104_13,CAR_41a5ee05efa9c31f95bd71253894fb65d67d2b79,What are important online evaluation metrics for web search?,3,0,0,0,0,0,1
+2020-9c365c14b6cd799c,82_3,CAR_5830481ea302d4ac009dfebd1bac92cce83538ab,What are the cons of GMO food labeling?,1,0,2,2,0,0,2
+2020-3916201b4f9e2d40,96_6,MARCO_2381049,Tell me what other fun things there are to do in Tokyo besides eating.,1,0,1,1,0,1,1
+2020-e8b63b8c23926559,92_3,MARCO_6224413,What are other exercises besides Pendulum circles for shoulder injuries?,4,0,0,0,0,0,2
+2020-ebf75d4d1b4d854a,82_8,MARCO_4027034,What's the difference between the European Union and United States approaches to testing for GMO food contamination?,2,2,2,1,2,1,2
+2020-b31426d3e161f2a7,87_9,MARCO_6897846,How do cara cara oranges compare with blood oranges?,1,0,0,0,0,0,2
+2020-e30d5c79bb1c0827,82_8,CAR_6edd7bd6def1573697833ad7e5a4ab56579f979a,What's the difference between the European Union and United States approaches to testing for GMO food contamination?,2,1,1,2,2,1,2
+2020-b9a6ef544059f648,103_1,CAR_1a126d799b10ffa7359f7acd0824c0dbdb90a1e5,Why were the Grateful Dead such an influential live band?,4,0,0,0,0,0,1
+2020-46de37c148a0169c,91_3,CAR_7089ffc268cef6ae809c6f3f6f909a25169b4682,What are the privacy implications of social networks and cloud computing?,2,2,2,2,2,0,2
+2020-c233deb2838ddf65,105_7,CAR_65b02ac0d89169b8b53eede76bc3c523f8158121,Tell me more about the Blue Lives Matter movement.,3,2,2,3,2,4,3
+2020-ef13020c7a236727,82_9,CAR_365c71f9c660ddec1d2d94a0611e6e8450e0e713,How does the DNA-based method work for testing GMO contamination.,1,0,1,0,1,0,1
+2020-30dd8447246a9451,95_7,MARCO_6170128,How are biodegradable plastics made?,3,2,2,0,2,3,2
+2020-f3fe947737133115,94_2,CAR_3ed1dfecd095114cca751a9acd337a0648ac624b,Interesting. That's later than I expected. Who were the winners of snowboarding events in the 1998 Winter Olympics?,1,4,2,2,4,2,2
+2020-a1ad23a3e61c4b33,85_5,CAR_c20a9ae9684abfa2b3400cd5c2ed10577c9b1e7d,What makes a good food truck location?,4,0,0,2,0,0,2
+2020-c2e61d07ce748cfd,91_5,CAR_7d2ea6ae66a2a7a0b6d7d5d317054da39bb61a9a,How do big companies in the United States (US) adapt to the General Data Protection Regulation (GDPR)?,1,0,0,0,0,0,2
+2020-db4e6f18c6c97bf7,89_6,CAR_ec54fcdf700746733a374146f24f045971115866,What other carnivorous plants are native to North and South Carolina?,1,0,0,1,0,1,1
+2020-44449f29d5c2887f,95_7,CAR_70e00b5e139e15922374cb9bca6dcbf06186e3b4,How are biodegradable plastics made?,3,2,2,3,2,4,2
+2020-9bd6376eabf4665b,98_7,MARCO_8434875,Can you show me vegetarian recipes with almonds?,4,0,2,0,0,0,1
+2020-b8839a8d52c79f9a,103_2,CAR_40ed0a06883b7317b8a247fb412859d2983321bd,Why did the Grateful Dead allow live recordings?,4,2,3,2,2,2,2
+2020-15d95fc7c057146d,89_11,MARCO_1236206,Why would humans be considered apex predators?,4,0,2,2,0,0,2
+2020-8effff98dd1898dd,83_6,MARCO_574203,What can I do to help provide a habitat for bees?,1,0,0,0,0,0,1
+2020-6cdf84c8727124d1,92_5,MARCO_2483851,When should you consider shoulder surgery?,1,0,0,1,0,0,2
+2020-93d77b678a51e542,94_3,CAR_8c4d7a7d8eee2d2d1a6c3ffdd0d61e36dc0f37d7,What are strap-in snowboard bindings?,4,3,4,4,4,0,3
+2020-a43b7bf0f2a7a0c8,83_3,CAR_8689f2df6d6593086d365ed8b5a38cf567d70f65,Why are so many bees dying?,3,0,2,2,0,2,2
+2020-2d5704d278c7a63b,81_7,MARCO_5446008,What's important for me to know about the safety of smart garage door openers?,1,0,0,0,0,0,1
+2020-7135e2ee740d60f4,101_8,MARCO_3457837,Does the public pay Ivanka Trump?,4,0,4,0,4,0,4
+2020-3042924549295aed,82_1,MARCO_888484,I would like to learn about GMO Food labeling.,3,2,3,3,2,2,2
+2020-3a68408a46b3d7ad,83_2,MARCO_1954594,Why doesn't honey spoil?,3,0,4,3,0,0,3
+2020-70d42a0b40773420,105_6,MARCO_368660,What was the US reaction to the Black Lives Matter movement?,3,0,0,0,0,0,2
+2020-9a02f2d9bc2892b4,87_2,MARCO_5082577,How can you tell different types of orange trees apart?,1,2,2,2,2,2,2
+2020-6121a770dd6f5ebf,91_6,CAR_7bf8e5ba0ede41788e45496b46b21abc6632b0a7,OK. Tell me about the privacy issues in social networks.,4,3,2,3,3,3,3
+2020-96242694a2acd04f,101_4,MARCO_3785784,How old is Barron Trump?,3,4,4,4,4,4,4
+2020-a32f574faaee1113,95_7,CAR_38db4ab9e08d1ed7b38bc3a12082cebda4050021,How are biodegradable plastics made?,2,2,2,2,2,2,2
+2020-f16ce5eff1444855,83_6,MARCO_3459870,What can I do to help provide a habitat for bees?,3,2,3,4,2,4,2
+2020-ff23dcf5e77426af,81_3,MARCO_1767683,How much does it cost for someone to repair a garage door opener?,4,4,4,4,4,4,4
+2020-fc108fe0a77a81d6,87_5,MARCO_5154347,Tell me about the Hamlin orange variety.,1,1,1,0,1,1,1
+2020-c007deb81c9d1341,87_8,CAR_01e19910d85aefe38d9823c2a2fe2afe230782cd,Which type of navel orange is the most delicious?,3,1,2,0,0,4,4
+2020-43d16b4ad29e6162,82_5,CAR_c5b65fbf5d07aed61d5ddd3cf7b8521b07fdca8e,Tell me about traceability tools for GMO foods in the EU.,1,0,0,0,0,1,2
+2020-47677e15edc09d33,95_2,CAR_5e36a45e0248be43c733fb2e2deb473fe27b6c82,Interesting. What is the impact of burning waste and garbage on the environment?,4,2,2,3,2,2,2
+2020-e7ff8636644a9ee7,86_2,CAR_480c251eadfb1e94794e7df39bb05dbe2a2f3ba4,How does the climate of Salt Lake City differ from Utah overall?,1,0,0,0,0,0,2
+2020-826e3f740e30c09d,98_3,CAR_bb48e86ee037a761d9106fd97e3393583cdb01bb,How much less water is used to produce vegetables compared to meat?,3,1,1,1,2,2,2
+2020-11bdf0661edc89dd,104_7,CAR_fc8e2e752c00d2fb23716ebee18433e7a2f29bfc,What is TREC for information retrieval research?,4,4,4,4,4,4,4
+2020-a59d73d3454c58f6,101_3,MARCO_1787319,Does Melania Trump have children?,4,4,4,4,4,4,4
+2020-4812bf32af62c592,88_9,CAR_962069989da700485cb1676f7ece41334f40dce1,Why did the British continue the confessional millet system from the Ottoman Empire?,1,0,0,0,0,1,1
+2020-cda65f03f42c1541,92_5,MARCO_2456422,When should you consider shoulder surgery?,4,1,0,0,0,0,2
+2020-e7bf4c5dd50f3c21,84_6,CAR_71d17f92e175ebd4eeaaea4b7fe3dba60d015bb3,What are the different types of instruments used by Venture Capitalists?,3,1,1,0,0,1,1
+2020-458ac46108859203,84_4,MARCO_1731453,How much is a typical A series investment round?,1,0,0,0,0,0,1
+2020-ccebc25f8a51adc6,105_5,MARCO_6399948,"Who named the movement ""Black Lives Matter""?",4,1,2,2,0,2,4
+2020-b6bc976aac2ff9c2,91_4,CAR_97f7cfe35b34daa2491dc8454e571e87cbee51a0,"Oh, Internet Protocol (IP) addresses are considered Personally Identifying Information (PII)? What is the full range of personal data defined in the General Data Protection Regulation (GDPR)?",4,2,2,4,2,2,2
+2020-57b0bd346ba59586,103_5,MARCO_7562661,How did Jerry Garcia lose his finger?,4,0,4,4,0,4,4
+2020-09a4af193ac9ea66,105_8,CAR_836727a54d92759fcf19efeb2a2c93640bc1d005,Why were Rafael Ramos and Wenjian Liu killed?,1,0,0,0,0,0,2
+2020-9ca906b15d96ea6b,105_6,MARCO_3467165,What was the US reaction to the Black Lives Matter movement?,4,1,0,1,1,2,2
+2020-25175209cd19d4fb,103_1,CAR_2111b3a29bcf78c6fff182414e3c0acd6560d58d,Why were the Grateful Dead such an influential live band?,4,2,2,0,1,2,2
+2020-5567d8f49a9b9eb4,89_4,MARCO_2874177,Where is the Venus flytrap native to?,1,1,1,1,1,0,2
+2020-54e42f387e621ad8,102_8,CAR_f26f00925a7b5b04b6c7e6732d21d2e51d09e61f,Can social security be fixed?,2,0,0,0,0,0,2
+2020-d884bc00dceb6099,104_9,CAR_c29c94dd476388eba9becce0b0c752461b2b52bf,e-Discovery?  What's that?,4,4,4,4,4,3,3
+2020-12f458bbbe9f3dfb,84_2,CAR_c9e5356f2192014b8b28d4137f6b4eadf185f43e,Tell me more about angel investment rounds.,4,2,2,3,2,2,2
+2020-b6830c5a305ae483,101_6,MARCO_343240,When did Melania Trump become a model?,2,1,2,1,2,2,2
+2020-22d13c4c63ee9b3f,83_6,MARCO_1865511,What can I do to help provide a habitat for bees?,3,4,4,4,4,4,3
+2020-5ff79ab420c2471b,88_1,CAR_49039f3853cb7b336268480ad5f7340223fede2d,Can I have some information on the labor systems of the Ottoman Empire?,3,2,2,3,2,2,2
+2020-5ee451b69b65eef6,102_1,CAR_bbc83f15757937cae761cc267ef9a0b3c8bcaff4,When did social security start in the United States (US)?,1,0,0,0,0,0,1
+2020-fdc4d92d6167ef1b,88_8,CAR_b208a298547d8119f9e53f6d6e0a9dfba605408b,What was the importance of the confessional millet system to the Ottoman Empire?,3,0,0,2,0,2,2
+2020-9407d58ac902bb89,82_10,CAR_fd24e3d6d67f82cd49351ea0ad6dc08545c6ed60,How could Co-Extra improve DNA-based testing for GMO contamination?,2,1,2,0,1,0,1
+2020-8d08447bdd38faaf,90_3,MARCO_2259494,How does the Airbus A380 fuel consumption compare to its competitors?,3,2,2,2,2,2,2
+2020-1ab6c31cfc4a9f0d,98_4,MARCO_4939552,What are the benefits of being vegetarian to the environment?,3,0,3,2,2,0,2
+2020-6101fef98f8f961e,84_3,CAR_5cd15c9dd9f2ba2f22d91aa1fad7257c3f911964,How does an angel investment round compare with crowdfunding?,3,0,2,0,0,0,2
+2020-20ac1bef15c28539,86_4,CAR_42327cf47fa455267920b346a862e59c307d2da1,What was the impact of the 2002 olympic winter games on the economy of Salt Lake City?,4,2,2,2,2,2,2
+2020-9dc91a546155c692,91_7,CAR_3fbc02ea03323aa337d279c9078b5aecab5de7d7,What do users of social networks get in return for by giving up their privacy?,3,0,0,0,0,0,0
+2020-608d29b7e272dd92,82_5,CAR_b5aff47fbcb6eb07d11fa6c865d74f5ff8f507ae,Tell me about traceability tools for GMO foods in the EU.,1,1,0,1,1,0,1
+2020-37283e30644bdca0,87_1,CAR_eaf548f8dd8ae9ea08b07cb862eb5839105a9dd9,What are the different types of orange trees?,3,0,0,0,0,0,2
+2020-f6b141b7ed3c937c,82_3,MARCO_3674278,What are the cons of GMO food labeling?,2,0,2,2,2,2,2
+2020-e43d363711bb6d91,102_2,CAR_9672e7077b764c0ad64e1c103c4e304a2c733653,Was social security mandatory?,4,4,0,2,4,0,4
+2020-c4bec0bec97d3ec0,90_8,MARCO_2181421,What are the differences between the Boeing 777X-8 and 777X-9?,3,1,1,1,1,1,1
+2020-73a45ce410bced8b,82_3,MARCO_6264519,What are the cons of GMO food labeling?,2,0,2,2,0,2,2
+2020-2d66ae0d99a358d7,81_6,MARCO_1720876,What does a smart garage door opener do?,2,0,0,2,0,0,2
+2020-859b4814950c3394,100_2,MARCO_4051646,"Oh, what can dentists do to fix a chipped tooth?",4,3,4,4,4,4,3
+2020-051a4967f8aac0f1,85_9,CAR_99a90e94458f757d9e662bbefa3a536d91be43de,"Besides inventive flavors, what made Kogi successful?",4,0,0,0,0,0,2
+2020-cb4bbf5bd1e2e455,104_6,CAR_99043d06b1bfa2a76bde2726e9edf7765fd3b72b,How did the Cranfield Experiments influence modern information retrieval evaluation initiatives?,2,4,3,3,4,3,2
+2020-d74908707e2a70eb,101_1,CAR_cdf8853addaa8bc945a08429d05c286250b8ce70,What is Melania Trump's religion?,1,0,0,0,0,0,1
+2020-9b90b68439818c9a,93_5,MARCO_3987510,Is it better to be a Burger King franchisee or an independent restaurant owner?,1,2,0,0,1,2,2
+2020-b7b1382b1fd542a1,93_6,CAR_2e673c796d28f82186a586fee95278bfae86cf49,What support does the franchise provide?,1,0,0,0,0,0,2
+2020-9c89597d601953d5,101_6,MARCO_4392878,When did Melania Trump become a model?,4,2,4,2,2,2,4
+2020-d07f7a0fe83f5689,103_5,CAR_98f34d94d83e35653ab09de97f5cd02306b506d5,How did Jerry Garcia lose his finger?,4,4,4,4,4,4,4
+2020-cbd2571b3272ab34,101_9,MARCO_5347158,Does the public pay Jared Kushner?,1,0,0,0,0,0,1
+2020-74966ed20bb613a6,97_7,CAR_d88e7869567732e2947c985b8f9e61ee4302c7cc,What happened to Three Rivers stadium?,4,4,4,4,4,4,4
+2020-050957fb40dd4d0f,93_5,MARCO_6496383,Is it better to be a Burger King franchisee or an independent restaurant owner?,1,1,0,0,0,2,2
+2020-5a2628c7713caa73,81_7,MARCO_7107975,What's important for me to know about the safety of smart garage door openers?,1,0,0,0,0,0,1
+2020-c633f514b71e979b,103_4,CAR_49529f2728dc69e895aaa9effc7d1e14a6fa2172,Who was the leader of the Grateful Dead?,4,0,4,0,0,4,4
+2020-8dbc0783d6b8851a,100_8,MARCO_5895144,Show me medicare dentists in Seattle,1,0,0,0,0,0,0
+2020-0d528e12fc562c93,97_5,CAR_064c52a703de66a3c48ac0a7acbde9ebf02b0d0e,How about Polamalu's interception return touchdown?,4,4,4,4,4,4,4
+2020-9bf4148594e1ba4a,99_2,MARCO_5884864,What should you do to treat hypercapnia?,3,2,4,2,2,0,2
+2020-a7afea2a04cc787f,104_3,CAR_2b252708e8b3342a95a3c1205cbfe673882954a8,Who are some important British Information Retrieval researchers?,1,0,0,2,0,0,2
+2020-ad7bda161e569084,96_7,MARCO_3217256,What is the cost of living in Tokyo compared to New York City (NYC)?,4,4,4,4,4,2,4
+2020-ee47e61e2b98446e,95_1,CAR_810c56cc102622313b5a0eb1c5c20586c0344ec6,How are waste and garbage processed?,4,2,2,3,2,4,2
+2020-3cec36ceda6e1bcf,104_8,CAR_fd5e2741dc60184df6657819a91a02fdf71d7e96,What are some recent TREC tasks?,2,0,0,0,1,0,1
+2020-e3b014238b851d55,84_5,CAR_e369f4efcec1fb22bdcbaf702bf1b5888ea4a0dc,What are the risks of investing in startups?,1,0,0,0,0,0,1
+2020-d528e0d48e4a9a0a,96_3,CAR_c22e615974dbd83d2faab94506b0457089a19ccb,What are the best Yakiniku restaurants in Tokyo?,1,0,0,0,0,0,1
+2020-1bd5165e1eddb764,96_3,CAR_7fcfb6f9f409a2aea3ec83aa62ee8b2406c413d9,What are the best Yakiniku restaurants in Tokyo?,1,0,0,0,0,0,1
+2020-2c5e1dbe1ad93125,94_4,CAR_e039014a95149fc9741a99e4aaa8d20f12eccf7f,What's an alternative to the strap-in binding style for snowboarding?,4,0,0,0,0,0,1
+2020-a40e874cb3699b9b,105_5,CAR_a82037ed2447237c2c6a351837bfc386b3b7f4b1,"Who named the movement ""Black Lives Matter""?",4,4,4,4,4,4,4
+2020-9271217be28ba484,97_4,CAR_6fb80f84a668b7a966ea68b1b223cc6466d5f101,Tell me more about Polamalu's Interception versus Ravens in the 2008 AFC Championship game.,4,4,2,4,4,4,3
+2020-7e3710bf3a2241de,99_2,MARCO_5538940,What should you do to treat hypercapnia?,3,2,4,2,2,2,2
+2020-9d2e0dfe18c8b9d1,100_8,MARCO_7046359,Show me medicare dentists in Seattle,1,0,0,1,0,0,2
+2020-dd080468595e5464,92_1,MARCO_7929343,Do shoulder braces help recover from an injury?,3,2,0,2,2,0,2
+2020-73589e508ea9c007,83_4,CAR_825674c34a70e9c3e5347e5e365f2893c495f90e,What can be done to stop bees from dying?,3,0,0,0,0,0,0
+2020-5051ca631187d1d3,91_2,MARCO_8090944,What is different between General Data Protection Regulation (GDPR) and European Union (EU) Data Protection Directive 95/46/EC?,2,2,2,2,2,2,2
+2020-98789fdec169c9bd,82_7,CAR_f623d3242c208ddd2671b53ffb56d657dc190ce3,How is food tested for GMO contamination?,2,2,2,2,1,2,2
+2020-470051bd30bd5b02,102_2,MARCO_2356519,Was social security mandatory?,4,0,2,0,0,4,4
+2020-a833da4877bbf776,96_6,MARCO_4245149,Tell me what other fun things there are to do in Tokyo besides eating.,3,3,3,3,3,4,3
+2020-895b471a79861882,104_4,CAR_f33ab18d9f433da1dd64162661d0a4a86b1018b7,What did Cyril Cleverdon's studies contribute to the evaluation of Information Retrieval systems?,2,2,2,2,2,2,2
+2020-829553176a8d6b95,88_1,CAR_1385b3cbceee8a1321506e470cd92abd3ae51b5d,Can I have some information on the labor systems of the Ottoman Empire?,1,0,0,0,0,0,1
+2020-30fda3e44f257553,94_4,CAR_af69e23883e499efbd6c1dba8b1450efb34f4ca7,What's an alternative to the strap-in binding style for snowboarding?,4,0,0,0,0,0,2
+2020-92931656de060b6b,104_12,CAR_cef18912f5c9b7c722a3cf83451a2222f7520afa,What are important evaluation measures for web search engines?,3,2,0,3,2,0,2
+2020-457d67c47737bfb1,84_3,CAR_e4619747e10e10bb960487dc8dbdc5ef70ef85e3,How does an angel investment round compare with crowdfunding?,3,2,2,2,2,2,2
+2020-fe1bd6a48ce770df,101_1,MARCO_3669870,What is Melania Trump's religion?,1,0,0,0,0,0,2
+2020-26545f6584d84366,105_2,CAR_e4750815a6d6caa9998aca6ba12587138eb48751,Tell me more about the shooting of Trayvon Martin.,3,3,2,3,2,4,3
+2020-421fda7b0a1a0615,87_5,CAR_324a662bc5882c7008be352a502ab559cd54bada,Tell me about the Hamlin orange variety.,4,2,2,3,2,2,2
+2020-d7bdb04ef016fb3f,84_6,CAR_2c1978eca9d6b5c88dfb83dbcfda088919db4808,What are the different types of instruments used by Venture Capitalists?,2,0,0,0,0,0,1
+2020-7e4a088337045cb7,90_5,CAR_3309e30e008cb19bdc5b6a3684e4e968fb17d334,Why did the Airbus A380 stop being produced?,3,0,0,1,0,0,1
+2020-09f01bffeb8fb67a,88_2,CAR_4c3d06704732280aae6957cd9eaa4198bd599905,What was the role of slavery in the labor system of the Ottoman Empire?,3,2,3,3,2,2,3
+2020-04efaa9325356592,97_8,CAR_581cf993e5425bf6bcf3d5b3a4604bb4a8918540,Tell me more about Steelers' defense scheme.,4,0,1,0,0,1,2
+2020-5769cd06286b0838,97_5,CAR_584fbaac9d52850e8c0ab07fa0bc1c3607f9d7b5,How about Polamalu's interception return touchdown?,4,4,4,4,4,4,4
+2020-61a8af86dd2aa824,85_9,CAR_5c5b959c72a52f5d32fa6a17a1e49986d483c998,"Besides inventive flavors, what made Kogi successful?",2,0,0,0,0,0,1
+2020-7f4e408733d05885,93_2,MARCO_3105368,"No, not information about Burger King's acquisition. I want to know how to open a Burger King franchise.",3,1,2,2,1,1,2
+2020-6cc279bcf5b405a2,83_7,CAR_0925f066e12d49abe7172781330c6e634102379b,What is the cause of colony collapse disorder?,3,0,2,3,2,2,2
+2020-e49df5bd541d5df5,96_5,MARCO_5702755,How do I make dinner reservations in Tokyo restaurants?,1,0,0,0,0,0,1
+2020-a07c17cf62e75deb,85_6,MARCO_2524409,What is a typical day like running a food truck?,4,2,2,2,1,2,2
+2020-43fb892010fc67c3,104_7,MARCO_4593337,What is TREC for information retrieval research?,2,2,4,4,2,4,2
+2020-fc22f3b0b915d36b,105_9,CAR_01cf49132210b1df85be3446759a39d77c3649cd,What else motivates the Black Lives Matter movement?,2,0,0,0,0,0,3
+2020-f8f099e4b996f9f4,90_4,CAR_15db7f660c7fcfed6c7e7bccc2a1bab1b4253134,How do the freighter versions of the Airbus A380 and Boeing 747 compare to each other?,2,0,0,0,0,0,1
+2020-e2cfed64178a5432,83_7,CAR_d863917fe3f0ec32582244ca5ce181f30cb00429,What is the cause of colony collapse disorder?,4,4,3,4,4,3,4
+2020-bed4afe81f1ad047,93_1,MARCO_3577954,Tell me about purchasing a Burger King franchise.,1,1,1,2,1,2,2
+2020-060a6932b154c70d,102_8,CAR_0f4b4230efc1b78d5a11d1ac95652db561930ae6,Can social security be fixed?,4,0,0,0,0,3,2
+2020-8882e40c4ea7b27d,82_4,CAR_6a06463497b9fbc39cb83351008e62382901ef46,What are the GMO food labeling rules in the EU?,2,2,1,2,1,1,1
+2020-666f226363e2dfcf,104_8,CAR_76a49c5d4b83b1928933eeb7d67eea36b7035b48,What are some recent TREC tasks?,2,0,0,0,0,0,1
+2020-863f35477bcaf1b3,86_2,MARCO_3989944,How does the climate of Salt Lake City differ from Utah overall?,1,2,2,2,2,2,2
+2020-6a2fcb88bc25caf1,86_5,CAR_ee5c922a22f3205c496e8ee3587121a5e96fed1e,What were important ski locations used in the 2002 olympic winter games?,1,2,2,2,2,2,2
+2020-71874b2479aff830,87_3,CAR_0b92928fb0f15fdffa0f8880f03c52e3eca27881,What type of orange tree has thorns?,1,0,0,0,0,2,2
+2020-e3c36ccae078f4c3,89_11,CAR_22f145378ce8756b9a11416f5e2ca2ab21914de0,Why would humans be considered apex predators?,4,2,2,2,2,2,3
+2020-18cb23e96cf43a2c,88_7,CAR_794392bb2db8591895271ffa3298b777fffbc980,What were popular stories told by meddahs in the Ottoman Empire?,3,0,0,0,0,0,1
+2020-28d63e7149a856a0,103_2,CAR_4ab95d1208c05c17150e061da8fb3d9891915414,Why did the Grateful Dead allow live recordings?,4,0,0,2,0,4,4
+2020-6d67e648fdfd0898,81_7,MARCO_8270733,What's important for me to know about the safety of smart garage door openers?,1,0,0,0,0,0,1
+2020-02f9ad1f1b143b12,105_9,MARCO_801480,What else motivates the Black Lives Matter movement?,3,0,0,0,0,0,2
+2020-1ac9a2df42995695,104_9,MARCO_198504,e-Discovery?  What's that?,4,4,4,4,4,4,4
+2020-3cbbec61f4a073b0,83_6,MARCO_7672257,What can I do to help provide a habitat for bees?,2,4,3,3,3,4,2
+2020-2e126c5cb76a79af,91_5,CAR_c245a3f333f8a0b6cc2bf7ec9f63867677e35812,How do big companies in the United States (US) adapt to the General Data Protection Regulation (GDPR)?,3,1,2,1,2,1,2
+2020-c48ee4b695dd2a03,87_9,MARCO_7415576,How do cara cara oranges compare with blood oranges?,2,2,2,2,2,2,2
+2020-ec144cb14ac2a06a,91_4,MARCO_1109622,"Oh, Internet Protocol (IP) addresses are considered Personally Identifying Information (PII)? What is the full range of personal data defined in the General Data Protection Regulation (GDPR)?",3,2,2,3,2,2,2
+2020-bbd0d5b017e8e1c0,88_2,CAR_07bc810fd3b3f7c3e9d3bd1c0216f59f222dc43f,What was the role of slavery in the labor system of the Ottoman Empire?,3,2,3,2,2,0,2
+2020-0d4916c509026c1d,105_7,CAR_790933fc27ef3775f11fa49558b5208af627bcb7,Tell me more about the Blue Lives Matter movement.,1,0,0,0,0,0,2
+2020-3b624344256a7fa7,91_5,CAR_6c47eb74e459d7c83ccda62959ea9c64c255e4bc,How do big companies in the United States (US) adapt to the General Data Protection Regulation (GDPR)?,1,0,1,0,1,0,2
+2020-9442130e1e1e42ad,93_6,CAR_5bd476831fc7ecee2c3354f5efbea6e0a4389fa8,What support does the franchise provide?,1,0,0,0,0,0,1
+2020-ac06734381bcdae1,94_3,CAR_4505adef72edaa81c6da401b63b50cee73abf5da,What are strap-in snowboard bindings?,2,0,0,0,0,0,2
+2020-8d34dd98c2452695,86_3,CAR_a6eda8f440d5743cef42082f7955ebea61ee2e50,What is the main economic activity of Salt Lake City?,3,2,0,2,0,3,3
+2020-8659a6ae921fbec5,100_1,MARCO_6657720,What causes my teeth to chip off?,2,0,0,2,2,0,2
+2020-a897053179ea5194,103_3,CAR_0687c0f042a467973cd0607a9036a2ea0249717f,Did the Grateful Dead have a number one hit?,4,0,0,2,0,4,4
+2020-8567c429632c870e,98_5,CAR_61459ff70ea22405b70148325fe9c3f5bf972523,Are there any health concerns of being vegetarian?,4,2,3,4,2,0,2
+2020-8a6605139b6bb66f,91_8,CAR_43ff1c0a9af250ae161870ea580dfb139e76f7b1,What are the symptoms of social network addiction?,3,2,4,4,2,4,2
+2020-a31b8e3c8dbc9292,105_1,CAR_c337bd9008ecdd55a8ce2f72e8504d3fbfa713e9,When did the Black Lives Matter campaign begin?,3,4,4,4,4,4,4
+2020-fdf6863259e11c80,89_6,MARCO_1434750,What other carnivorous plants are native to North and South Carolina?,1,0,0,1,0,0,1
+2020-a4af26224a2a5352,97_1,CAR_b410d735cf27416856835beb58a92e475dd14ede,Who are the rivals of the Pittsburgh Steelers?,4,0,4,4,0,4,4
+2020-06b7a3339400e1e9,93_2,CAR_f3ff763510343288db2034455780f0d634526821,"No, not information about Burger King's acquisition. I want to know how to open a Burger King franchise.",1,0,0,0,0,0,1
+2020-761c8649773a7df4,85_5,MARCO_1490466,What makes a good food truck location?,4,2,2,2,2,2,2
+2020-5d3d092969c410ad,101_4,MARCO_6960023,How old is Barron Trump?,3,4,4,4,1,4,4
+2020-575e320bc246d665,82_7,CAR_7de0d63fe3bb0924d1a53b42f057a7695b39e718,How is food tested for GMO contamination?,3,3,2,2,2,2,2
+2020-b7b71776c2795414,96_8,CAR_9b6fc9760a0a8de3f2899c94e7cb3f737293022b,What is the salary of working in foreign law firms in Tokyo?,2,1,0,1,0,0,2
+2020-216fada22483fa7f,88_9,CAR_c1f847ce8bee7b3ce1f934d472ba91c6f1852206,Why did the British continue the confessional millet system from the Ottoman Empire?,2,0,1,0,0,0,1
+2020-a016069d12e22ee9,105_3,MARCO_3730990,Why was George Zimmerman acquitted?,2,1,2,2,2,0,2
+2020-66982cc2772a8059,96_6,MARCO_3067952,Tell me what other fun things there are to do in Tokyo besides eating.,3,3,3,3,2,4,3
+2020-1c8f17c8bb12b363,105_7,CAR_2345384f42eeeb4759038f6d0c156d0b1da793e0,Tell me more about the Blue Lives Matter movement.,1,1,0,0,0,0,1
+2020-4cb310e38a5b9b52,90_6,CAR_768f31b9c6c63920a4ccdd4067955feb017775a1,What was Boeing's response to compete with the Airbus A380?,3,0,0,0,0,0,0
+2020-c6362ae82c40ffd6,105_8,CAR_b20ad3e4e0f645c73af0affb4ecf1a5aaea70e68,Why were Rafael Ramos and Wenjian Liu killed?,1,0,0,0,0,0,3
+2020-57fd917c5db9ba11,91_7,CAR_75c414321bcd116debde9985a0859b0656387186,What do users of social networks get in return for by giving up their privacy?,3,0,0,2,0,0,2
+2020-2f2b47060c1cc3ab,93_3,MARCO_4117903,Is there any financial support for the initial franchise fee of a Burger King restaurant franchise?,1,4,4,1,2,0,1
+2020-8409135ab0ead53c,105_9,CAR_74f2b35e0be096f0fdfc83cb0dbc87fa79aa1894,What else motivates the Black Lives Matter movement?,3,0,0,0,0,0,4
+2020-2e353db3acf76881,87_3,MARCO_7099398,What type of orange tree has thorns?,4,4,4,4,4,4,4
+2020-68c5fc97b6254b8c,87_8,MARCO_4879349,Which type of navel orange is the most delicious?,1,0,0,0,0,0,1
+2020-2d1485e7a3191c66,97_7,CAR_730984a756be732bda93b2cfbb282b0b9892d5d4,What happened to Three Rivers stadium?,2,1,2,2,2,0,2
+2020-e81ad790143dc78a,98_8,MARCO_631069,How do you make almond flour?,1,2,4,2,2,4,2
+2020-ee350f1c6225eb9c,101_10,MARCO_4157446,What does Jared Kushner do at the White House?,3,2,4,2,2,4,4
+2020-7e9844ecdf699cc3,93_6,CAR_009d9fb62ae3e378d570ed4824cf2b4d2b2b3560,What support does the franchise provide?,1,0,0,2,0,2,2
+2020-dc28203d6524e939,103_8,CAR_c4da22510f569cbd882ce22bf9841650b372d1ce,Who wrote Cassidy?,3,0,0,0,0,0,1
+2020-3357debcfee19dbd,88_9,CAR_a878bf4269e3b00d4fe9567bcc55bd5a6af3b713,Why did the British continue the confessional millet system from the Ottoman Empire?,2,0,0,0,0,0,1
+2020-81a351788556443f,87_3,MARCO_5272302,What type of orange tree has thorns?,4,0,4,2,4,4,4
+2020-242fec5cd051c2d2,94_4,CAR_041e7f014c4574187952ee599c6a64532f9b3b75,What's an alternative to the strap-in binding style for snowboarding?,2,0,0,0,0,0,1
+2020-4c148d825adfcccd,104_10,MARCO_5245403,What are the important components of an information retrieval test collection?,1,0,0,0,0,0,1
+2020-2e370b74c217bd05,89_6,MARCO_3630103,What other carnivorous plants are native to North and South Carolina?,1,0,0,0,0,0,1
+2020-58ac03e1577f321d,104_6,CAR_9189669ee5be07de29e784c88974679e56d380f5,How did the Cranfield Experiments influence modern information retrieval evaluation initiatives?,2,3,3,2,3,2,2
+2020-81516e36c7cd1f9d,104_4,CAR_e073cdcae6993f6334946382ef0cfba7a23b31ce,What did Cyril Cleverdon's studies contribute to the evaluation of Information Retrieval systems?,4,3,2,3,4,2,2
+2020-1f735d9c02e19c3f,88_5,CAR_3055ee52d4294bd94d0ba809a4ea3b7d7c414f97,What was the culture like in the Ottoman Empire?,3,3,2,3,3,3,3
+2020-ab4c63d24a5d14cd,81_3,MARCO_7699209,How much does it cost for someone to repair a garage door opener?,1,1,1,1,1,1,2
+2020-240dd07cea1e3042,84_2,CAR_f8adff2f49f1825b7f686766c8387dc4c173a04d,Tell me more about angel investment rounds.,4,1,1,2,1,2,2
+2020-361dede96671b8e8,82_5,CAR_1753b9b0cff473423fdf8789002c1dde4fecc9b9,Tell me about traceability tools for GMO foods in the EU.,3,2,2,1,2,2,2
+2020-970e1e80771c1ab7,97_8,CAR_25a133bc63d5220ea2d3e2634086fdd123e2e840,Tell me more about Steelers' defense scheme.,4,2,2,0,2,2,2
+2020-d55b43061b1f1786,104_12,CAR_caadc5b1d3560cab0db70c6ffa486540cb97fd59,What are important evaluation measures for web search engines?,3,0,0,2,2,2,2
+2020-8a82576443a31b86,90_6,CAR_cf435ec8bb05cd7b2a59723327748b449f5e396d,What was Boeing's response to compete with the Airbus A380?,2,0,1,2,0,2,2
+2020-3fbd319f5aeb2aa9,90_8,CAR_b19a8179d5b3e822980a2f9552ae489ba0f40d76,What are the differences between the Boeing 777X-8 and 777X-9?,2,0,0,0,0,0,2
+2020-e2e0958bd445a2eb,90_2,MARCO_8644317,What are the operational costs of the Airbus A380?,4,2,4,2,2,4,4
+2020-d5a686aead01ed9d,93_6,CAR_ab0c7becd3ede18cfacdb5011b323d1241ba869a,What support does the franchise provide?,2,0,0,4,0,0,4
+2020-18f24837649c037c,105_1,CAR_960545abbbc245bcdc1b9d158f89c811ef88d10e,When did the Black Lives Matter campaign begin?,1,1,2,2,1,2,4
+2020-430133309865ff17,83_5,CAR_43786a3f70ef26040df62cdb45b14e7f49a2e1a2,What has happened to bee habitat?,4,4,0,3,3,2,2
+2020-870a74156c1b34a7,104_1,CAR_3fbea6438e17d2872370fd2ab22a9a1deb25205d,Who are some of the well-known Information Retrieval researchers?,4,0,0,4,0,2,2
+2020-0c9307eb2f65f44e,81_5,MARCO_6980833,How do I choose a new garage door opener?,3,2,2,2,2,2,2
+2020-d45bef42a6afdeeb,87_3,MARCO_5272303,What type of orange tree has thorns?,2,4,4,0,2,2,2
+2020-95147db14f1d2ec6,103_10,MARCO_7633521,Why did the Grateful Dead break up?,4,0,0,0,1,4,2
+2020-7cd768f084ec4cac,100_4,MARCO_2060527,How does an implant compare to a crown?,4,2,2,0,0,0,2
+2020-f81c8c100401e19d,82_2,CAR_b3e3225b7307507b08b64f36cd8c54ebd7dc950a,What are the pros and cons of GMO food labeling?,3,2,4,2,2,2,2
+2020-e38d97745ddd488a,88_6,CAR_0c904ace5b0b5753e4917c42c797f7b17e4d93aa,What was the role of storytellers in the culture of the Ottoman Empire?,4,2,2,3,3,2,3
+2020-dcfa80e3c3cb26ab,88_6,CAR_4f48e3253dde08e82041199358a6b9cd2da099ea,What was the role of storytellers in the culture of the Ottoman Empire?,4,2,2,3,3,2,3
+2020-d2b6acfcba1510de,102_8,CAR_498e338f9af826154207d5fdd949eee00c0db2cd,Can social security be fixed?,4,0,0,3,0,0,3
+2020-902da94fdf668022,86_5,CAR_9d1c4bfe75b0ebbd5274778abcb344b9fea4618d,What were important ski locations used in the 2002 olympic winter games?,4,4,4,4,4,4,4
+2020-14eb5c634098f9ca,105_8,CAR_4bb54e1efe57c9e5fd97856cb3c38c50d8451668,Why were Rafael Ramos and Wenjian Liu killed?,1,0,0,0,0,0,2
+2020-0f790e72a753374b,105_1,CAR_2b197f6f5f324bdcf294e8723d6eaaf6666b5b9f,When did the Black Lives Matter campaign begin?,4,4,4,4,2,4,4
+2020-ce6d747811825d57,94_5,MARCO_3939003,What else besides bindings do I need for my first time snowboarding?,4,2,2,3,2,2,2
+2020-e8b456b0674b4ce7,94_2,CAR_335a0f3f3d72d354ab4c1747761a270097ace043,Interesting. That's later than I expected. Who were the winners of snowboarding events in the 1998 Winter Olympics?,4,2,2,2,2,2,2
+2020-623c19b764fe4748,94_8,CAR_8b736d2c374eea5800e4395af9602c7a0ed9dfe2,What are other things to do at Mount Bachelor Ski & Sports,4,0,0,2,0,0,2
+2020-323527f14d53b89e,90_2,MARCO_6418876,What are the operational costs of the Airbus A380?,4,0,0,2,0,2,2
+2020-74a9a7134c0245cb,97_1,CAR_46bfb4abe57cfafd5c03c59a8131b493bc05e944,Who are the rivals of the Pittsburgh Steelers?,4,4,4,4,4,4,4
+2020-98da8eaef2b715a1,81_8,MARCO_6352558,How could smart garage door openers be hacked?,2,0,0,0,0,0,1
+2020-a142b36213c48bae,84_1,CAR_361ba5e8b47848ffc81eab8a56fb7ef4f60befed,How does seed investment work for startups?,4,0,1,2,0,0,2
+2020-4e2d1a4d524a8bcd,84_4,CAR_8775ef8c3e31222fb7adfae907695d416c5ee917,How much is a typical A series investment round?,4,4,4,4,4,4,4
+2020-dbc29c9fc30f1065,85_4,CAR_ddb17bf9b00536f2f8546e0c0ed839a280783c27,What licenses and permits are needed for a food truck?,4,4,3,2,3,2,2
+2020-bfac2fcce712f9b4,93_2,MARCO_4332525,"No, not information about Burger King's acquisition. I want to know how to open a Burger King franchise.",3,0,2,2,0,2,2
+2020-fd7112761aefc32f,87_2,MARCO_4060467,How can you tell different types of orange trees apart?,3,2,1,2,2,0,2
+2020-c81555e4b157e8e6,105_2,CAR_13dc65331f11fb62f340167578ad33e191288a5e,Tell me more about the shooting of Trayvon Martin.,3,3,2,3,3,0,2
+2020-ff3ad3b234043529,95_3,CAR_801459d2dba4fdfa7be76c211210166faa721f9e,Why does waste compaction slow the biodegradation of organic waste?,4,0,0,1,0,1,1
+2020-d030979a23e7c8d3,86_3,CAR_d23170c4239a4779abb475016eebcb919c4fd5ba,What is the main economic activity of Salt Lake City?,3,4,3,4,2,4,4
+2020-30ad2f126c71d776,88_5,CAR_97e65f80ca849d1f03160ab671cf3f4c43ca9012,What was the culture like in the Ottoman Empire?,3,3,2,2,2,2,2
+2020-e95bfead0f621367,103_8,CAR_75dc05da2b429c0b68bbf3775f95b37e28c67e23,Who wrote Cassidy?,1,0,0,0,0,0,1
+2020-214f7407f0dec86f,94_2,CAR_a51294c7bce83402a628dda3e9a8069c2f2ca9d6,Interesting. That's later than I expected. Who were the winners of snowboarding events in the 1998 Winter Olympics?,4,0,0,1,0,1,2
+2020-2aa5ba557732914b,104_4,CAR_57d3ffe21cb7e7bc36695f05e6b102ce700c6864,What did Cyril Cleverdon's studies contribute to the evaluation of Information Retrieval systems?,2,2,2,2,2,2,2
+2020-2fbe638750d6440b,96_5,MARCO_3459123,How do I make dinner reservations in Tokyo restaurants?,2,0,0,0,0,0,1
+2020-fe38766fdaa4f935,98_2,CAR_ceed929a2a23fedd253723fd48da167797d3d6b9,Oh that much water? How much water is used in meat production?,1,0,2,2,0,0,2
+2020-be237b042d4b7b44,96_7,MARCO_6444364,What is the cost of living in Tokyo compared to New York City (NYC)?,2,0,1,0,0,2,2
+2020-f8103b141054edd2,87_7,MARCO_7016262,What are the different types of navel oranges?,3,4,4,3,4,4,4
+2020-32881a4fb6040b6f,103_5,CAR_c453300d8b755da5c00d9c29d49282774253773d,How did Jerry Garcia lose his finger?,2,1,1,1,1,1,1
+2020-2d7f20d3fc1ab65e,82_2,CAR_515e60907787fa4b5ad11188b18e75d62b29afd3,What are the pros and cons of GMO food labeling?,3,2,2,2,2,2,2
+2020-7e6c71b054fdc1f3,81_2,MARCO_1104225,Now my garage door opener stopped working. Why?,3,0,0,0,1,0,2
+2020-5dfb8c6df50b7740,86_2,CAR_575a10f1d538e1c0beb6bb2286303c5bddc36fbe,How does the climate of Salt Lake City differ from Utah overall?,1,0,2,0,0,2,2
+2020-9868880a24d4dc07,105_4,CAR_19f421b1bf2cb68674981330095b3dcc99c64a20,And how what happened to Michael Brown?,3,0,0,4,4,4,3
+2020-c12901dc2c10b358,90_1,CAR_ef92b68b33748d0cfeeafb73583dd2c2945d467d,Which is the biggest commercial plane?,1,0,4,0,4,2,4
+2020-9c8972ff4a78a8d1,94_3,CAR_c67a60bcd60a6d9a6df0615169e43da31c21c7f8,What are strap-in snowboard bindings?,3,4,4,0,3,2,3
+2020-24da38effd0aabb6,81_1,MARCO_4516825,How do you know when your garage door opener is going bad?,3,0,0,0,0,2,2
+2020-07d4497dde212c29,99_5,MARCO_1451885,What are the differences between saturated fat and trans fat?,1,1,1,0,1,1,2
+2020-248dfd576aa6ff3d,103_3,CAR_e2b316d2ab0ac13098cd5b095b264139864e9bc2,Did the Grateful Dead have a number one hit?,4,0,0,0,0,2,4
+2020-384cfb1c996fcd28,93_1,MARCO_4332520,Tell me about purchasing a Burger King franchise.,1,2,1,1,2,2,2
+2020-7796450a94d6aed2,81_4,MARCO_1381083,How much does it cost to replace a garage door opener?,1,1,0,1,0,0,1
+2020-7a36cc5959838d7b,103_6,CAR_24d5fc1f33f9b9238859cf63bbb2136797b96c9f,What was Jerry Garcia's relationship to Jefferson Airplane?,3,0,0,2,0,2,2
+2020-1ac9e6454ee657c6,84_5,CAR_db4375199bb1e02e4b44fa35601e6ab594940bce,What are the risks of investing in startups?,2,0,0,0,0,2,2
+2020-8de54d66adc722af,104_6,CAR_f041a09c412533d214cc4756f05f05ed28f356c9,How did the Cranfield Experiments influence modern information retrieval evaluation initiatives?,2,0,3,1,2,2,1
+2020-05eae8feb0b2b58b,96_4,MARCO_3459130,Tell me about three star Michelin sushi restaurants in Tokyo.,2,2,2,2,2,2,2
+2020-0b71adeb8f970931,81_7,MARCO_8270735,What's important for me to know about the safety of smart garage door openers?,1,0,0,0,0,0,1
+2020-4420ffdcbbd9ba8e,94_8,CAR_f0a7db05eabc01a0151e75004861c0207bc199c4,What are other things to do at Mount Bachelor Ski & Sports,4,0,0,2,0,0,2
+2020-e071f65e6c43458b,85_7,MARCO_1490462,How can I run a successful food truck?,3,2,2,3,2,2,2
+2020-feb41799b865a346,93_1,MARCO_4770157,Tell me about purchasing a Burger King franchise.,1,0,0,0,0,0,1
+2020-9f46b38f01437d5a,98_4,CAR_9e3a0db65812f269608b3a62e515a7b0f400d3c8,What are the benefits of being vegetarian to the environment?,3,2,3,3,2,2,2

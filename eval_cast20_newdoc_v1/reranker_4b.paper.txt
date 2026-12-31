@@ -1,0 +1,1 @@
+reranker_4b/predictions.sqlite3 {"full_ndcg": 0.9031492850238347, "pairwise_accuracy": 0.5197115384615385, "ndcg_queries": 208, "pair_queries": 208}

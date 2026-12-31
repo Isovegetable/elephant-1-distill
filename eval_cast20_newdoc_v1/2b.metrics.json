@@ -1,0 +1,9 @@
+{
+  "rows": 1000,
+  "exact_acc": 0.352,
+  "within_one_acc": 0.673,
+  "pair_correct": 796,
+  "pair_total": 1550,
+  "pair_acc": 0.5135483870967742,
+  "ndcg_at_10": 0.8989340198475637
+}
